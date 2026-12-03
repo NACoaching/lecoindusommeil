@@ -124,7 +124,21 @@
   margin-bottom: 0.45rem;
 }
 
-.sleep-article-content .table-wrap {
+.sleep-article-content a {
+  color: #2f5d50;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #9eb9ab;
+  text-underline-offset: 3px;
+}
+
+.sleep-article-content a:hover {
+  color: #1f3f36;
+  text-decoration-color: #2f5d50;
+}
+
+.sleep-article-content .table-wrap,
+.sleep-article-content .guide-table-scroll {
   width: 100%;
   overflow-x: auto;
   margin: 1.75rem 0;
