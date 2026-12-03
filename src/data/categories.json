@@ -59,14 +59,14 @@
     "accentTone": "sage",
     "subCategories": [
       {
-        "id": "bambou-frais",
-        "label": "Viscose de bambou",
-        "description": "Enveloppe fluide conçue pour limiter l'accumulation de chaleur."
+        "id": "microfibre-oeko",
+        "label": "Microfibre double face OEKO-TEX",
+        "description": "Format 2 saisons 6 kg aux microbilles de verre silencieuses."
       },
       {
         "id": "coton-oeko",
-        "label": "Coton certifié",
-        "description": "Toucher naturel respirant à matelassage compartimenté."
+        "label": "Coton certifié TÜV & OEKO-TEX",
+        "description": "Toile 100 % coton respirante disponible en plusieurs poids."
       }
     ]
   },

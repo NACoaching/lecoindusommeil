@@ -76,54 +76,63 @@
     "readingTime": "4 min",
     "publishedAt": "2026-12-03",
     "updatedAt": "2026-12-03",
-    "featuredProductSlugs": [],
-    "comparisonColumns": ["Poids", "Matière", "Matelassage"],
-    "seoTitle": "Quel poids choisir pour une couverture lestée ? Tableau par gabarit",
-    "seoDescription": "Calculez le poids idéal de votre couverture lestée (règle des 10 %), comparez bambou vs coton et découvrez les critères de matelassage pour éviter les amas de billes.",
+    "featuredProductSlugs": [
+      "wolkenfeld-couverture-lestee-6kg",
+      "eloneo-couverture-lestee-coton-7kg"
+    ],
+    "starProductSlug": "eloneo-couverture-lestee-coton-7kg",
+    "comparisonColumns": ["Poids", "Matière", "Certifications"],
+    "seoTitle": "Quel poids choisir pour une couverture lestée ? Wolkenfeld 6 kg vs ELONEO 7 kg",
+    "seoDescription": "Calculez le poids idéal de votre couverture lestée (règle des 10 %) et comparez Wolkenfeld 6 kg Microfibre 2 saisons face à ELONEO 7 kg 100 % Coton TÜV.",
     "faqs": [
       {
-        "question": "Que faire si l'on se situe entre deux paliers de poids (ex. 65 kg) ?",
-        "answer": "Pour une première utilisation, mieux vaut arrondir au palier inférieur ou proche des 10 % (par exemple 6 ou 7 kg pour 65 kg) plutôt que de prendre trop lourd, afin de garder une sensation de liberté au niveau des chevilles et de la cage thoracique."
+        "question": "Que faire si l'on se situe entre 60 et 70 kg (6 kg ou 7 kg) ?",
+        "answer": "La règle des 10 % place un gabarit de 60 à 70 kg exactement entre 6 kg et 7 kg. La Wolkenfeld 6 kg (annoncée pour 55–75 kg) privilégie la liberté de mouvement pour débuter, tandis que l'ELONEO 7 kg apporte une pression un peu plus marquée en 100 % coton."
       },
       {
         "question": "Faut-il prendre une couverture lestée 2 personnes en couple ?",
-        "answer": "C'est souvent moins confortable que deux couvertures individuelles : si deux partenaires ont des gabarits très différents (ex. 55 kg et 85 kg), un même poids total sera trop lourd pour l'un ou trop léger pour l'autre, et les mouvements d'un dormeur tirent le lest."
+        "answer": "C'est souvent moins confortable que deux couvertures individuelles 135×200 cm : si deux partenaires ont des gabarits différents, un même poids total sera trop lourd pour l'un ou trop léger pour l'autre, et les mouvements d'un dormeur tirent le lest."
       },
       {
         "question": "Dans quels cas une couverture lestée est-elle déconseillée ?",
         "answer": "Elle ne doit jamais être utilisée par une personne qui ne peut pas la retirer seule sans aide (jeunes enfants, mobilité réduite) ni en cas de troubles respiratoires ou circulatoires sans avis médical préalable."
       }
     ],
-    "content": "<h2>La règle des 8 à 12 % : un repère mécanique simple</h2><p>Une couverture lestée fonctionne par pression répartie sur le corps : trop légère, elle glisse comme un plaid ordinaire ; trop lourde, elle comprime les genoux et rend pénible le moindre retournement nocturne. Le consensus ergonomique des fabricants consiste à viser environ <strong>10 % du poids corporel</strong>.</p><div class=\"table-wrap\"><table><thead><tr><th>Poids de l'utilisateur</th><th>Poids de couverture conseillé</th><th>Format recommandé</th></tr></thead><tbody><tr><td>45 à 55 kg</td><td>4,5 à 5,5 kg</td><td>Individuelle (~120×180 ou 150×200 cm)</td></tr><tr><td>55 à 75 kg</td><td>6 à 7 kg</td><td>Individuelle (~150×200 cm)</td></tr><tr><td>75 à 95 kg</td><td>8 à 9 kg</td><td>Individuelle (~150×200 cm)</td></tr><tr><td>Plus de 95 kg</td><td>10 à 11 kg</td><td>Individuelle large ou lit double solo</td></tr></tbody></table></div><h2>Pourquoi la taille du lit compte autant que le poids en kilos</h2><p>Ne choisissez pas une couverture lestée qui déborde largement du matelas comme une couette classique. Si 30 % de la surface pend dans le vide de chaque côté du lit, la gravité tire l'ensemble vers le sol toute la nuit. Une couverture individuelle d'environ 150×200 cm reste bien posée sur le corps.</p><h2>Microbilles de verre et compartiments cousus</h2><p>Privilégiez des microbilles de verre fines (silencieuses et moins volumineuses que les granulés plastiques) maintenues dans de petits carreaux cousus (10×10 cm ou 12×12 cm) pour éviter qu'elles ne s'accumulent d'un seul côté, ainsi qu'une housse amovible pour faciliter le lavage.</p>"
+    "content": "<h2>La règle des 8 à 12 % : un repère mécanique simple</h2><p>Une couverture lestée fonctionne par pression répartie sur le corps : trop légère, elle glisse comme un plaid ordinaire ; trop lourde, elle comprime les genoux et rend pénible le moindre retournement nocturne. Le consensus ergonomique des fabricants consiste à viser environ <strong>10 % du poids corporel</strong>.</p><div class=\"table-wrap\"><table><thead><tr><th>Poids de l'utilisateur</th><th>Poids de couverture conseillé</th><th>Format individuel type</th></tr></thead><tbody><tr><td>45 à 55 kg</td><td>4,5 à 5,5 kg</td><td>135 × 200 cm</td></tr><tr><td>55 à 75 kg</td><td>6 à 7 kg</td><td>135 × 200 cm (ex. Wolkenfeld 6 kg ou ELONEO 7 kg)</td></tr><tr><td>75 à 95 kg</td><td>8 à 9 kg</td><td>135 × 200 ou 155 × 220 cm (ex. ELONEO 9 kg)</td></tr><tr><td>Plus de 95 kg</td><td>10 à 11 kg</td><td>155 × 220 ou 200 × 200 cm (ex. ELONEO 11 kg)</td></tr></tbody></table></div><h2>Microfibre double face vs 100 % coton certifié</h2><p>Sur le format 135×200 cm, le choix se joue sur la matière et les options de poids : la <strong>Wolkenfeld 6 kg</strong> mise sur une microfibre OEKO-TEX à deux faces 2 saisons avec microbilles de verre et sac de rangement, tandis que l'<strong>ELONEO 7 kg</strong> offre une enveloppe <strong>100 % coton</strong> doublement certifiée <strong>OEKO-TEX Standard 100 et TÜV SÜD</strong>, avec en prime des versions 9 kg et 11 kg pour les plus grands gabarits.</p>"
   },
   {
     "id": "guide-reveil-aube",
     "slug": "comparatif-reveil-simulateur-aube-philips-beurer",
-    "title": "Réveil simulateur d'aube : intensité en lux et spectre chaud à la loupe",
-    "excerpt": "Ce qui distingue un vrai simulateur d'aube progressif d'une simple lampe-réveil LED : courbe rouge-orangée, lux à 45 cm et gestion du cadran la nuit.",
+    "title": "Réveil simulateur d'aube : comparatif Philips HF3531, Beurer WL 50 et Lumie Spark 100",
+    "excerpt": "Dôme avec veilleuse et port USB, cylindre Bluetooth compact ou spécialiste épuré sans fioriture : comment choisir votre réveil lumineux selon votre chambre.",
     "categorySlug": "reveils-simulateurs-aube",
-    "readingTime": "4 min",
+    "readingTime": "5 min",
     "publishedAt": "2026-12-03",
     "updatedAt": "2026-12-03",
-    "featuredProductSlugs": [],
-    "comparisonColumns": ["Luminosité", "Spectre couleur", "Cadran nocturne"],
-    "seoTitle": "Réveil simulateur d'aube sans éblouissement : critères d'intensité lux",
-    "seoDescription": "Intensité en lux, transition rouge vers jaune, extinction nocturne de l'afficheur et options sonores : comment choisir un simulateur d'aube efficace.",
+    "featuredProductSlugs": [
+      "philips-eveil-lumiere-hf3531",
+      "beurer-wl50-reveil-simulateur-aube",
+      "lumie-bodyclock-spark-100"
+    ],
+    "starProductSlug": "philips-eveil-lumiere-hf3531",
+    "comparisonColumns": ["Format", "Connectivité", "Atout clé"],
+    "seoTitle": "Comparatif simulateur d'aube : Philips HF3531 vs Beurer WL 50 vs Lumie Spark 100",
+    "seoDescription": "Veilleuse et port USB Philips HF3531/01, Bluetooth et LED RGB Beurer WL 50 ou sobriété Lumie Bodyclock Spark 100 : comparatif objectif des 3 réveils lumineux.",
     "faqs": [
       {
         "question": "Un simulateur d'aube remplace-t-il une lampe de luminothérapie à 10 000 lux ?",
-        "answer": "Non. Une lampe de luminothérapie s'utilise éveillé en journée à 10 000 lux pour compenser le manque d'ensoleillement diurne. Un simulateur d'aube plafonne autour de 250–300 lux pour agir doucement à travers les paupières juste avant le réveil."
+        "answer": "Non. Une lampe de luminothérapie s'utilise éveillé en journée à 10 000 lux pour compenser le manque d'ensoleillement diurne. Un simulateur d'aube agit plus doucement à travers les paupières juste avant le réveil."
       },
       {
         "question": "À quelle distance du visage faut-il placer le réveil lumineux ?",
-        "answer": "L'intensité lumineuse annoncée par les constructeurs est généralement mesurée entre 40 et 50 cm. Placez le dôme sur la table de chevet sans obstacle devant (pile de livres, abat-jour) face à l'oreiller."
+        "answer": "Placez l'appareil à environ 40–50 cm sur la table de chevet sans obstacle devant (pile de livres, abat-jour) face à l'oreiller pour que le halo éclaire directement les paupières."
       },
       {
         "question": "Que se passe-t-il si l'on dort avec un masque occultant ?",
         "answer": "Un masque de nuit bloque totalement la simulation lumineuse. Si vous avez besoin d'un masque pour dormir, un simulateur d'aube perd son intérêt principal."
       }
     ],
-    "content": "<h2>Pourquoi beaucoup de réveils lumineux bon marché éblouissent dès la 1re minute</h2><p>Sur de nombreux modèles d'entrée de gamme, le premier palier de LED démarre déjà trop fort et avec une lumière blanche froide. Au lieu d'accompagner la sortie du sommeil léger sur 20 à 30 minutes, le flash réveille brutalement dès le démarrage.</p><h2>Les 3 critères techniques décisifs sur une fiche produit</h2><ol><li><strong>Le démarrage dans les tons rouges / ambre :</strong> l'œil fermé est beaucoup moins agressé par les longueurs d'onde chaudes avant le passage progressif vers le jaune matinal.</li><li><strong>Le nombre de paliers progressifs :</strong> 15 à 20 niveaux d'intensité jusqu'à 250–300 lux lissent la montée là où 3 ou 5 paliers produisent des sauts de luminosité visibles.</li><li><strong>Le capteur d'obscurité sur l'heure affichée :</strong> un afficheur numérique trop lumineux la nuit annule l'intérêt d'une chambre noire.</li></ol>"
+    "content": "<h2>Pourquoi tous les simulateurs d'aube ne se valent pas au chevet</h2><p>Entre un grand dôme pensé pour une chambre peu éclairée, un cylindre multifonction Bluetooth et un modèle spécialisé ultra-sobre, les fiches techniques répondent à des besoins très différents.</p><div class=\"table-wrap\"><table><thead><tr><th>Modèle</th><th>Format</th><th>Fonctions clés</th><th>Profil idéal</th></tr></thead><tbody><tr><td>Philips HF3531/01</td><td>Grand dôme</td><td>Aube/crépuscule, veilleuse guide de nuit, port USB, radio FM</td><td>Chambre sombre &amp; besoin de guide de nuit</td></tr><tr><td>Beurer WL 50</td><td>Cylindre compact</td><td>Lever/coucher LED, ambiance RGB, Bluetooth + câble AUX, radio FM</td><td>Petit chevet &amp; musique perso en Bluetooth</td></tr><tr><td>Lumie Bodyclock Spark 100</td><td>Dôme compact mat</td><td>Simulation d'aube et de crépuscule autonome sans sans-fil</td><td>Recherche de sobriété sans Bluetooth ni USB</td></tr></tbody></table></div><h2>Quel modèle choisir selon votre table de nuit ?</h2><ul><li><strong>Philips Éveil Lumière HF3531/01 :</strong> idéal si vous voulez le confort d'un dôme complet avec veilleuse nocturne, port USB de charge et radio FM.</li><li><strong>Beurer WL 50 :</strong> parfait dans une petite chambre ou pour diffuser vos propres ambiances sonores via Bluetooth ou câble auxiliaire.</li><li><strong>Lumie Bodyclock Spark 100 :</strong> le choix rationnel si vous souhaitez uniquement une simulation d'aube et de crépuscule fiable dans un boîtier discret sans fonction connectée.</li></ul>"
   },
   {
     "id": "guide-bruit-sommeil",

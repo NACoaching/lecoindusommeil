@@ -238,5 +238,202 @@
     "targetAudience": "Couples ou personnes préférant un oreiller carré souple et lavable plutôt qu'un bloc mousse cervical ferme.",
     "technicalVerdict": "Une option accessible en lot de 2 avec housse amovible au bambou pour qui privilégie le confort souple traditionnel plutôt qu'un moulage cervical ferme.",
     "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-wolkenfeld-6kg",
+    "slug": "wolkenfeld-couverture-lestee-6kg",
+    "title": "Wolkenfeld Couverture Lestée 6 kg (135×200 cm, 2 Saisons)",
+    "brand": "Wolkenfeld",
+    "categorySlug": "couvertures-lestees",
+    "subCategory": "microfibre-oeko",
+    "subCategoryLabel": "Microfibre double face OEKO-TEX",
+    "badge": "6 kg · 2 côtés 2 saisons",
+    "tagline": "Couverture pondérée 6 kg (pour gabarit 55–75 kg) en microfibre OEKO-TEX à microbilles de verre et sac inclus",
+    "description": "La couverture lestée Wolkenfeld (135 × 200 cm, 6 kg) est calibrée pour les dormeurs de 55 à 75 kg selon le repère d'environ 10 % du poids corporel. Conçue avec deux faces textiles pour s'adapter aux saisons, elle renferme des microbilles de verre dans une enveloppe certifiée OEKO-TEX livrée avec son sac de rangement.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 65 € et 95 €",
+    "affiliateUrl": "https://link.amazon/B02Ztvj6e",
+    "amazonQuery": "Wolkenfeld Couverture Lestee 6kg 135x200",
+    "imageUrl": "/images/products/wolkenfeld-6kg.jpg",
+    "visualKey": "blanket-bamboo",
+    "certifications": ["OEKO-TEX"],
+    "sleepPositions": ["Gabarit 55–75 kg", "Dos", "Côté"],
+    "pros": [
+      "Poids polyvalent de 6 kg recommandé par le fabricant pour les gabarits de 55 à 75 kg",
+      "Double face 2 saisons permettant d'adapter le contact textile selon la température",
+      "Microbilles de verre réparties dans des compartiments matelassés",
+      "Sac de transport à poignées inclus pour le rangement"
+    ],
+    "cons": [
+      "Enveloppe en microfibre synthétique moins fraîche au toucher qu'un 100 % coton en plein été",
+      "Format individuel 135 × 200 cm destiné à une seule personne"
+    ],
+    "specs": [
+      { "label": "Poids", "value": "6 kg (recommandé 55–75 kg)" },
+      { "label": "Dimensions", "value": "135 × 200 cm" },
+      { "label": "Matière", "value": "Microfibre certifiée OEKO-TEX (2 côtés, 2 saisons)" },
+      { "label": "Lest interne", "value": "Microbilles de verre" },
+      { "label": "Accessoire", "value": "Sac de rangement inclus" }
+    ],
+    "targetAudience": "Dormeurs de 55 à 75 kg recherchant une première couverture lestée individuelle polyvalente toute l'année.",
+    "technicalVerdict": "Un modèle de 6 kg bien proportionné pour le gabarit moyen adulte (55–75 kg), avec un vrai plus pratique sur sa conception réversible 2 saisons.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-eloneo-7kg",
+    "slug": "eloneo-couverture-lestee-coton-7kg",
+    "title": "ELONEO Couverture Lestée 7 kg 100 % Coton (135×200 cm)",
+    "brand": "ELONEO",
+    "categorySlug": "couvertures-lestees",
+    "subCategory": "coton-oeko",
+    "subCategoryLabel": "Coton certifié TÜV & OEKO-TEX",
+    "badge": "100 % Coton · TÜV",
+    "tagline": "Toile 100 % coton certifiée TÜV SÜD et OEKO-TEX Standard 100 en 7 kg, 9 kg ou 11 kg",
+    "description": "La couverture pondérée ELONEO mise sur une enveloppe 100 % coton certifiée OEKO-TEX Standard 100 et testée TÜV SÜD. Disponible en 135 × 200 cm (7 kg) ainsi qu'en déclinaisons plus grandes et plus lourdes (9 kg, 11 kg, jusqu'à 200 × 200 cm), elle répartit le lest dans des carreaux cousus serrés.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 65 € et 95 € en 7 kg",
+    "affiliateUrl": "https://link.amazon/B0iDSy1Eb",
+    "amazonQuery": "ELONEO Couverture Lestee 135x200 7kg Coton",
+    "imageUrl": "/images/products/eloneo-7kg.jpg",
+    "visualKey": "blanket-cotton",
+    "certifications": ["OEKO-TEX Standard 100", "Certifiée TÜV SÜD"],
+    "sleepPositions": ["Gabarit ~65–80 kg", "Dos", "Côté"],
+    "pros": [
+      "Enveloppe 100 % coton naturel respirante au contact sec et agréable",
+      "Double certification vérifiable : OEKO-TEX Standard 100 et TÜV SÜD",
+      "Déclinée en plusieurs poids (7 kg, 9 kg, 11 kg) et dimensions (135×200 à 200×200 cm)",
+      "Matelassage en petits carreaux limitant les déplacements de lest"
+    ],
+    "cons": [
+      "Poids de 7 kg contraignant pour le lavage en tambour domestique : prévoir une housse dédiée",
+      "Modèle blanc sensible aux taches sans housse de protection"
+    ],
+    "specs": [
+      { "label": "Poids de référence", "value": "7 kg (existe en 9 kg et 11 kg)" },
+      { "label": "Dimensions", "value": "135 × 200 cm (autres formats disponibles)" },
+      { "label": "Enveloppe", "value": "100 % coton" },
+      { "label": "Certifications", "value": "OEKO-TEX Standard 100 · TÜV SÜD" }
+    ],
+    "targetAudience": "Personnes sensibles aux matières synthétiques souhaitant une couverture lestée 100 % coton certifiée.",
+    "technicalVerdict": "La référence naturelle de la sélection : du 100 % coton doublement certifié (TÜV + OEKO-TEX) avec un choix complet de poids et de formats.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-philips-hf3531",
+    "slug": "philips-eveil-lumiere-hf3531",
+    "title": "Philips Éveil Lumière HF3531/01 Radio Réveil Lumineux",
+    "brand": "Philips",
+    "categorySlug": "reveils-simulateurs-aube",
+    "subCategory": "aube-haut-lux",
+    "subCategoryLabel": "Haute intensité (≥ 250 lux)",
+    "badge": "Veilleuse & port USB",
+    "tagline": "Simulateur d'aube et de crépuscule avec fonction veilleuse, guide de nuit, port USB et radio FM",
+    "description": "Le Philips Éveil Lumière HF3531/01 reproduit un lever et un coucher de soleil progressifs en passant de teintes chaudes matinales à une lumière vive d'éveil. Il intègre une fonction veilleuse / guide de nuit discret, une radio réveil FM, des sons apaisants et un port USB pratique à l'arrière.",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 95 € et 130 €",
+    "affiliateUrl": "https://link.amazon/B0gwYyYmx",
+    "amazonQuery": "Philips Eveil Lumiere HF3531/01",
+    "imageUrl": "/images/products/philips-hf3531.jpg",
+    "visualKey": "alarm-philips",
+    "certifications": ["Classe énergétique E", "Marquage CE"],
+    "sleepPositions": ["Tous profils"],
+    "pros": [
+      "Simulation d'aube progressive reconnue pour son démarrage doux en teinte chaude",
+      "Fonction veilleuse et guide de nuit à très faible luminosité pour se lever sans éblouissement",
+      "Port USB intégré pour recharger un appareil sur la table de nuit",
+      "Radio FM + sons naturels + fonction crépuscule"
+    ],
+    "cons": [
+      "Dôme large occupant une surface notable sur une petite table de chevet",
+      "Classe énergétique E et fonctionnement uniquement sur secteur"
+    ],
+    "specs": [
+      { "label": "Référence", "value": "Philips HF3531/01" },
+      { "label": "Fonctions lumineuses", "value": "Aube progressive, crépuscule, veilleuse / guide de nuit" },
+      { "label": "Audio", "value": "Radio FM + sons naturels" },
+      { "label": "Connectique", "value": "Port USB intégré" },
+      { "label": "Classe énergétique", "value": "E" }
+    ],
+    "targetAudience": "Personnes cherchant un grand dôme lumineux progressif complet avec veilleuse nocturne et port USB intégré.",
+    "technicalVerdict": "Le modèle le plus abouti pour un réveil progressif sans flash brutal, enrichi d'un port USB et d'un mode guide de nuit très bien pensé.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-beurer-wl50",
+    "slug": "beurer-wl50-reveil-simulateur-aube",
+    "title": "Beurer WL 50 Radio Réveil Simulateur d'Aube & Bluetooth",
+    "brand": "Beurer",
+    "categorySlug": "reveils-simulateurs-aube",
+    "subCategory": "aube-compact",
+    "subCategoryLabel": "Compact & Ambiance",
+    "badge": "Bluetooth & LED RGB",
+    "tagline": "Simulateur lever/coucher du soleil compact avec lumière d'ambiance LED multicolore et connexion Bluetooth",
+    "description": "Le Beurer WL 50 combine dans un cylindre compact une simulation du lever et du coucher du soleil par LED, une lampe d'ambiance multicolore, la radio FM et une connexion Bluetooth (plus câble auxiliaire fourni) pour diffuser votre propre musique ou ambiance sonore au réveil.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 60 € et 90 €",
+    "affiliateUrl": "https://link.amazon/B00JfNLeu",
+    "amazonQuery": "Beurer WL 50 radio reveil aube",
+    "imageUrl": "/images/products/beurer-wl50.jpg",
+    "visualKey": "alarm-beurer",
+    "certifications": ["Marquage CE"],
+    "sleepPositions": ["Tous profils"],
+    "pros": [
+      "Format cylindrique compact facile à placer sur une petite table de nuit",
+      "Connexion Bluetooth et câble auxiliaire inclus pour diffuser ses propres playlists ou bruits blancs",
+      "Double fonction simulation d'aube/crépuscule et lampe d'ambiance LED multicolore",
+      "Tarif indicatif plus accessible que les grands dômes"
+    ],
+    "cons": [
+      "Intensité maximale en lux non chiffrée sur la fiche produit (UNKNOWN)",
+      "Afficheur numérique vert pouvant nécessiter d'ajuster son orientation selon la sensibilité lumineuse"
+    ],
+    "specs": [
+      { "label": "Référence", "value": "Beurer WL 50" },
+      { "label": "Modes lumineux", "value": "Lever/coucher de soleil LED + ambiance multicolore" },
+      { "label": "Audio & connectivité", "value": "Bluetooth + câble AUX inclus + radio FM" },
+      { "label": "Flux lumineux exact (lux)", "value": "Non communiqué sur la fiche (UNKNOWN)" }
+    ],
+    "targetAudience": "Petites tables de chevet et utilisateurs souhaitant un réveil lumineux compact avec haut-parleur Bluetooth intégré.",
+    "technicalVerdict": "Un appareil deux-en-un malin grâce au Bluetooth et au câble AUX, plus compact qu'un dôme mais sans chiffre de lux publié.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-lumie-spark-100",
+    "slug": "lumie-bodyclock-spark-100",
+    "title": "Lumie Bodyclock Spark 100 — Simulateur d'Aube & Crépuscule",
+    "brand": "Lumie",
+    "categorySlug": "reveils-simulateurs-aube",
+    "subCategory": "aube-haut-lux",
+    "subCategoryLabel": "Haute intensité (≥ 250 lux)",
+    "badge": "Marque spécialiste Lumie",
+    "tagline": "Simulateur d'aube et de crépuscule épuré au format dôme compact avec affichage nocturne discret",
+    "description": "Conçu par la marque britannique Lumie spécialiste de la luminothérapie, le Bodyclock Spark 100 simule un lever et un coucher du soleil progressifs dans un boîtier compact avec grand dôme diffuseur mat et cadran central rond épuré.",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 90 € et 130 €",
+    "affiliateUrl": "https://link.amazon/B0dv6NAOr",
+    "amazonQuery": "Lumie Bodyclock Spark 100",
+    "imageUrl": "/images/products/lumie-spark100.jpg",
+    "visualKey": "alarm-philips",
+    "certifications": ["Marquage CE"],
+    "sleepPositions": ["Tous profils"],
+    "pros": [
+      "Savoir-faire dédié Lumie sur la progressivité lumineuse aube et crépuscule",
+      "Design sobre mat et diffuseur homogène sans point lumineux agressif",
+      "Cadran central lisible et discret la nuit",
+      "Existe aussi en variante Rise 100 si vous cherchez une option simplifiée"
+    ],
+    "cons": [
+      "Boîtier tout plastique sans fonctions connectées (ni Bluetooth ni USB)",
+      "Puissance exacte en lux non indiquée dans le titre de la fiche (UNKNOWN)"
+    ],
+    "specs": [
+      { "label": "Référence", "value": "Lumie Bodyclock Spark 100" },
+      { "label": "Fonctions", "value": "Simulation d'aube et de crépuscule" },
+      { "label": "Matériau boîtier", "value": "Plastique finition mate" },
+      { "label": "Connectivité sans fil", "value": "Aucune (fonctionnement autonome)" }
+    ],
+    "targetAudience": "Dormeurs voulant un simulateur d'aube sobre, sans Bluetooth ni gadget superflu, centré sur la transition lumineuse.",
+    "technicalVerdict": "Une alternative épurée et sans fioritures signée Lumie, idéale pour ceux qui ne veulent ni radio complexe ni enceinte Bluetooth sur leur table de nuit.",
+    "updatedAt": "2026-12-03"
   }
 ]
