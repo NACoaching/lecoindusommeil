@@ -39,7 +39,8 @@ export interface SleepProduct {
   amazonAsin?: string;
   affiliateUrl?: string;
   amazonQuery: string;
-  /** Visuel local SVG/composant ou image locale statique sans dépendance externe instable */
+  /** Image locale libre de droit (ex: /images/products/...) + clé icône fallback */
+  imageUrl?: string;
   visualKey: string;
   certifications: string[];
   sleepPositions: string[];

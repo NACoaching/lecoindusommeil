@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChevronRight, Clock, ArrowRight } from "lucide-react";
@@ -179,30 +180,43 @@ export default async function GuideDetailPage({
             {featuredProducts.map((item) => (
               <div
                 key={item.id}
-                className="bg-white rounded-2xl border border-[#dfe2d8] p-5 flex flex-col justify-between gap-4"
+                className="bg-white rounded-2xl border border-[#dfe2d8] overflow-hidden flex flex-col justify-between"
               >
-                <div className="space-y-2">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-semibold text-[#6d688a]">{item.subCategoryLabel}</span>
-                    <span className="px-2 py-0.5 rounded bg-[#f1efe6] text-[#1f2622] font-medium">
-                      {item.priceIndication}
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-bold text-[#1f2622]">{item.title}</h3>
-                  <p className="text-sm text-[#4c5650]">{item.technicalVerdict}</p>
-                </div>
-
-                <div className="space-y-2">
-                  <AmazonButton
-                    asinOrQuery={item.affiliateUrl || item.amazonAsin || item.amazonQuery}
-                    className="w-full"
-                  />
-                  <Link
-                    href={`/${item.slug}`}
-                    className="inline-flex items-center justify-center gap-1 text-xs font-semibold text-[#2f5d50] hover:underline w-full py-1"
-                  >
-                    Voir toutes les caractéristiques <ArrowRight className="w-3.5 h-3.5" />
+                {item.imageUrl && (
+                  <Link href={`/${item.slug}`} className="relative block h-44 bg-[#f1efe6]">
+                    <Image
+                      src={item.imageUrl}
+                      alt={item.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="object-cover"
+                    />
                   </Link>
+                )}
+                <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                  <div className="space-y-2">
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="font-semibold text-[#6d688a]">{item.subCategoryLabel}</span>
+                      <span className="px-2 py-0.5 rounded bg-[#f1efe6] text-[#1f2622] font-medium">
+                        {item.priceIndication}
+                      </span>
+                    </div>
+                    <h3 className="text-lg font-bold text-[#1f2622]">{item.title}</h3>
+                    <p className="text-sm text-[#4c5650]">{item.technicalVerdict}</p>
+                  </div>
+
+                  <div className="space-y-2">
+                    <AmazonButton
+                      asinOrQuery={item.affiliateUrl || item.amazonAsin || item.amazonQuery}
+                      className="w-full"
+                    />
+                    <Link
+                      href={`/${item.slug}`}
+                      className="inline-flex items-center justify-center gap-1 text-xs font-semibold text-[#2f5d50] hover:underline w-full py-1"
+                    >
+                      Voir toutes les caractéristiques <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
                 </div>
               </div>
             ))}
