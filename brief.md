@@ -2,9 +2,9 @@
 
 - **Nom du site :** Le Coin du Sommeil
 - **Identifiant projet :** `lecoindusommeil`
-- **Domaine :** En attente de déploiement Cloudflare (`NEXT_PUBLIC_SITE_URL`, défaut local `http://localhost:3000`)
-- **Tag Partenaire Amazon :** En attente de déclaration après mise en ligne (`NEXT_PUBLIC_AMAZON_TAG`)
-- **ID Google Search Console :** En attente de création après mise en ligne (`NEXT_PUBLIC_GSC_VERIFICATION`)
+- **Domaine :** `https://lecoindusommeil.com`
+- **Tag Partenaire Amazon :** `coindusommeil-21`
+- **ID Google Search Console :** `-Aux3ztdAb0-tL9Rx6dE9oZDW7A2L88Ne8itZRIFJe8`
 - **Auteur / Persona E-E-A-T :** **Camille Delorme** (Initiales `CD`) — Rédactrice spécialisée en ergonomie du couchage et environnement nocturne
 - **Positionnement :** Guides pratiques accessibles au grand public, appuyés sur une analyse rigoureuse des fiches techniques, matériaux et normes vérifiables (mix confort quotidien + précision technique).
 - **Direction visuelle :** *Sauge apaisante & sable* (`#2f5d50` sauge profond, `#f8f7f2` ivoire lin, `#6d688a` lavande douce) · Typographies `Outfit` + `Lora` + `DM Sans`.

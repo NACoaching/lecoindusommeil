@@ -1,7 +1,6 @@
 export const SITE_CONFIG = {
   name: "Le Coin du Sommeil",
-  // Reste sur localhost en développement local ; renseigner NEXT_PUBLIC_SITE_URL au moment du déploiement Cloudflare.
-  domain: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  domain: process.env.NEXT_PUBLIC_SITE_URL || "https://lecoindusommeil.com",
   tagline: "Équipements du Couchage & Environnement Nocturne",
   shortDescription:
     "Comparatifs techniques indépendants et guides pratiques pour choisir votre matelas hybride, oreiller ergonomique, couverture lestée, simulateur d'aube et équipement anti-bruit.",
@@ -17,12 +16,14 @@ export const SITE_CONFIG = {
   // Contact & Support
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@lecoindusommeil.com",
 
-  // Programme Partenaires Amazon (tag provisoire tant que non déclaré après mise en ligne)
-  amazonTag: process.env.NEXT_PUBLIC_AMAZON_TAG || "A-DEFINIR-21",
+  // Programme Partenaires Amazon
+  amazonTag: process.env.NEXT_PUBLIC_AMAZON_TAG || "coindusommeil-21",
   amazonMarketplace: "amazon.fr",
 
-  // ID Google Search Console (vide en local ; renseigner NEXT_PUBLIC_GSC_VERIFICATION après mise en ligne)
-  googleVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
+  // ID Google Search Console
+  googleVerification:
+    process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+    "-Aux3ztdAb0-tL9Rx6dE9oZDW7A2L88Ne8itZRIFJe8",
 
   // Mention légale obligatoire Amazon Partenaires
   affiliateDisclaimer:
