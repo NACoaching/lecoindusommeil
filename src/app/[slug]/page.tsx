@@ -278,7 +278,7 @@ export default async function ProductDetailPage({
               </div>
 
               <AmazonButton
-                asinOrQuery={product.amazonAsin || product.amazonQuery}
+                asinOrQuery={product.affiliateUrl || product.amazonAsin || product.amazonQuery}
                 className="w-full"
               />
 

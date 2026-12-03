@@ -175,47 +175,63 @@ export default function SleepDiagnosticQuiz() {
             </h3>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {recommended.map((item) => (
-              <div
-                key={item.id}
-                className="bg-white rounded-2xl border border-[#dfe2d8] p-5 flex flex-col justify-between gap-4"
+          {recommended.length === 0 ? (
+            <div className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3">
+              <p className="text-sm text-[#4c5650]">
+                Les fiches produits Amazon vérifiées pour ce rayon sont en cours d&apos;ajout.
+                Consultez dès maintenant nos critères techniques dans le guide dédié :
+              </p>
+              <Link
+                href="/guides"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2f5d50] hover:underline"
               >
-                <div className="space-y-2.5">
-                  <div className="flex items-center justify-between gap-2 text-xs">
-                    <span className="px-2.5 py-0.5 rounded-full bg-[#eef3ef] text-[#22463c] font-semibold">
-                      {item.subCategoryLabel}
-                    </span>
-                    <span className="font-medium text-[#5b665f]">{item.priceIndication}</span>
+                <span>Voir les guides comparatifs</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {recommended.map((item) => (
+                <div
+                  key={item.id}
+                  className="bg-white rounded-2xl border border-[#dfe2d8] p-5 flex flex-col justify-between gap-4"
+                >
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="px-2.5 py-0.5 rounded-full bg-[#eef3ef] text-[#22463c] font-semibold">
+                        {item.subCategoryLabel}
+                      </span>
+                      <span className="font-medium text-[#5b665f]">{item.priceIndication}</span>
+                    </div>
+                    <h4 className="text-lg font-bold text-[#1f2622]">{item.title}</h4>
+                    <p className="text-sm text-[#4c5650]">{item.technicalVerdict}</p>
+                    <ul className="space-y-1 text-xs text-[#3e4943] pt-2 border-t border-[#eceee7]">
+                      {item.specs.slice(0, 3).map((s) => (
+                        <li key={s.label} className="flex justify-between gap-2">
+                          <span className="text-[#5b665f]">{s.label}</span>
+                          <span className="font-semibold text-right">{s.value}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                  <h4 className="text-lg font-bold text-[#1f2622]">{item.title}</h4>
-                  <p className="text-sm text-[#4c5650]">{item.technicalVerdict}</p>
-                  <ul className="space-y-1 text-xs text-[#3e4943] pt-2 border-t border-[#eceee7]">
-                    {item.specs.slice(0, 3).map((s) => (
-                      <li key={s.label} className="flex justify-between gap-2">
-                        <span className="text-[#5b665f]">{s.label}</span>
-                        <span className="font-semibold text-right">{s.value}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
 
-                <div className="flex flex-col gap-2 pt-2">
-                  <AmazonButton
-                    asinOrQuery={item.amazonAsin || item.amazonQuery}
-                    className="w-full"
-                  />
-                  <Link
-                    href={`/${item.slug}`}
-                    className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[#2f5d50] hover:underline py-1"
-                  >
-                    <span>Lire l&apos;analyse technique complète</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </Link>
+                  <div className="flex flex-col gap-2 pt-2">
+                    <AmazonButton
+                      asinOrQuery={item.affiliateUrl || item.amazonAsin || item.amazonQuery}
+                      className="w-full"
+                    />
+                    <Link
+                      href={`/${item.slug}`}
+                      className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[#2f5d50] hover:underline py-1"
+                    >
+                      <span>Lire l&apos;analyse technique complète</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
                 </div>
-              </div>
-            ))}
-          </div>
+              ))}
+            </div>
+          )}
 
           <AffiliateDisclaimer />
         </div>

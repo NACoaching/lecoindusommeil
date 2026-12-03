@@ -1,492 +1,236 @@
 [
   {
-    "id": "prod-emma-hybride-ii",
-    "slug": "emma-hybride-ii-matelas-140x190",
-    "title": "Emma Hybride II Matelas 140×190 cm",
+    "id": "prod-emma-one",
+    "slug": "emma-matelas-one-140x190",
+    "title": "Emma Matelas One 140×190 cm (Hauteur 18 cm)",
     "brand": "Emma",
     "categorySlug": "matelas-hybrides",
-    "subCategory": "ressorts-memoire",
-    "subCategoryLabel": "Ressorts & Mémoire de forme",
-    "badge": "Architecture 5 zones",
-    "tagline": "Ressorts ensachés Edge-to-Edge et triple couche de mousses respirantes sur 25 cm",
-    "description": "Le matelas Emma Hybride II associe une base de ressorts ensachés AeroFlex répartis sur 5 zones ergonomiques à trois couches de mousses (Airgocell à cellules ouvertes, mémoire de forme Halo et mousse de soutien HRX). Sa housse UltraDry amovible est lavable en machine.",
-    "priceRange": "€€€€",
-    "priceIndication": "Entre 450 € et 700 € selon les formats",
-    "amazonQuery": "Emma Hybride II Matelas 140x190",
+    "subCategory": "mousse-ferme",
+    "subCategoryLabel": "Mousse Multi-Couches Ferme",
+    "badge": "Confort ferme médium",
+    "tagline": "Matelas tout-mousse de 18 cm associant Airgocell respirante, mémoire de forme et housse UltraDry",
+    "description": "Le Emma Matelas One (140×190 cm) est un modèle multi-couches sans ressorts de 18 cm d'épaisseur totale. Il combine une mousse supérieure Airgocell à cellules ouvertes, une couche à mémoire de forme et une base de maintien sous une housse respirante UltraDry conçue en Allemagne.",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 220 € et 300 € selon les formats",
+    "affiliateUrl": "https://link.amazon/B01TlvhJF",
+    "amazonQuery": "Emma Matelas One 140x190",
     "visualKey": "mattress-hybrid",
-    "certifications": ["OEKO-TEX Standard 100"],
+    "certifications": ["Conçu en Allemagne"],
+    "sleepPositions": ["Dos", "Ventre", "Soutien ferme médium"],
+    "pros": [
+      "Housse respirante UltraDry facilitant l'évacuation de l'humidité en surface",
+      "Maintien ferme médium adapté à ceux qui n'aiment pas s'enfoncer",
+      "Épaisseur contenue de 18 cm facile à manipuler et compatible avec tout drap-housse standard",
+      "Couche Airgocell conçue pour limiter la rétention thermique d'une mousse classique"
+    ],
+    "cons": [
+      "Architecture tout-mousse (sans ressorts ensachés) offrant moins de rebond qu'un véritable hybride",
+      "Hauteur de 18 cm pouvant paraître juste pour les très forts gabarits dormant sur le côté"
+    ],
+    "specs": [
+      { "label": "Dimensions", "value": "140 × 190 cm" },
+      { "label": "Épaisseur totale", "value": "18 cm" },
+      { "label": "Structure", "value": "Mousse à mémoire de forme + Airgocell" },
+      { "label": "Fermeté annoncée", "value": "Ferme médium" },
+      { "label": "Housse", "value": "Respirante UltraDry" },
+      { "label": "Densité détaillée kg/m³", "value": "Non communiquée sur la fiche (UNKNOWN)" }
+    ],
+    "targetAudience": "Dormeurs sur le dos ou le ventre cherchant un soutien ferme médium accessible et facile à manipuler.",
+    "technicalVerdict": "À la différence d'un hybride à ressorts, l'Emma One reste un tout-mousse compact de 18 cm : pertinent pour un soutien ferme médium maîtrisé, moins enveloppant qu'un hybride de 30 cm.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-morphea-victoria",
+    "slug": "morphea-victoria-matelas-hybride-140x190",
+    "title": "Morphea Victoria Matelas Hybride 140×190 cm (30 cm)",
+    "brand": "Morphea",
+    "categorySlug": "matelas-hybrides",
+    "subCategory": "ressorts-memoire",
+    "subCategoryLabel": "Hybrides Ressorts & Mousse",
+    "badge": "713 ressorts · 30 cm",
+    "tagline": "713 ressorts ensachés, mémoire de forme Air Memory 55 kg/m³ et surmatelas intégré sur 30 cm",
+    "description": "Le matelas hybride Morphea Victoria (140×190 cm) superpose un bloc de 713 ressorts ensachés à une mousse à mémoire de forme Air Memory de haute densité (55 kg/m³) et un surmatelas intégré, pour une épaisseur totale de 30 cm combinant accueil moelleux et soutien ferme.",
+    "priceRange": "€€€€",
+    "priceIndication": "Entre 550 € et 650 €",
+    "affiliateUrl": "https://link.amazon/B0efyC2hs",
+    "amazonQuery": "Morphea Matelas 140x190 hybride Victoria",
+    "visualKey": "mattress-latex",
+    "certifications": ["Thermorégulation ErgoFeel"],
+    "sleepPositions": ["Côté", "Dos", "Couple"],
+    "pros": [
+      "Densité documentée de la mousse mémoire de forme à 55 kg/m³ (Air Memory)",
+      "713 ressorts ensachés offrant une vraie indépendance de couchage à deux",
+      "Épaisseur généreuse de 30 cm avec surmatelas intégré pour adoucir l'accueil des épaules",
+      "Équilibre entre accueil moelleux en surface et soutien ferme en profondeur"
+    ],
+    "cons": [
+      "Hauteur de 30 cm exigeant des draps-housses à grands bonnets",
+      "Encombrement et poids importants lors de l'installation"
+    ],
+    "specs": [
+      { "label": "Dimensions", "value": "140 × 190 cm" },
+      { "label": "Épaisseur totale", "value": "30 cm (surmatelas intégré)" },
+      { "label": "Ressorts ensachés", "value": "713 ressorts ensachés" },
+      { "label": "Densité mémoire de forme", "value": "55 kg/m³ (Air Memory)" },
+      { "label": "Confort annoncé", "value": "Accueil moelleux · soutien ferme" }
+    ],
+    "targetAudience": "Couples et dormeurs sur le côté ou le dos recherchant un hybride épais de 30 cm avec une mousse haute densité documentée.",
+    "technicalVerdict": "Sa fiche se distingue par des données chiffrées précises : 713 ressorts ensachés et 55 kg/m³ de mémoire de forme sur 30 cm, un combo rarement détaillé aussi clairement.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-novilla-graphene",
+    "slug": "novilla-graphene-matelas-hybride-140x190",
+    "title": "Novilla Matelas Hybride Graphène Eurotop 140×190 cm (30 cm)",
+    "brand": "Novilla",
+    "categorySlug": "matelas-hybrides",
+    "subCategory": "ressorts-memoire",
+    "subCategoryLabel": "Hybrides Ressorts & Mousse",
+    "badge": "Eurotop 30 cm",
+    "tagline": "Ressorts ensachés à bords renforcés, mousse AiryFlow au graphène et accueil Eurotop sur 30 cm",
+    "description": "Le Novilla Hybride 140×190 cm combine des ressorts ensachés indépendants avec renfort périphérique des bords, une mousse respirante AiryFlow intégrant du graphène et un plateau supérieur matelassé Eurotop pour une hauteur totale de 30 cm et un confort medium-ferme.",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 320 € et 400 €",
+    "affiliateUrl": "https://link.amazon/B0ek0LyHN",
+    "amazonQuery": "Novilla Matelas 140x190 Hybride Graphene",
+    "visualKey": "mattress-hybrid",
+    "certifications": ["Mousse AiryFlow & bords renforcés"],
     "sleepPositions": ["Dos", "Côté", "Couple"],
     "pros": [
-      "25 cm d'épaisseur totale avec ressorts ensachés jusqu'aux bords (Edge-to-Edge)",
-      "Housse supérieure déhoussable et lavable en machine",
-      "Indépendance de couchage adaptée aux lits deux places",
-      "Ventilation continue grâce à la base à ressorts et à la mousse Airgocell"
+      "Hauteur de 30 cm avec plateau d'accueil Eurotop cousu en surface",
+      "Ressorts ensachés à bords renforcés limitant l'affaissement quand on s'assoit au bord",
+      "Mousse AiryFlow respirante conçue pour dissiper la chaleur nocturne",
+      "Bonne isolation des mouvements pour un couchage à deux à budget intermédiaire"
     ],
     "cons": [
-      "Poids élevé lors de la manipulation ou du retournement du couchage",
-      "Accueil équilibré pouvant sembler trop souple pour les gabarits très lourds dormant sur le ventre"
+      "Nombre exact de ressorts et densité kg/m³ non précisés sur la fiche produit (UNKNOWN)",
+      "Épaisseur de 30 cm nécessitant des draps-housses profonds"
     ],
     "specs": [
-      { "label": "Épaisseur totale", "value": "25 cm" },
-      { "label": "Technologie cœur", "value": "Ressorts ensachés AeroFlex + 3 couches mousse" },
-      { "label": "Zonage", "value": "5 zones ergonomiques" },
-      { "label": "Fermeté annoncée", "value": "Équilibrée (mi-ferme)" },
-      { "label": "Housse", "value": "Amovible et lavable" },
-      { "label": "Densité détaillée mousses", "value": "Non communiquée par couche (UNKNOWN)" }
-    ],
-    "targetAudience": "Couples et dormeurs sur le dos ou le côté recherchant de la fraîcheur et du rebond.",
-    "technicalVerdict": "Une conception hybride cohérente sur 25 cm pour qui veut quitter le tout-mousse trop chaud sans perdre l'enveloppement d'une couche d'accueil viscoélastique.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-hypnia-bien-etre",
-    "slug": "hypnia-bien-etre-supreme-140x190",
-    "title": "Hypnia Bien-Être Suprême Matelas 140×190 cm",
-    "brand": "Hypnia",
-    "categorySlug": "matelas-hybrides",
-    "subCategory": "ressorts-latex",
-    "subCategoryLabel": "Ressorts & Latex",
-    "badge": "Épaisseur 30 cm",
-    "tagline": "Ressorts ensachés 7 zones, couche de latex naturel et coutil en fibre de bambou",
-    "description": "Avec ses 30 cm de hauteur, l'Hypnia Bien-Être Suprême superpose un bloc de ressorts ensachés à 7 zones de soutien, une couche de mousse haute résilience, du latex naturel respirant et de la mousse à mémoire de forme sous un coutil en bambou certifié OEKO-TEX.",
-    "priceRange": "€€€€",
-    "priceIndication": "Entre 450 € et 750 € selon la dimension",
-    "amazonQuery": "Hypnia Bien Etre Supreme Matelas 140x190",
-    "visualKey": "mattress-latex",
-    "certifications": ["OEKO-TEX Standard 100"],
-    "sleepPositions": ["Côté", "Dos", "Gabarits moyens à forts"],
-    "pros": [
-      "Hauteur généreuse de 30 cm offrant un accueil très progressif",
-      "Présence de latex naturel favorisant l'élasticité et l'aération",
-      "7 zones de portance différenciées (épaules, lombaires, bassin)",
-      "Coutil respirant à base de fibre de bambou"
-    ],
-    "cons": [
-      "Hauteur de 30 cm nécessitant des draps-housses à grands bonnets",
-      "Moins facile à déplacer seul en raison du volume"
-    ],
-    "specs": [
+      { "label": "Dimensions", "value": "140 × 190 cm" },
       { "label": "Épaisseur totale", "value": "30 cm" },
-      { "label": "Technologie cœur", "value": "Ressorts ensachés + Latex naturel + Mémoire de forme" },
-      { "label": "Zonage", "value": "7 zones différenciées" },
-      { "label": "Fermeté annoncée", "value": "Équilibrée à ferme" },
-      { "label": "Coutil", "value": "Bambou certifié OEKO-TEX" },
-      { "label": "Nombre exact de ressorts (140×190)", "value": "Varie selon fiche vendeur (UNKNOWN)" }
+      { "label": "Structure", "value": "Ressorts ensachés + mousse AiryFlow graphène" },
+      { "label": "Plateau", "value": "Accueil Eurotop" },
+      { "label": "Fermeté annoncée", "value": "Medium-Ferme" },
+      { "label": "Densité kg/m³ / nb ressorts", "value": "Non communiqués (UNKNOWN)" }
     ],
-    "targetAudience": "Dormeurs appréciant les matelas épais avec accueil moelleux en surface et soutien ferme en profondeur.",
-    "technicalVerdict": "L'ajout du latex naturel au-dessus des ressorts ensachés limite l'effet d'enfoncement excessif de la mémoire de forme pure tout en maintenant 30 cm d'amorti.",
+    "targetAudience": "Couples et dormeurs cherchant un grand matelas hybride de 30 cm à bords renforcés dans un budget intermédiaire.",
+    "technicalVerdict": "Un hybride généreux de 30 cm bien positionné sur le rapport hauteur/budget, avec maintien renforcé des bordures.",
     "updatedAt": "2026-12-03"
   },
   {
-    "id": "prod-tempur-original",
-    "slug": "tempur-original-oreiller-ergonomique",
-    "title": "Tempur Original Oreiller Ergonomique Cervical",
-    "brand": "Tempur",
+    "id": "prod-tempur-aspera",
+    "slug": "tempur-aspera-oreiller-ergonomique-m",
+    "title": "TEMPUR Oreiller Aspera Confort Ferme Taille M (50×31 cm)",
+    "brand": "TEMPUR",
     "categorySlug": "oreillers-ergonomiques",
     "subCategory": "vague-cervicale",
     "subCategoryLabel": "Profil vague cervicale",
-    "badge": "Maintien ferme",
-    "tagline": "Mousse viscoélastique haute densité en forme de vague disponible en plusieurs hauteurs",
-    "description": "L'oreiller Tempur Original adopte un profil asymétrique à double lobe conçu pour épouser le creux entre la tête et l'épaule. Décliné en plusieurs tailles (S, M, L), il permet d'ajuster la hauteur exacte à la carrure du dormeur.",
+    "badge": "Double hauteur 10/7 cm",
+    "tagline": "Oreiller cervical en mousse à mémoire de forme ferme à deux hauteurs (10 cm / 7 cm)",
+    "description": "L'oreiller TEMPUR Aspera (taille M, 50 × 31 cm) adopte une forme vague asymétrique offrant deux rebords de hauteurs distinctes (10 cm d'un côté, 7 cm de l'autre) en mousse viscoélastique ferme pour maintenir l'alignement cervical sur le dos comme sur le côté.",
     "priceRange": "€€€",
-    "priceIndication": "Entre 90 € et 140 € selon la taille",
-    "amazonQuery": "Tempur Original Oreiller Ergonomique",
+    "priceIndication": "Entre 85 € et 125 €",
+    "affiliateUrl": "https://link.amazon/B075s7Nhr",
+    "amazonQuery": "TEMPUR Oreiller Aspera M",
     "visualKey": "pillow-wave",
-    "certifications": ["OEKO-TEX Standard 100 (housse)"],
+    "certifications": ["Qualité mousse TEMPUR"],
     "sleepPositions": ["Côté", "Dos"],
     "pros": [
-      "Choix de hauteurs distinctes (S ~8 cm, M ~10 cm, L ~11,5 cm selon versions)",
-      "Tenue ferme qui ne s'écrase pas à plat au milieu de la nuit",
-      "Housse zippée amovible lavable en machine à 60 °C",
-      "Maintien régulier pour les dormeurs latéraux"
+      "Double hauteur intégrée (10 cm et 7 cm) permettant d'ajuster le maintien sous la nuque",
+      "Mousse à mémoire de forme ferme qui conserve sa portance toute la nuit",
+      "Format rectangulaire ergonomique 50 × 31 cm laissant l'épaule sur le matelas"
     ],
     "cons": [
-      "Sensation ferme demandant plusieurs nuits d'adaptation si l'on vient d'un oreiller en plumes",
-      "Inadapté au sommeil sur le ventre en tailles M et L"
+      "Accueil ferme demandant quelques nuits d'adaptation si l'on vient d'un oreiller souple",
+      "Peu adapté au sommeil sur le ventre"
     ],
     "specs": [
-      { "label": "Matériau cœur", "value": "Mousse viscoélastique Tempur" },
-      { "label": "Profil", "value": "Vague asymétrique double lobe" },
-      { "label": "Hauteurs disponibles", "value": "Tailles S / M / L (environ 8 à 11,5 cm)" },
-      { "label": "Dimensions standard", "value": "50 × 31 cm (format compact ergonomique)" },
-      { "label": "Entretien housse", "value": "Lavable à 60 °C (bloc non lavable)" },
+      { "label": "Dimensions", "value": "50 × 31 × 10 / 7 cm (Taille M)" },
+      { "label": "Matériau", "value": "Mousse à mémoire de forme" },
+      { "label": "Fermeté annoncée", "value": "Confort ferme" },
+      { "label": "Positions visées", "value": "Dos et côté" },
       { "label": "Densité exacte kg/m³", "value": "Propriétaire non publiée (UNKNOWN)" }
     ],
-    "targetAudience": "Dormeurs sur le côté ou sur le dos souhaitant un soutien cervical ferme et calibré selon leur carrure.",
-    "technicalVerdict": "La possibilité de choisir entre les hauteurs S, M ou L reste le vrai point fort technique pour respecter l'alignement tête-colonne selon la largeur d'épaule.",
+    "targetAudience": "Dormeurs sur le dos ou le côté de carrure moyenne souhaitant un soutien cervical ferme à deux hauteurs.",
+    "technicalVerdict": "La double hauteur 10/7 cm sur un bloc viscoélastique ferme permet de caler précisément la nuque sans tassement au fil des heures.",
     "updatedAt": "2026-12-03"
   },
   {
     "id": "prod-blackroll-pillow",
-    "slug": "blackroll-recovery-pillow-ergonomique",
-    "title": "Blackroll Recovery Pillow Oreiller Ergonomique",
-    "brand": "Blackroll",
+    "slug": "blackroll-recovery-pillow-50x30",
+    "title": "BLACKROLL Recovery Pillow Oreiller Ergonomique (50×30 cm)",
+    "brand": "BLACKROLL",
     "categorySlug": "oreillers-ergonomiques",
     "subCategory": "compact-nomade",
-    "subCategoryLabel": "Compact & Perforé",
-    "badge": "Perforé & nomade",
-    "tagline": "Mousse haute résilience perforée, deux faces asymétriques et format compact enroulable",
-    "description": "Conçu en Allemagne et certifié OEKO-TEX, le Blackroll Recovery Pillow combine des canaux d'aération verticaux, deux rebords de hauteurs légèrement différentes et une housse respirante lavable à 40 °C. Livré avec un sac de transport pour conserver ses repères de couchage en déplacement.",
-    "priceRange": "€€€",
-    "priceIndication": "Entre 80 € et 120 €",
-    "amazonQuery": "Blackroll Recovery Pillow",
+    "subCategoryLabel": "Compact & Ergonomique",
+    "badge": "Fabriqué en Allemagne",
+    "tagline": "Mousse à mémoire de forme en viscose perforée, format 50×30 cm avec sac de voyage inclus",
+    "description": "Fabriqué en Allemagne, le BLACKROLL Recovery Pillow (50 × 30 cm) est un oreiller cervical en mousse à mémoire de forme en viscose ventilée. Livré avec un sac de transport dédié, il s'enroule facilement pour conserver les mêmes repères de couchage à la maison comme en déplacement.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 70 € et 95 €",
+    "affiliateUrl": "https://link.amazon/B0ak7RHex",
+    "amazonQuery": "BLACKROLL Recovery Pillow 50x30",
     "visualKey": "pillow-perforated",
-    "certifications": ["OEKO-TEX Standard 100", "Fabriqué en Allemagne"],
-    "sleepPositions": ["Dos", "Côté", "Ventre (côté plat)"],
+    "certifications": ["Fabriqué en Allemagne"],
+    "sleepPositions": ["Dos", "Côté", "Déplacements"],
     "pros": [
-      "Mousse haute résilience perforée limitant la sensation de chaleur",
-      "Deux hauteurs utilisables en retournant simplement l'oreiller",
-      "Format compact 50 × 30 cm facile à rouler dans sa housse de voyage",
-      "Reprise de forme rapide sans effet de blocage"
+      "Format compact 50 × 30 cm facile à rouler dans son sac de voyage fourni",
+      "Mousse à mémoire de forme respirante limitant l'échauffement nocturne",
+      "Fabrication allemande avec finitions textiles soignées",
+      "Convient aux changements de position dos/côté grâce à son profil ergonomique modéré"
     ],
     "cons": [
-      "Largeur réduite (50 cm) pouvant paraître étroite si l'on bouge beaucoup",
-      "Hauteur maximale (~11 cm) parfois juste pour les très larges carrures dormant uniquement sur le côté"
+      "Largeur de 50 cm plus étroite qu'un oreiller hôtelier 50×70 cm",
+      "Hauteur pouvant être juste pour les très larges épaules dormant exclusivement sur le côté"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "50 × 30 × 11 cm" },
-      { "label": "Poids", "value": "Environ 800 g" },
-      { "label": "Matériau cœur", "value": "Mousse viscoélastique haute résilience à canaux d'air" },
-      { "label": "Housse", "value": "Lavable en machine à 40 °C" },
-      { "label": "Transport", "value": "Sac de voyage inclus" }
+      { "label": "Dimensions", "value": "50 × 30 cm" },
+      { "label": "Matériau cœur", "value": "Mousse à mémoire de forme en viscose" },
+      { "label": "Accessoire inclus", "value": "Sac de voyage" },
+      { "label": "Origine", "value": "Fabriqué en Allemagne" },
+      { "label": "Hauteur exacte en cm", "value": "Non précisée sur le titre (environ 11 cm selon fiche)" }
     ],
-    "targetAudience": "Dormeurs polyvalents (dos/côté), voyageurs fréquents et personnes qui ont vite chaud à la tête.",
-    "technicalVerdict": "Plus respirant et souple d'adaptation qu'un oreiller viscoélastique dense classique, tout en restant compact pour le transport.",
+    "targetAudience": "Dormeurs polyvalents (dos/côté) et voyageurs cherchant un oreiller cervical compact facile à transporter.",
+    "technicalVerdict": "Un format ergonomique nomade particulièrement cohérent pour garder un maintien cervical constant chez soi comme à l'hôtel.",
     "updatedAt": "2026-12-03"
   },
   {
-    "id": "prod-ynm-couverture",
-    "slug": "ynm-couverture-lestee-bambou-7kg",
-    "title": "YNM Couverture Lestée Rafraîchissante Bambou 7 kg",
-    "brand": "YNM",
-    "categorySlug": "couvertures-lestees",
-    "subCategory": "bambou-frais",
-    "subCategoryLabel": "Viscose de bambou",
-    "badge": "Spécial dormeur chaud",
-    "tagline": "Structure 7 couches à microbilles de verre silencieuses et enveloppe en viscose de bambou",
-    "description": "La couverture lestée YNM en viscose de bambou utilise une construction à 7 couches avec coutures en petits carreaux de 12 × 12 cm environ pour répartir ses microbilles de verre fines. Sa matière extérieure en bambou favorise la dissipation thermique par rapport aux tissus polaires épais.",
-    "priceRange": "€€",
-    "priceIndication": "Entre 55 € et 95 € selon poids et dimensions",
-    "amazonQuery": "YNM couverture lestee bambou 7kg",
-    "visualKey": "blanket-bamboo",
-    "certifications": ["OEKO-TEX Standard 100 (selon déclinaisons)"],
-    "sleepPositions": ["Dos", "Côté"],
-    "pros": [
-      "Viscose de bambou au toucher frais adaptée aux chambres tempérées",
-      "Microbilles de verre fines et discrètes à l'intérieur des poches cousues",
-      "Passants d'attache intégrés pour la fixer dans une housse de couette",
-      "Large choix de poids (de 4,5 kg à plus de 11 kg selon les modèles)"
-    ],
-    "cons": [
-      "Le lavage en machine domestique est déconseillé au-delà de 6–7 kg pour préserver le tambour",
-      "Légèrement glissante sans housse dédiée"
-    ],
-    "specs": [
-      { "label": "Poids de référence", "value": "7 kg (pour gabarit ~60–75 kg)" },
-      { "label": "Lest interne", "value": "Microbilles de verre + 7 couches textiles" },
-      { "label": "Enveloppe", "value": "100 % viscose de bambou" },
-      { "label": "Dimensions usuelles", "value": "152 × 203 cm (format individuel)" },
-      { "label": "Entretien", "value": "Housse de protection vivement recommandée" }
-    ],
-    "targetAudience": "Personnes cherchant une pression enveloppante le soir tout en redoutant d'avoir trop chaud sous une couverture lourde.",
-    "technicalVerdict": "L'enveloppe en viscose de bambou et les petits compartiments cousus corrigent les deux défauts majeurs des couvertures lestées basiques : la surchauffe et les amas de billes.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-senso-rex",
-    "slug": "senso-rex-couverture-lestee-coton-7kg",
-    "title": "Senso-Rex Couverture Lestée Coton 7 kg",
-    "brand": "Senso-Rex",
-    "categorySlug": "couvertures-lestees",
-    "subCategory": "coton-oeko",
-    "subCategoryLabel": "Coton certifié",
-    "badge": "Coton OEKO-TEX",
-    "tagline": "Coton naturel respirant matelassé en carreaux serrés et lestage aux microbilles de verre",
-    "description": "Fabriquée en Europe selon les standards OEKO-TEX, la couverture lestée Senso-Rex mise sur une toile 100 % coton à tissage dense et un matelassage en petits carrés pour maintenir le lest uniformément sur le corps.",
-    "priceRange": "€€€",
-    "priceIndication": "Entre 80 € et 130 € selon poids et taille",
-    "amazonQuery": "Senso-Rex couverture lestee coton 7kg",
-    "visualKey": "blanket-cotton",
-    "certifications": ["OEKO-TEX Standard 100"],
-    "sleepPositions": ["Dos", "Côté"],
-    "pros": [
-      "Tissu 100 % coton respirant sans fibres synthétiques contre la peau",
-      "Coutures renforcées limitant les fuites de microbilles de verre",
-      "Large gamme de dimensions individuelles ou doubles"
-    ],
-    "cons": [
-      "Sensation coton plus sèche et moins soyeuse que le bambou",
-      "Poids total contraignant pour un lavage fréquent sans housse"
-    ],
-    "specs": [
-      { "label": "Poids de référence", "value": "7 kg (autres paliers disponibles)" },
-      { "label": "Enveloppe", "value": "100 % coton certifié OEKO-TEX" },
-      { "label": "Lest interne", "value": "Microbilles de verre fines" },
-      { "label": "Matelassage", "value": "Carreaux cousus compartimentés" },
-      { "label": "Fabrication", "value": "Union européenne" }
-    ],
-    "targetAudience": "Utilisateurs privilégiant les matières naturelles en coton et les finitions textiles européennes.",
-    "technicalVerdict": "Une conception robuste et sobre en coton naturel, idéale à glisser dans une housse ou à poser par-dessus un drap plat.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-philips-hf3531",
-    "slug": "philips-eveil-lumiere-hf3531",
-    "title": "Philips Éveil Lumière HF3531/01 Simulateur d'Aube",
-    "brand": "Philips",
-    "categorySlug": "reveils-simulateurs-aube",
-    "subCategory": "aube-haut-lux",
-    "subCategoryLabel": "Haute intensité (≥ 250 lux)",
-    "badge": "300 lux progressifs",
-    "tagline": "Courbe lumineuse du rouge matinal au jaune vif jusqu'à 300 lux avec simulation de crépuscule",
-    "description": "Le Philips HF3531/01 simule le lever du soleil sur 30 minutes en passant progressivement du rouge doux à l'orange puis au jaune clair, sur 20 niveaux d'intensité jusqu'à 300 lux. Il intègre aussi une fonction crépuscule, une lampe de chevet réglable, 5 sons naturels et une radio FM.",
-    "priceRange": "€€€",
-    "priceIndication": "Entre 95 € et 145 €",
-    "amazonQuery": "Philips Eveil Lumiere HF3531",
-    "visualKey": "alarm-philips",
-    "certifications": ["Marquage CE"],
-    "sleepPositions": ["Tous profils"],
-    "pros": [
-      "Transition colorimétrique réaliste (rouge → orange → jaune) sans flash brutal",
-      "Intensité maximale annoncée à 300 lux sur 20 paliers",
-      "Variation automatique de luminosité de l'afficheur dans le noir",
-      "Double alarme et fonction crépuscule pour accompagner l'endormissement"
-    ],
-    "cons": [
-      "Format dôme assez large sur une petite table de nuit",
-      "Pas de connectivité Bluetooth ni d'application mobile"
-    ],
-    "specs": [
-      { "label": "Intensité lumineuse max", "value": "300 lux (20 niveaux réglables)" },
-      { "label": "Durée simulation aube", "value": "30 minutes (crépuscule configurable)" },
-      { "label": "Audio intégré", "value": "5 sons naturels + radio FM" },
-      { "label": "Affichage nocturne", "value": "Capteur de luminosité auto-atténuant" },
-      { "label": "Alimentation", "value": "Secteur (cordon fourni)" }
-    ],
-    "targetAudience": "Personnes ayant un réveil difficile en hiver et chambres peu exposées à la lumière matinale.",
-    "technicalVerdict": "La référence technique pour la progressivité de sa courbe lumineuse rouge-orangée et la discrétion de son cadran la nuit.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-beurer-wl50",
-    "slug": "beurer-wl50-reveil-simulateur-aube",
-    "title": "Beurer WL 50 Simulateur d'Aube & Ambiance LED",
-    "brand": "Beurer",
-    "categorySlug": "reveils-simulateurs-aube",
-    "subCategory": "aube-compact",
-    "subCategoryLabel": "Compact & Ambiance",
-    "badge": "Compact & nomade",
-    "tagline": "Simulateur d'aube compact à batterie rechargeable avec mode lecture, radio FM et Bluetooth",
-    "description": "Plus compact qu'un dôme classique, le Beurer WL 50 associe une simulation d'aube et de crépuscule par LED à un éclairage d'ambiance multicolore, une fonction haut-parleur Bluetooth et une batterie intégrée permettant de le déplacer sans prise.",
-    "priceRange": "€€",
-    "priceIndication": "Entre 45 € et 75 €",
-    "amazonQuery": "Beurer WL 50 simulateur aube",
-    "visualKey": "alarm-beurer",
-    "certifications": ["Marquage CE"],
-    "sleepPositions": ["Tous profils"],
-    "pros": [
-      "Encombrement réduit adapté aux chevets étroits",
-      "Fonctionne sur secteur ou sur batterie intégrée",
-      "Bluetooth + entrée AUX pour diffuser sa propre ambiance sonore",
-      "3 niveaux d'intensité en lampe de chevet"
-    ],
-    "cons": [
-      "Flux lumineux maximal plus modéré que les grands dômes Philips (lux exacts : UNKNOWN)",
-      "Écran bleu/blanc pouvant demander de baisser la luminosité manuellement"
-    ],
-    "specs": [
-      { "label": "Intensité lumineuse max", "value": "Non chiffrée en lux par le fabricant (UNKNOWN)" },
-      { "label": "Modes lumineux", "value": "Aube, crépuscule, lecture (3 paliers), RGB ambiance" },
-      { "label": "Connectivité audio", "value": "Bluetooth + entrée AUX + radio FM" },
-      { "label": "Alimentation", "value": "Batterie rechargeable + câble secteur/USB" }
-    ],
-    "targetAudience": "Petites chambres, étudiants et utilisateurs souhaitant un réveil lumineux polyvalent à encombrement réduit.",
-    "technicalVerdict": "Un format malin et polyvalent grâce au Bluetooth et à la batterie, mais moins puissant en intensité pure qu'un dôme 300 lux dédié.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-loop-quiet-2",
-    "slug": "loop-quiet-2-bouchons-sommeil",
-    "title": "Loop Quiet 2 Bouchons d'Oreille Sommeil",
-    "brand": "Loop",
-    "categorySlug": "isolation-sensorielle",
-    "subCategory": "bouchons-db",
-    "subCategoryLabel": "Bouchons d'oreille",
-    "badge": "24 dB SNR plat",
-    "tagline": "Silicone souple ultra-plat avec anneau flexible ne dépassant pas du pavillon de l'oreille",
-    "description": "Les Loop Quiet 2 sont des bouchons d'oreille passifs en silicone doux conçus pour atténuer les bruits de fond de 24 dB (SNR). Livrés avec 4 tailles d'embouts (XS à L) et un boîtier de transport, ils affleurent l'oreille pour éviter la douleur sur l'oreiller.",
+    "id": "prod-bedstory-bambou",
+    "slug": "bedstory-oreillers-bambou-lot-2-60x60",
+    "title": "BedStory Oreillers Fibres de Bambou — Lot de 2 (60×60 cm)",
+    "brand": "BedStory",
+    "categorySlug": "oreillers-ergonomiques",
+    "subCategory": "bambou-classique",
+    "subCategoryLabel": "Fibres de bambou respirantes",
+    "badge": "Lot de 2 · Housse amovible",
+    "tagline": "Lot de 2 oreillers 60×60 cm respirants avec enveloppe en fibres de bambou et housse amovible",
+    "description": "Le lot de 2 oreillers BedStory (format carré français 60 × 60 cm, également décliné en 50×70 et 65×65 cm) associe un garnissage gonflant souple à une housse amovible intégrant des fibres de bambou pour favoriser la respirabilité et l'entretien courant.",
     "priceRange": "€",
-    "priceIndication": "Moins de 30 €",
-    "amazonQuery": "Loop Quiet 2 bouchons oreille",
-    "visualKey": "earplugs-loop",
-    "certifications": ["Certification protection auditive EN 352-2 (SNR 24 dB)"],
-    "sleepPositions": ["Côté", "Dos"],
+    "priceIndication": "Entre 35 € et 55 € (lot de 2)",
+    "affiliateUrl": "https://link.amazon/B0hUDlg8U",
+    "amazonQuery": "BedStory Oreiller 60x60 Lot de 2 Bambou",
+    "visualKey": "pillow-perforated",
+    "certifications": ["Housse amovible fibres de bambou"],
+    "sleepPositions": ["Dos", "Côté", "Ventre (selon tassement)"],
     "pros": [
-      "Profil très plat en silicone souple agréable pour dormir sur le côté",
-      "4 tailles d'embouts incluses (XS, S, M, L) pour ajuster l'étanchéité",
-      "Réutilisables et faciles à nettoyer à l'eau savonneuse",
-      "Atténuation 24 dB SNR réduisant les bruits sans couper totalement un réveil proche"
+      "Lot de 2 oreillers permettant d'équiper directement un lit double",
+      "Enveloppe amovible en fibres de bambou facilitant le lavage régulier",
+      "Format standard 60 × 60 cm compatible avec le linge de lit français",
+      "Accueil plus souple et traditionnel qu'un bloc mousse rigide"
     ],
     "cons": [
-      "Ne supprime pas à 100 % les basses fréquences très fortes (ronflements intenses à bout portant)",
-      "Demande de tester plusieurs tailles d'embouts les premières nuits"
+      "Moins calibré au millimètre pour les cervicales qu'un oreiller ergonomique profilé 50×30 cm",
+      "Le format carré 60×60 cm peut pousser les épaules si on ne le cale pas correctement"
     ],
     "specs": [
-      { "label": "Atténuation certifiée", "value": "24 dB (SNR)" },
-      { "label": "Matériau", "value": "Silicone souple sans BPA" },
-      { "label": "Tailles d'embouts", "value": "4 paires (XS, S, M, L)" },
-      { "label": "Entretien", "value": "Lavables et réutilisables" }
+      { "label": "Conditionnement", "value": "Lot de 2 oreillers" },
+      { "label": "Dimensions", "value": "60 × 60 cm (autres tailles disponibles)" },
+      { "label": "Enveloppe", "value": "Fibres de bambou respirantes, housse amovible" },
+      { "label": "Type d'accueil", "value": "Souple type hôtelier" }
     ],
-    "targetAudience": "Dormeurs sur le côté gênés par les bruits de rue, le voisinage ou les ronflements modérés.",
-    "technicalVerdict": "L'ergonomie plate en silicone résout la gêne classique des bouchons en mousse ou tige rigide contre l'oreiller.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-manta-mask",
-    "slug": "manta-sleep-mask-3d-occultant",
-    "title": "Manta Sleep Mask Masque de Nuit 3D",
-    "brand": "Manta Sleep",
-    "categorySlug": "isolation-sensorielle",
-    "subCategory": "masques-3d",
-    "subCategoryLabel": "Masques occultants 3D",
-    "badge": "Zéro pression yeux",
-    "tagline": "Coques oculaires 3D repositionnables par velcro doux pour bloquer la lumière sans toucher les cils",
-    "description": "Le Manta Sleep Mask repose sur deux coques oculaires profondes montées sur une bande modulaire souple. Chaque coque s'ajuste précisément à l'écartement du visage afin d'obtenir une obscurité totale tout en laissant les paupières battre librement.",
-    "priceRange": "€€",
-    "priceIndication": "Entre 35 € et 50 €",
-    "amazonQuery": "Manta Sleep Mask masque nuit",
-    "visualKey": "mask-3d",
-    "certifications": ["Matériaux doux sans latex annoncés"],
-    "sleepPositions": ["Dos", "Côté (coques ajustées)"],
-    "pros": [
-      "Aucun contact avec les paupières ni les cils grâce aux coques creuses",
-      "Écartement des yeux réglable au millimètre près sur la sangle",
-      "Blocage lumineux complet autour de l'arête du nez",
-      "Lavable en machine à l'eau froide dans le filet fourni"
-    ],
-    "cons": [
-      "Épaisseur des coques légèrement perceptible si l'on presse fort le visage dans un oreiller ferme",
-      "Look plus volumineux qu'un masque plat en soie"
-    ],
-    "specs": [
-      { "label": "Architecture", "value": "Coques 3D modulaires repositionnables" },
-      { "label": "Occultation", "value": "Joint nasal profilé obscurité complète" },
-      { "label": "Sangle", "value": "Ajustable avec micro-velcro plat" },
-      { "label": "Entretien", "value": "Lavable à 30 °C / eau froide" }
-    ],
-    "targetAudience": "Travailleurs de nuit, voyageurs et personnes sensibles au moindre filet de lumière matinale.",
-    "technicalVerdict": "Nettement plus efficace contre les fuites de lumière au niveau du nez qu'un masque textile plat, sans écraser les yeux.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-lectrofan-evo",
-    "slug": "lectrofan-evo-machine-bruit-blanc",
-    "title": "LectroFan EVO Machine à Bruit Blanc",
-    "brand": "Adaptive Sound Technologies",
-    "categorySlug": "isolation-sensorielle",
-    "subCategory": "bruit-blanc",
-    "subCategoryLabel": "Générateurs sonores",
-    "badge": "22 sons non bouclés",
-    "tagline": "Générateur acoustique compact de 22 bruits blancs, roses, bruns et ventilateurs sans boucle répétitive",
-    "description": "Le LectroFan EVO synthétise en continu 10 variations de bruit de ventilateur, 10 bruits blancs/roses/bruns et 2 sons d'océan sans piste MP3 bouclée. Il intègre une minuterie réglable, un contrôle précis du volume par paliers et une prise jack pour écouteurs.",
-    "priceRange": "€€",
-    "priceIndication": "Entre 45 € et 75 €",
-    "amazonQuery": "LectroFan EVO machine bruit blanc",
-    "visualKey": "sound-machine",
-    "certifications": ["Marquage CE"],
-    "sleepPositions": ["Tous profils"],
-    "pros": [
-      "Synthèse sonore continue sans aucune coupure de boucle audible",
-      "Bruits bruns et roses graves efficaces pour masquer les bruits de circulation",
-      "Réglage fin du volume et minuterie d'arrêt programmable",
-      "Format compact alimenté par USB"
-    ],
-    "cons": [
-      "Pas de batterie intégrée : nécessite une prise secteur ou batterie externe USB",
-      "Pas de fonction veilleuse lumineuse (uniquement sonore)"
-    ],
-    "specs": [
-      { "label": "Répertoire sonore", "value": "22 sons (10 ventilateurs, 10 bruits W/P/B, 2 océan)" },
-      { "label": "Technologie", "value": "Synthèse non bouclée en temps réel" },
-      { "label": "Minuterie", "value": "Programmable par tranches de 60 min" },
-      { "label": "Connectique", "value": "USB-A alimentation + sortie casque 3,5 mm" }
-    ],
-    "targetAudience": "Personnes réveillées par des bruits soudains (ascenseur, rue, pas) ou ne supportant pas les bouchons intra-auriculaires.",
-    "technicalVerdict": "La synthèse en temps réel évite l'effet hypnotique agaçant des boucles MP3 de 30 secondes typiques des applis ou petits haut-parleurs.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-dodo-couette",
-    "slug": "dodo-couette-temperee-climat-220x240",
-    "title": "Dodo Couette Tempérée Climat 220×240 cm",
-    "brand": "Dodo",
-    "categorySlug": "confort-thermique",
-    "subCategory": "couettes-temperees",
-    "subCategoryLabel": "Couettes tempérées",
-    "badge": "Fabrication France",
-    "tagline": "Couette tempérée 300 g/m² en fibre creuse siliconée et enveloppe coton à piquage carreaux",
-    "description": "Fabriquée en France, la couette tempérée Dodo Climat 220×240 cm mise sur un garnissage en fibre polyester creuse siliconée (300 g/m²) associé à une enveloppe coton/polyester selon les déclinaisons pour équilibrer isolation et évacuation de l'humidité.",
-    "priceRange": "€€",
-    "priceIndication": "Entre 55 € et 90 €",
-    "amazonQuery": "Dodo couette temperee 220x240",
-    "visualKey": "duvet-temperate",
-    "certifications": ["OEKO-TEX Standard 100", "Fabriquée en France"],
-    "sleepPositions": ["Chambre 18–21 °C"],
-    "pros": [
-      "Grammage polyvalent autour de 300 g/m² adapté à la majeure partie de l'année",
-      "Fibre creuse siliconée conservant son gonflant sans tasser l'air",
-      "Piquage carreaux maintenant une épaisseur homogène",
-      "Lavable en machine à 40 °C (tambour adapté)"
-    ],
-    "cons": [
-      "Trop chaude en plein été sans climatisation (préférer 150–200 g/m² l'été)",
-      "Moins légère au toucher qu'un duvet naturel haut de gamme"
-    ],
-    "specs": [
-      { "label": "Dimensions", "value": "220 × 240 cm (lit 2 places)" },
-      { "label": "Grammage", "value": "300 g/m² (tempérée)" },
-      { "label": "Garnissage", "value": "Fibre creuse siliconée 100 % polyester" },
-      { "label": "Entretien", "value": "Lavable à 40 °C" },
-      { "label": "Origine", "value": "Fabriquée en France" }
-    ],
-    "targetAudience": "Chambres chauffées entre 18 et 21 °C cherchant une couette fiable, lavable et sans plumes animales.",
-    "technicalVerdict": "Un grand classique rationnel pour une chambre tempérée : bon équilibre entre maintien du gonflant, lavabilité et coût maîtrisé.",
-    "updatedAt": "2026-12-03"
-  },
-  {
-    "id": "prod-linenspa-surmatelas",
-    "slug": "linenspa-surmatelas-memoire-gel-7cm",
-    "title": "Linenspa Surmatelas Mousse Mémoire de Forme Gel 7,5 cm",
-    "brand": "Linenspa",
-    "categorySlug": "confort-thermique",
-    "subCategory": "surmatelas-ventiles",
-    "subCategoryLabel": "Surmatelas ventilés",
-    "badge": "Épaisseur 7,5 cm",
-    "tagline": "Surmatelas en mousse viscoélastique infusée au gel de 7,5 cm certifié CertiPUR-US",
-    "description": "Le surmatelas Linenspa 7,5 cm (3 pouces) ajoute une couche d'accueil souple infusée de billes de gel thermodispersives par-dessus un matelas jugé trop dur. Sa mousse est certifiée CertiPUR-US (sans métaux lourds ni phtalates réglementés).",
-    "priceRange": "€€€",
-    "priceIndication": "Entre 80 € et 130 € selon dimensions",
-    "amazonQuery": "Linenspa surmatelas memoire de forme gel",
-    "visualKey": "topper-gel",
-    "certifications": ["CertiPUR-US"],
-    "sleepPositions": ["Côté", "Matelas trop ferme"],
-    "pros": [
-      "Épaisseur généreuse d'environ 7,5 cm qui adoucit nettement un matelas trop ferme",
-      "Infusion gel conçue pour ralentir la montée en température en début de nuit",
-      "Certification CertiPUR-US sur la formulation de mousse"
-    ],
-    "cons": [
-      "Livré sans housse amovible sur certaines versions : nécessite impérativement un protège-matelas",
-      "Ne corrige pas un matelas déjà creusé ou affaissé"
-    ],
-    "specs": [
-      { "label": "Épaisseur", "value": "Environ 7,5 cm (3 pouces)" },
-      { "label": "Matériau", "value": "Mousse viscoélastique infusée de gel" },
-      { "label": "Certification", "value": "CertiPUR-US" },
-      { "label": "Densité kg/m³ exacte", "value": "Variable selon version (UNKNOWN)" }
-    ],
-    "targetAudience": "Dormeurs sur le côté trouvant leur matelas actuel trop dur aux épaules et aux hanches.",
-    "technicalVerdict": "Une solution pertinente pour assouplir un matelas neuf trop ferme, à condition de le recouvrir d'un protège-matelas respirant en coton.",
+    "targetAudience": "Couples ou personnes préférant un oreiller carré souple et lavable plutôt qu'un bloc mousse cervical ferme.",
+    "technicalVerdict": "Une option accessible en lot de 2 avec housse amovible au bambou pour qui privilégie le confort souple traditionnel plutôt qu'un moulage cervical ferme.",
     "updatedAt": "2026-12-03"
   }
 ]

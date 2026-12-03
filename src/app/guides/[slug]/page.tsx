@@ -194,7 +194,7 @@ export default async function GuideDetailPage({
 
                 <div className="space-y-2">
                   <AmazonButton
-                    asinOrQuery={item.amazonAsin || item.amazonQuery}
+                    asinOrQuery={item.affiliateUrl || item.amazonAsin || item.amazonQuery}
                     className="w-full"
                   />
                   <Link

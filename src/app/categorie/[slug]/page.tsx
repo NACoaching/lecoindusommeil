@@ -95,10 +95,17 @@ export default async function CategoryPage({
       </header>
 
       <section className="space-y-4">
-        <CategoryFilterGrid
-          products={catProducts}
-          subCategories={category.subCategories}
-        />
+        {catProducts.length > 0 ? (
+          <CategoryFilterGrid
+            products={catProducts}
+            subCategories={category.subCategories}
+          />
+        ) : (
+          <div className="bg-white rounded-2xl border border-[#dfe2d8] p-6 text-sm text-[#4c5650]">
+            Les fiches produits affiliées vérifiées pour ce rayon sont en cours d&apos;ajout.
+            Consultez le dossier comparatif ci-dessous pour nos repères techniques.
+          </div>
+        )}
       </section>
 
       {catGuides.length > 0 && (

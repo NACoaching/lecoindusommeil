@@ -11,13 +11,13 @@
     "subCategories": [
       {
         "id": "ressorts-memoire",
-        "label": "Ressorts & Mémoire de forme",
-        "description": "Combinaison indépendance de couchage et allègement des points d'appui."
+        "label": "Hybrides Ressorts & Mousse",
+        "description": "Combinaison ressorts ensachés ventilés et accueil mémoire de forme."
       },
       {
-        "id": "ressorts-latex",
-        "label": "Ressorts & Latex",
-        "description": "Accueil plus dynamique et circulation d'air renforcée."
+        "id": "mousse-ferme",
+        "label": "Mousse Multi-Couches Ferme",
+        "description": "Blocs mousse haute résilience et Airgocell pour soutien ferme médium."
       }
     ]
   },
@@ -38,8 +38,13 @@
       },
       {
         "id": "compact-nomade",
-        "label": "Compact & Perforé",
-        "description": "Format polyvalent avec canaux de ventilation."
+        "label": "Compact & Ergonomique",
+        "description": "Format 50×30 cm en mousse viscoélastique avec housse de voyage."
+      },
+      {
+        "id": "bambou-classique",
+        "label": "Fibres de bambou respirantes",
+        "description": "Oreillers carrés ou rectangulaires à enveloppe bambou lavable."
       }
     ]
   },

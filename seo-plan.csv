@@ -4,7 +4,7 @@ url,type,intent,primary_keyword,status,notes
 /trouver-mon-equipement,TOOL,COMMERCIAL,diagnostic equipement sommeil selon position,ACTIVE,Questionnaire interactif position de sommeil / temperature / budget
 /a-propos,ABOUT,INFORMATIONAL,camille delorme methodologie le coin du sommeil,ACTIVE,Page E-E-A-T auteur personne physique et grille technique
 /mentions-legales,LEGAL,INFORMATIONAL,mentions legales affiliation amazon lecoindusommeil,ACTIVE,Informations editeur et mention legale Partenaire Amazon
-/categorie/matelas-hybrides,CATEGORY,COMMERCIAL,comparatif matelas hybrides ressorts et mousse,ACTIVE,Rayon matelas hybrides (densite ressorts zones fermete)
+/categorie/matelas-hybrides,CATEGORY,COMMERCIAL,comparatif matelas hybrides ressorts et mousse,ACTIVE,Rayon matelas hybrides et alternatives fermes
 /categorie/oreillers-ergonomiques,CATEGORY,COMMERCIAL,comparatif oreillers ergonomiques cervicaux,ACTIVE,Rayon oreillers ergonomiques selon morphologie et hauteur
 /categorie/couvertures-lestees,CATEGORY,COMMERCIAL,comparatif couvertures lestees microbilles de verre,ACTIVE,Rayon couvertures lestees par poids et matiere
 /categorie/reveils-simulateurs-aube,CATEGORY,COMMERCIAL,comparatif reveils simulateurs aube progressifs,ACTIVE,Rayon luminotherapie de chevet et reveils progressifs
@@ -16,19 +16,12 @@ url,type,intent,primary_keyword,status,notes
 /guides/comparatif-reveil-simulateur-aube-philips-beurer,GUIDE,COMMERCIAL,reveil simulateur aube intensite lux et spectre chaud,ACTIVE,Comparatif courbe lumineuse lux teinte rouge et ecran nocturne
 /guides/dormir-dans-le-bruit-bouchons-vs-bruit-blanc,GUIDE,INFORMATIONAL,bouchons oreille dB ou machine bruit blanc pour dormir,ACTIVE,Comparaison attenuation SNR dB vs masquage sonore continu
 /guides/couette-ou-surmatelas-chambre-chaude,GUIDE,INFORMATIONAL,quel surmatelas ou couette quand on transpire la nuit,ACTIVE,Grammage g/m2 coton bambou et aeration ressorts/mousse
-/emma-hybride-ii-matelas-140x190,PRODUCT,TRANSACTIONAL,emma hybride ii 140x190 fiche technique,ACTIVE,Matelas hybride 25 cm 5 zones ressorts Edge-to-Edge
-/hypnia-bien-etre-supreme-140x190,PRODUCT,TRANSACTIONAL,hypnia bien etre supreme 140x190 caracteristiques,ACTIVE,Matelas hybride 30 cm latex naturel et 7 zones
-/tempur-original-oreiller-ergonomique,PRODUCT,TRANSACTIONAL,tempur original oreiller ergonomique cervical avis technique,ACTIVE,Oreiller viscoelastique profil vague tailles S M L
-/blackroll-recovery-pillow-ergonomique,PRODUCT,TRANSACTIONAL,blackroll recovery pillow fiche technique dimensions,ACTIVE,Oreiller compact ergonomique mousse perforee voyage et maison
-/ynm-couverture-lestee-bambou-7kg,PRODUCT,TRANSACTIONAL,ynm couverture lestee bambou 7kg microbilles,ACTIVE,Couverture lestee respirante en viscose de bambou 7 couches
-/senso-rex-couverture-lestee-coton-7kg,PRODUCT,TRANSACTIONAL,senso rex couverture lestee coton microbilles verre,ACTIVE,Couverture lestee coton certifiee OEKO-TEX fabrication UE
-/philips-eveil-lumiere-hf3531,PRODUCT,TRANSACTIONAL,philips eveil lumiere hf3531 300 lux fiche technique,ACTIVE,Simulateur aube et crepuscule 300 lux 20 paliers
-/beurer-wl50-reveil-simulateur-aube,PRODUCT,TRANSACTIONAL,beurer wl 50 simulateur aube bluetooth caracteristiques,ACTIVE,Reveil simulateur aube compact avec batterie et RGB
-/loop-quiet-2-bouchons-sommeil,PRODUCT,TRANSACTIONAL,loop quiet 2 bouchons oreille 24 db sommeil,ACTIVE,Bouchons silicone souple 24 dB SNR dormeurs lateraux
-/manta-sleep-mask-3d-occultant,PRODUCT,TRANSACTIONAL,manta sleep mask masque nuit 3d cils,ACTIVE,Masque occultant coques 3D ajustables zero pression yeux
-/lectrofan-evo-machine-bruit-blanc,PRODUCT,TRANSACTIONAL,lectrofan evo machine bruit blanc 22 sons,ACTIVE,Generateur bruits blancs roses bruns non boucles
-/dodo-couette-temperee-climat-220x240,PRODUCT,TRANSACTIONAL,dodo couette temperee climat coton fiche technique,ACTIVE,Couette temperee fibre creuse et coton fabrique en France
-/linenspa-surmatelas-memoire-gel-7cm,PRODUCT,TRANSACTIONAL,linenspa surmatelas memoire forme gel 7cm,ACTIVE,Surmatelas mousse viscoelastique infusage gel CertiPUR-US
+/emma-matelas-one-140x190,PRODUCT,TRANSACTIONAL,emma matelas one 140x190 18cm fiche technique,ACTIVE,Matelas mousse Airgocell et memoire de forme 18 cm ferme medium
+/morphea-victoria-matelas-hybride-140x190,PRODUCT,TRANSACTIONAL,morphea victoria matelas hybride 140x190 713 ressorts,ACTIVE,Matelas hybride 30 cm 713 ressorts ensaches Air Memory 55 kg/m3
+/novilla-graphene-matelas-hybride-140x190,PRODUCT,TRANSACTIONAL,novilla matelas hybride graphene eurotop 140x190 30cm,ACTIVE,Matelas hybride 30 cm ressorts ensaches bords renforces AiryFlow
+/tempur-aspera-oreiller-ergonomique-m,PRODUCT,TRANSACTIONAL,tempur oreiller aspera m 50x31 10 7 cm,ACTIVE,Oreiller cervical mousse memoire de forme ferme double hauteur
+/blackroll-recovery-pillow-50x30,PRODUCT,TRANSACTIONAL,blackroll recovery pillow 50x30 fiche technique,ACTIVE,Oreiller ergonomique mousse viscose fabrique Allemagne avec sac voyage
+/bedstory-oreillers-bambou-lot-2-60x60,PRODUCT,TRANSACTIONAL,bedstory oreiller 60x60 lot de 2 fibres bambou,ACTIVE,Lot de 2 oreillers 60x60 fibres de bambou housse amovible
 ,HEAD_TERM,COMMERCIAL,meilleur matelas,LATER,Requete generaliste verrouillee par grands comparateurs - differee
 ,HEAD_TERM,COMMERCIAL,oreiller,LATER,Requete generique trop large - differee
 ,HEAD_TERM,COMMERCIAL,couverture lestee,LATER,Requete generique ciblee plus tard apres autorite du domaine

@@ -28,14 +28,7 @@ const CATEGORY_ICONS: Record<string, React.ReactNode> = {
 };
 
 export default function HomePage() {
-  const featuredProducts = [
-    products[0],
-    products[2],
-    products[4],
-    products[6],
-    products[8],
-    products[11],
-  ].filter(Boolean);
+  const featuredProducts = products;
 
   return (
     <div>

@@ -76,7 +76,9 @@ for (const file of files) {
 
   if (file.endsWith(".html")) {
     const amazonLinks =
-      content.match(/<a\b[^>]*href="https:\/\/www\.amazon\.fr[^"]*"[^>]*>/gi) || [];
+      content.match(
+        /<a\b[^>]*href="https:\/\/(?:www\.amazon\.fr|link\.amazon|amzn\.to)[^"]*"[^>]*>/gi
+      ) || [];
     for (const tag of amazonLinks) {
       if (
         !/target="_blank"/.test(tag) ||

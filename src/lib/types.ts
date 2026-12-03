@@ -35,8 +35,9 @@ export interface SleepProduct {
   /** Tranche budgétaire indicative uniquement (jamais de prix Amazon exact) */
   priceRange: "€" | "€€" | "€€€" | "€€€€";
   priceIndication: string;
-  /** ASIN officiel si vérifié ; sinon amazonQuery génère la recherche ciblée sur Amazon.fr */
+  /** ASIN officiel si vérifié ; affiliateUrl si lien court officiel ; sinon amazonQuery */
   amazonAsin?: string;
+  affiliateUrl?: string;
   amazonQuery: string;
   /** Visuel local SVG/composant ou image locale statique sans dépendance externe instable */
   visualKey: string;
@@ -65,7 +66,7 @@ export interface SleepGuide {
   publishedAt: string;
   updatedAt: string;
   featuredProductSlugs: string[];
-  starProductSlug: string;
+  starProductSlug?: string;
   comparisonColumns: string[];
   faqs: GuideFAQ[];
   seoTitle: string;
