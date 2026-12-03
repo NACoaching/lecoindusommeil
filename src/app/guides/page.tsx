@@ -1,0 +1,66 @@
+import React from "react";
+import Link from "next/link";
+import { Metadata } from "next";
+import { ArrowRight, BookOpen } from "lucide-react";
+import { guides, categories } from "@/lib/data";
+import { SITE_CONFIG } from "@/config/site";
+import AuthorBadge from "@/components/AuthorBadge";
+
+export const metadata: Metadata = {
+  title: "Guides comparatifs & dossiers techniques sommeil",
+  description:
+    "Tous nos dossiers pratiques et comparatifs techniques pour choisir votre matelas hybride, oreiller ergonomique, couverture lestée ou simulateur d'aube.",
+  alternates: {
+    canonical: `${SITE_CONFIG.domain}/guides`,
+  },
+};
+
+export default function GuidesIndexPage() {
+  return (
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-10">
+      <header className="space-y-4 max-w-3xl">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#efedf6] text-[#544f70] border border-[#d5d0e6]">
+          <BookOpen className="w-3.5 h-3.5" />
+          Dossiers thématiques
+        </span>
+        <h1 className="text-3xl sm:text-4xl font-bold text-[#1f2622]">
+          Guides comparatifs &amp; repères techniques
+        </h1>
+        <p className="text-base text-[#4c5650] leading-relaxed">
+          Chaque guide traite une problématique précise avec des critères vérifiables (épaisseur,
+          hauteur en cm, ratio de poids, lux, décibels SNR ou grammage g/m²) sans doublon entre
+          rayons.
+        </p>
+      </header>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {guides.map((guide) => {
+          const cat = categories.find((c) => c.slug === guide.categorySlug);
+          return (
+            <Link
+              key={guide.id}
+              href={`/guides/${guide.slug}`}
+              className="sage-card rounded-2xl p-6 flex flex-col justify-between gap-4"
+            >
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2 text-xs">
+                  <span className="px-2.5 py-0.5 rounded-full bg-[#eef3ef] text-[#22463c] font-semibold">
+                    {cat?.shortName || "Guide"}
+                  </span>
+                  <span className="text-[#5b665f]">{guide.readingTime}</span>
+                </div>
+                <h2 className="text-xl font-bold text-[#1f2622] leading-snug">{guide.title}</h2>
+                <p className="text-sm text-[#4c5650] leading-relaxed">{guide.excerpt}</p>
+              </div>
+              <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2f5d50]">
+                Lire le dossier <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
+          );
+        })}
+      </div>
+
+      <AuthorBadge />
+    </div>
+  );
+}

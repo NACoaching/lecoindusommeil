@@ -1,0 +1,86 @@
+{
+  "matelas-hybrides": [
+    {
+      "question": "Pourquoi choisir un matelas hybride plutôt qu'un tout mousse ?",
+      "answer": "La base en ressorts ensachés crée des canaux d'air permanents qui évacuent mieux la chaleur corporelle que des blocs de mousse pleins, tout en offrant un rebond plus franc pour changer de position."
+    },
+    {
+      "question": "Quelle épaisseur minimale privilégier sur un matelas hybride adulte ?",
+      "answer": "Une épaisseur totale d'au moins 24 à 25 cm permet de combiner une vraie hauteur de ressorts ensachés avec des couches d'accueil suffisamment épaisses pour ne pas talonner au niveau des hanches."
+    },
+    {
+      "question": "Les ressorts ensachés réduisent-ils les mouvements à deux ?",
+      "answer": "Oui : chaque ressort étant logé dans son propre sachet textile, la compression reste localisée autour du point d'appui au lieu de se propager à l'ensemble du plateau comme sur les anciens ressorts biconiques."
+    }
+  ],
+  "oreillers-ergonomiques": [
+    {
+      "question": "Faut-il prendre la même hauteur d'oreiller sur le dos et sur le côté ?",
+      "answer": "Non. Sur le côté, l'oreiller doit combler toute la largeur de l'épaule (souvent 10 à 13 cm d'épaisseur utile), alors que sur le dos une hauteur modérée (7 à 10 cm) évite de fléchir le menton vers le thorax."
+    },
+    {
+      "question": "La mousse à mémoire de forme tient-elle plus chaud que le latex ?",
+      "answer": "La mousse viscoélastique classique épouse étroitement la tête et peut retenir davantage la chaleur, sauf lorsqu'elle est perforée ou associée à une housse respirante (coton, polyester micro-aéré ou Tencel)."
+    },
+    {
+      "question": "Peut-on laver un bloc de mousse viscoélastique en machine ?",
+      "answer": "Jamais. L'eau chaude et l'essorage détruisent la structure cellulaire de la mousse à mémoire de forme ; seule la housse amovible extérieure doit être lavée en machine selon l'étiquette."
+    }
+  ],
+  "couvertures-lestees": [
+    {
+      "question": "Comment calculer le poids adapté d'une couverture lestée ?",
+      "answer": "Le repère ergonomique courant consiste à viser environ 10 % de son poids corporel (fourchette de 8 à 12 %). Un modèle de 7 kg correspond ainsi typiquement à un gabarit autour de 60 à 75 kg."
+    },
+    {
+      "question": "Quelle différence entre microbilles de verre et granulés plastiques ?",
+      "answer": "Les microbilles de verre sont beaucoup plus fines et plus denses : la couverture reste souple, silencieuse quand on bouge et moins épaisse qu'un modèle rempli de billes de polypropylène."
+    },
+    {
+      "question": "Pourquoi vérifier la dimension des carreaux matelassés ?",
+      "answer": "Plus les compartiments cousus sont petits (10 × 10 cm ou 12 × 12 cm), moins les microbilles peuvent glisser vers les bords pendant la nuit."
+    }
+  ],
+  "reveils-simulateurs-aube": [
+    {
+      "question": "Combien de lux faut-il pour un simulateur d'aube efficace ?",
+      "answer": "Un modèle montant autour de 250 à 300 lux à distance de chevet (~40–50 cm) suffit pour signaler le lever du jour à travers les paupières fermées sans devoir égaler une lampe de luminothérapie diurne à 10 000 lux."
+    },
+    {
+      "question": "Pourquoi le passage par le rouge-orangé est-il important ?",
+      "answer": "Une progression qui démarre dans les tons rouges/ambre avant de monter vers le jaune clair évite le choc visuel brutal des LED blanches froides qui allument directement la pièce."
+    },
+    {
+      "question": "L'affichage de l'heure reste-t-il allumé toute la nuit ?",
+      "answer": "Sur les meilleurs modèles, la luminosité de l'écran s'adapte automatiquement à l'obscurité ou peut être complètement coupée afin de ne pas diffuser de lumière parasite dans la chambre."
+    }
+  ],
+  "isolation-sensorielle": [
+    {
+      "question": "Que signifie l'indice SNR dB sur des bouchons d'oreille ?",
+      "answer": "Le SNR (Single Number Rating) mesure l'atténuation acoustique moyenne certifiée en décibels : par exemple, un SNR de 24 dB réduit nettement le bruit ambiant tout en laissant entendre une alarme proche."
+    },
+    {
+      "question": "Quel avantage apporte un masque de nuit 3D par rapport à un masque plat ?",
+      "answer": "Les coques thermoformées créent un dôme vide devant les yeux : on peut ouvrir ou fermer les paupières librement pendant le sommeil paradoxal sans frottement sur les cils."
+    },
+    {
+      "question": "Pourquoi choisir un bruit blanc non bouclé plutôt qu'une piste audio sur téléphone ?",
+      "answer": "Un générateur dédié synthétise ou diffuse un flux continu sans coupure de boucle perceptible toutes les 30 secondes et évite d'avoir un écran ou des notifications près du lit."
+    }
+  ],
+  "confort-thermique": [
+    {
+      "question": "Quel grammage de couette choisir pour une chambre entre 18 et 21 °C ?",
+      "answer": "Une couette tempérée synthétique se situe généralement entre 250 et 300 g/m², ce qui offre un bon compromis de chaleur sans provoquer de sudation excessive dans un logement chauffé."
+    },
+    {
+      "question": "Un surmatelas peut-il sauver un matelas qui s'est affaissé au milieu ?",
+      "answer": "Non : un surmatelas suit toujours la courbure du support en dessous. Il sert à assouplir un matelas trop ferme ou améliorer l'accueil thermique, mais ne corrige pas un creux structurel."
+    },
+    {
+      "question": "Pourquoi privilégier un piquage cloisonné ou en carreaux sur une couette ?",
+      "answer": "Le piquage en carreaux maintient le garnissage uniformément réparti dans chaque zone et évite la formation de paquets après plusieurs lavages."
+    }
+  ]
+}

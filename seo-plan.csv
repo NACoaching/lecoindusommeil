@@ -1,0 +1,36 @@
+url,type,intent,primary_keyword,status,notes
+/,HOME,INFORMATIONAL,equipement sommeil comparatif ergonomique,ACTIVE,Page d'accueil editoriale et orientation par profil de dormeur
+/guides,GUIDES_INDEX,INFORMATIONAL,guides achat literie et equipement sommeil,ACTIVE,Hub de tous les guides comparatifs et pratiques
+/trouver-mon-equipement,TOOL,COMMERCIAL,diagnostic equipement sommeil selon position,ACTIVE,Questionnaire interactif position de sommeil / temperature / budget
+/a-propos,ABOUT,INFORMATIONAL,camille delorme methodologie le coin du sommeil,ACTIVE,Page E-E-A-T auteur personne physique et grille technique
+/mentions-legales,LEGAL,INFORMATIONAL,mentions legales affiliation amazon lecoindusommeil,ACTIVE,Informations editeur et mention legale Partenaire Amazon
+/categorie/matelas-hybrides,CATEGORY,COMMERCIAL,comparatif matelas hybrides ressorts et mousse,ACTIVE,Rayon matelas hybrides (densite ressorts zones fermete)
+/categorie/oreillers-ergonomiques,CATEGORY,COMMERCIAL,comparatif oreillers ergonomiques cervicaux,ACTIVE,Rayon oreillers ergonomiques selon morphologie et hauteur
+/categorie/couvertures-lestees,CATEGORY,COMMERCIAL,comparatif couvertures lestees microbilles de verre,ACTIVE,Rayon couvertures lestees par poids et matiere
+/categorie/reveils-simulateurs-aube,CATEGORY,COMMERCIAL,comparatif reveils simulateurs aube progressifs,ACTIVE,Rayon luminotherapie de chevet et reveils progressifs
+/categorie/isolation-sensorielle,CATEGORY,COMMERCIAL,equipement isolation bruit et lumiere pour dormir,ACTIVE,Rayon bouchons sommeil masques 3D et bruit blanc
+/categorie/confort-thermique,CATEGORY,COMMERCIAL,surmatelas et couettes thermoregulatrices chambre,ACTIVE,Rayon gestion thermique du couchage (TOG grammage gel)
+/guides/choisir-matelas-hybride-mal-de-dos,GUIDE,COMMERCIAL,quel matelas hybride choisir quand on a mal au dos,ACTIVE,Analyse zones de confort densite kg/m3 et soutien lombaire
+/guides/oreiller-cervical-dormir-sur-le-cote,GUIDE,COMMERCIAL,hauteur oreiller ergonomique pour dormir sur le cote,ACTIVE,Calcul largeur epaule hauteur en cm et maintien cervical
+/guides/comment-choisir-poids-couverture-lestee,GUIDE,INFORMATIONAL,quel poids choisir pour une couverture lestee adulte,ACTIVE,Regle des 10 pourcent poids corporel et repartition carreaux
+/guides/comparatif-reveil-simulateur-aube-philips-beurer,GUIDE,COMMERCIAL,reveil simulateur aube intensite lux et spectre chaud,ACTIVE,Comparatif courbe lumineuse lux teinte rouge et ecran nocturne
+/guides/dormir-dans-le-bruit-bouchons-vs-bruit-blanc,GUIDE,INFORMATIONAL,bouchons oreille dB ou machine bruit blanc pour dormir,ACTIVE,Comparaison attenuation SNR dB vs masquage sonore continu
+/guides/couette-ou-surmatelas-chambre-chaude,GUIDE,INFORMATIONAL,quel surmatelas ou couette quand on transpire la nuit,ACTIVE,Grammage g/m2 coton bambou et aeration ressorts/mousse
+/emma-hybride-ii-matelas-140x190,PRODUCT,TRANSACTIONAL,emma hybride ii 140x190 fiche technique,ACTIVE,Matelas hybride 25 cm 5 zones ressorts Edge-to-Edge
+/hypnia-bien-etre-supreme-140x190,PRODUCT,TRANSACTIONAL,hypnia bien etre supreme 140x190 caracteristiques,ACTIVE,Matelas hybride 30 cm latex naturel et 7 zones
+/tempur-original-oreiller-ergonomique,PRODUCT,TRANSACTIONAL,tempur original oreiller ergonomique cervical avis technique,ACTIVE,Oreiller viscoelastique profil vague tailles S M L
+/blackroll-recovery-pillow-ergonomique,PRODUCT,TRANSACTIONAL,blackroll recovery pillow fiche technique dimensions,ACTIVE,Oreiller compact ergonomique mousse perforee voyage et maison
+/ynm-couverture-lestee-bambou-7kg,PRODUCT,TRANSACTIONAL,ynm couverture lestee bambou 7kg microbilles,ACTIVE,Couverture lestee respirante en viscose de bambou 7 couches
+/senso-rex-couverture-lestee-coton-7kg,PRODUCT,TRANSACTIONAL,senso rex couverture lestee coton microbilles verre,ACTIVE,Couverture lestee coton certifiee OEKO-TEX fabrication UE
+/philips-eveil-lumiere-hf3531,PRODUCT,TRANSACTIONAL,philips eveil lumiere hf3531 300 lux fiche technique,ACTIVE,Simulateur aube et crepuscule 300 lux 20 paliers
+/beurer-wl50-reveil-simulateur-aube,PRODUCT,TRANSACTIONAL,beurer wl 50 simulateur aube bluetooth caracteristiques,ACTIVE,Reveil simulateur aube compact avec batterie et RGB
+/loop-quiet-2-bouchons-sommeil,PRODUCT,TRANSACTIONAL,loop quiet 2 bouchons oreille 24 db sommeil,ACTIVE,Bouchons silicone souple 24 dB SNR dormeurs lateraux
+/manta-sleep-mask-3d-occultant,PRODUCT,TRANSACTIONAL,manta sleep mask masque nuit 3d cils,ACTIVE,Masque occultant coques 3D ajustables zero pression yeux
+/lectrofan-evo-machine-bruit-blanc,PRODUCT,TRANSACTIONAL,lectrofan evo machine bruit blanc 22 sons,ACTIVE,Generateur bruits blancs roses bruns non boucles
+/dodo-couette-temperee-climat-220x240,PRODUCT,TRANSACTIONAL,dodo couette temperee climat coton fiche technique,ACTIVE,Couette temperee fibre creuse et coton fabrique en France
+/linenspa-surmatelas-memoire-gel-7cm,PRODUCT,TRANSACTIONAL,linenspa surmatelas memoire forme gel 7cm,ACTIVE,Surmatelas mousse viscoelastique infusage gel CertiPUR-US
+,HEAD_TERM,COMMERCIAL,meilleur matelas,LATER,Requete generaliste verrouillee par grands comparateurs - differee
+,HEAD_TERM,COMMERCIAL,oreiller,LATER,Requete generique trop large - differee
+,HEAD_TERM,COMMERCIAL,couverture lestee,LATER,Requete generique ciblee plus tard apres autorite du domaine
+,HEAD_TERM,COMMERCIAL,simulateur d aube,LATER,Requete generique ciblee apres consolidation des guides comparatifs
+,HEAD_TERM,COMMERCIAL,meilleure couette,LATER,Requete generaliste verrouillee - differee

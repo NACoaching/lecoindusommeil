@@ -1,0 +1,139 @@
+[
+  {
+    "id": "cat-matelas",
+    "slug": "matelas-hybrides",
+    "name": "Matelas Hybrides",
+    "shortName": "Matelas",
+    "description": "Comparatifs techniques des matelas combinant ressorts ensachés et mousses haute densité : zones de confort, épaisseur, ventilation et soutien postural.",
+    "icon": "BedDouble",
+    "tagline": "Ressorts ensachés & accueil mousse",
+    "accentTone": "sage",
+    "subCategories": [
+      {
+        "id": "ressorts-memoire",
+        "label": "Ressorts & Mémoire de forme",
+        "description": "Combinaison indépendance de couchage et allègement des points d'appui."
+      },
+      {
+        "id": "ressorts-latex",
+        "label": "Ressorts & Latex",
+        "description": "Accueil plus dynamique et circulation d'air renforcée."
+      }
+    ]
+  },
+  {
+    "id": "cat-oreillers",
+    "slug": "oreillers-ergonomiques",
+    "name": "Oreillers Ergonomiques",
+    "shortName": "Oreillers",
+    "description": "Analyse des oreillers cervicaux selon la hauteur en cm, la densité de mousse viscoélastique ou perforée et la position de sommeil dominante.",
+    "icon": "AlignVerticalSpaceAround",
+    "tagline": "Alignement cervical & morphologie",
+    "accentTone": "lavender",
+    "subCategories": [
+      {
+        "id": "vague-cervicale",
+        "label": "Profil vague cervicale",
+        "description": "Double hauteur pour adapter le soutien au creux de la nuque."
+      },
+      {
+        "id": "compact-nomade",
+        "label": "Compact & Perforé",
+        "description": "Format polyvalent avec canaux de ventilation."
+      }
+    ]
+  },
+  {
+    "id": "cat-couvertures",
+    "slug": "couvertures-lestees",
+    "name": "Couvertures Lestées",
+    "shortName": "Couvertures",
+    "description": "Comparatif des couvertures lestées à microbilles de verre : calcul du poids adapté (~10 % du poids corporel), taille des carreaux et respirabilité textile.",
+    "icon": "Layers",
+    "tagline": "Microbilles de verre & coton/bambou",
+    "accentTone": "sage",
+    "subCategories": [
+      {
+        "id": "bambou-frais",
+        "label": "Viscose de bambou",
+        "description": "Enveloppe fluide conçue pour limiter l'accumulation de chaleur."
+      },
+      {
+        "id": "coton-oeko",
+        "label": "Coton certifié",
+        "description": "Toucher naturel respirant à matelassage compartimenté."
+      }
+    ]
+  },
+  {
+    "id": "cat-reveils",
+    "slug": "reveils-simulateurs-aube",
+    "name": "Réveils Simulateurs d'Aube",
+    "shortName": "Simulateurs d'aube",
+    "description": "Comparatif technique des réveils lumineux progressifs : intensité en lux, spectre chaud rouge-orangé, extinction nocturne de l'écran et options sonores.",
+    "icon": "Sunrise",
+    "tagline": "Courbe lumineuse & spectre chaud",
+    "accentTone": "lavender",
+    "subCategories": [
+      {
+        "id": "aube-haut-lux",
+        "label": "Haute intensité (≥ 250 lux)",
+        "description": "Progression lumineuse étendue pour chambres peu exposées."
+      },
+      {
+        "id": "aube-compact",
+        "label": "Compact & Ambiance",
+        "description": "Format chevet polyvalent avec mode veilleuse et lecture."
+      }
+    ]
+  },
+  {
+    "id": "cat-isolation",
+    "slug": "isolation-sensorielle",
+    "name": "Isolation Sensorielle",
+    "shortName": "Bruit & Lumière",
+    "description": "Équipements pour calmer l'environnement de la chambre : bouchons d'oreille à atténuation dB SNR, masques 3D sans appui oculaire et machines à bruit blanc.",
+    "icon": "VolumeX",
+    "tagline": "Bouchons dB, masques 3D & bruit blanc",
+    "accentTone": "sage",
+    "subCategories": [
+      {
+        "id": "bouchons-db",
+        "label": "Bouchons d'oreille",
+        "description": "Atténuation passive calibrée et profil plat latéral."
+      },
+      {
+        "id": "masques-3d",
+        "label": "Masques occultants 3D",
+        "description": "Coques creuses préservant le battement des paupières."
+      },
+      {
+        "id": "bruit-blanc",
+        "label": "Générateurs sonores",
+        "description": "Masquage acoustique continu sans boucle audible."
+      }
+    ]
+  },
+  {
+    "id": "cat-thermique",
+    "slug": "confort-thermique",
+    "name": "Confort Thermique du Lit",
+    "shortName": "Thermorégulation",
+    "description": "Couettes tempérées et surmatelas respirants analysés par grammage g/m², indice TOG, piquage cloisonné et densité de mousse ventilée.",
+    "icon": "ThermometerSnowflake",
+    "tagline": "Grammage g/m², gel & aération",
+    "accentTone": "lavender",
+    "subCategories": [
+      {
+        "id": "couettes-temperees",
+        "label": "Couettes tempérées",
+        "description": "Équilibre thermique pour chambres autour de 18 à 21 °C."
+      },
+      {
+        "id": "surmatelas-ventiles",
+        "label": "Surmatelas ventilés",
+        "description": "Couche d'accueil de 5 à 8 cm pour assouplir un matelas trop ferme."
+      }
+    ]
+  }
+]
