@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgMask" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1efe6" />
+      <stop offset="55%" stop-color="#f8f7f2" />
+      <stop offset="100%" stop-color="#e5e2ee" />
+    </linearGradient>
+    <linearGradient id="strapGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9ccd1" />
+      <stop offset="50%" stop-color="#e2e4e8" />
+      <stop offset="100%" stop-color="#c9ccd1" />
+    </linearGradient>
+    <radialGradient id="cupGrad" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#3e4249" />
+      <stop offset="100%" stop-color="#5a5f68" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgMask)" />
+  <ellipse cx="400" cy="455" rx="235" ry="28" fill="#1f2622" fill-opacity="0.08" />
+  <!-- Bandeau textile arriere -->
+  <path d="M135 280 C135 205, 665 205, 665 280 L665 340 C665 405, 135 405, 135 340 Z" fill="#2d3138" />
+  <!-- Face avant textile gris clair + pont nasal -->
+  <path d="M128 290 C128 240, 672 240, 672 290 L672 342 C672 385, 515 398, 435 380 C412 374, 388 374, 365 380 C285 398, 128 385, 128 342 Z" fill="url(#strapGrad)" stroke="#b3b7be" stroke-width="3" />
+  <!-- Coques oculaires 3D creuses -->
+  <ellipse cx="290" cy="316" rx="88" ry="62" fill="#464b53" stroke="#2d3138" stroke-width="5" />
+  <ellipse cx="290" cy="316" rx="54" ry="34" fill="url(#cupGrad)" />
+  <ellipse cx="510" cy="316" rx="88" ry="62" fill="#464b53" stroke="#2d3138" stroke-width="5" />
+  <ellipse cx="510" cy="316" rx="54" ry="34" fill="url(#cupGrad)" />
+  <!-- Reflets doux sur les coques 3D -->
+  <path d="M232 284 C260 264, 320 264, 348 284" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round" />
+  <path d="M452 284 C480 264, 540 264, 568 284" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round" />
+</svg>

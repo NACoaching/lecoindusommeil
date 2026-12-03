@@ -435,5 +435,242 @@
     "targetAudience": "Dormeurs voulant un simulateur d'aube sobre, sans Bluetooth ni gadget superflu, centré sur la transition lumineuse.",
     "technicalVerdict": "Une alternative épurée et sans fioritures signée Lumie, idéale pour ceux qui ne veulent ni radio complexe ni enceinte Bluetooth sur leur table de nuit.",
     "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-loop-quiet-2",
+    "slug": "loop-quiet-2-bouchons-sommeil",
+    "title": "Loop Quiet 2 Bouchons d'Oreille Sommeil (24 dB SNR)",
+    "brand": "Loop",
+    "categorySlug": "isolation-sensorielle",
+    "subCategory": "bouchons-db",
+    "subCategoryLabel": "Bouchons d'oreille",
+    "badge": "24 dB SNR · Silicone",
+    "tagline": "Réduction de bruit certifiée 24 dB (SNR) en silicone souple flexible, réutilisable et lavable",
+    "description": "Les bouchons d'oreille Loop Quiet 2 atténuent les bruits ambiants de 24 dB (SNR) grâce à leur anneau plat en silicone souple qui reste affleurant au pavillon de l'oreille. Réutilisables et lavables, ils conviennent aux dormeurs gênés par le voisinage, la rue ou les déplacements.",
+    "priceRange": "€",
+    "priceIndication": "Moins de 30 €",
+    "affiliateUrl": "https://link.amazon/B08zJUMvA",
+    "amazonQuery": "Loop Quiet 2 bouchons oreille sommeil",
+    "imageUrl": "/images/products/loop-quiet-2.jpg",
+    "visualKey": "earplugs-loop",
+    "certifications": ["Atténuation 24 dB SNR"],
+    "sleepPositions": ["Côté", "Dos", "Voyage"],
+    "pros": [
+      "Atténuation calibrée de 24 dB (SNR) réduisant nettement le bruit ambiant",
+      "Silicone flexible au profil plat pensé pour dormir sur le côté sans appui douloureux",
+      "Réutilisables et faciles à laver contrairement aux bouchons en mousse jetables",
+      "Disponibles en plusieurs coloris sobres (Noir, Blanc, Menthe, Lavande)"
+    ],
+    "cons": [
+      "Ne coupent pas totalement les vibrations très graves ou ronflements très puissants tout près",
+      "Nécessitent de bien choisir la taille d'embout adaptée à son conduit auditif"
+    ],
+    "specs": [
+      { "label": "Réduction de bruit", "value": "24 dB (SNR)" },
+      { "label": "Matériau", "value": "Silicone souple flexible" },
+      { "label": "Entretien", "value": "Lavables et réutilisables" },
+      { "label": "Usages", "value": "Sommeil, concentration, voyage" }
+    ],
+    "targetAudience": "Dormeurs sur le côté ou voyageurs cherchant une protection auditive souple et lavable au quotidien.",
+    "technicalVerdict": "L'ergonomie plate en silicone supprime l'effet tige rigide contre l'oreiller tout en assurant une atténuation chiffrée à 24 dB SNR.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-manta-mask",
+    "slug": "manta-sleep-mask-3d-occultant",
+    "title": "Manta Sleep Masque de Sommeil 100 % Blackout 3D",
+    "brand": "Manta Sleep",
+    "categorySlug": "isolation-sensorielle",
+    "subCategory": "masques-3d",
+    "subCategoryLabel": "Masques occultants 3D",
+    "badge": "Zéro pression yeux",
+    "tagline": "Coques oculaires 3D réglables individuellement pour une obscurité annoncée à 100 % sans appuyer sur les cils",
+    "description": "Le masque de sommeil Manta Sleep utilise deux coques oculaires profondes repositionnables sur sa sangle afin de s'adapter exactement à l'écartement du visage. Il bloque les filets de lumière tout en laissant les paupières et les cils bouger librement sans contact.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 40 € et 55 €",
+    "affiliateUrl": "https://link.amazon/B06ADYlrp",
+    "amazonQuery": "Manta Sleep Masque de Sommeil",
+    "imageUrl": "/images/products/manta-mask.svg",
+    "visualKey": "mask-3d",
+    "certifications": ["Coques 3D sans pression oculaire"],
+    "sleepPositions": ["Dos", "Côté", "Voyage"],
+    "pros": [
+      "Aucune pression directe sur les globes oculaires ni frottement sur les cils",
+      "Coques ajustables individuellement à la morphologie du nez et des yeux",
+      "Occultation complète annoncée contre la lumière du jour ou les lampadaires",
+      "Existe aussi en pack de 2 unités pour équiper un couple ou voyager"
+    ],
+    "cons": [
+      "Plus épais qu'un masque plat en soie si l'on appuie fortement le côté du visage dans un oreiller dur",
+      "Budget supérieur aux masques basiques d'avion"
+    ],
+    "specs": [
+      { "label": "Architecture", "value": "Coques 3D ajustables (zéro pression oculaire)" },
+      { "label": "Occultation", "value": "100 % Blackout annoncée" },
+      { "label": "Réglage", "value": "Coupe et écartement des coques modulables" },
+      { "label": "Format", "value": "Vendu à l'unité (ou lot de 2)" }
+    ],
+    "targetAudience": "Dormeurs légers, travailleurs de nuit et voyageurs sensibles au moindre rai de lumière.",
+    "technicalVerdict": "La modularité des coques 3D élimine les deux défauts des masques plats : la fuite de lumière sur l'arête du nez et la pression sur les paupières.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-lectrofan-evo",
+    "slug": "lectrofan-evo-machine-bruit-blanc",
+    "title": "LectroFan Evo ASM1020-WW Machine à Bruit Blanc (22 Sons)",
+    "brand": "LectroFan",
+    "categorySlug": "isolation-sensorielle",
+    "subCategory": "bruit-blanc",
+    "subCategoryLabel": "Générateurs sonores",
+    "badge": "22 sons non bouclés",
+    "tagline": "Générateur de 22 bruits de ventilateur et bruits blancs uniques sans boucle audio avec minuterie",
+    "description": "Le LectroFan Evo (référence ASM1020-WW) génère en continu 22 ambiances sonores non bouclées — bruits de ventilateurs et variations de bruits blancs — avec minuterie de sommeil intégrée et adaptateurs secteur internationaux (prises EU, UK et US fournies).",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 85 € et 115 €",
+    "affiliateUrl": "https://link.amazon/B05yjG6rH",
+    "amazonQuery": "LectroFan Evo ASM1020-WW",
+    "imageUrl": "/images/products/lectrofan-evo.jpg",
+    "visualKey": "sound-machine",
+    "certifications": ["Prises EU, UK & US incluses"],
+    "sleepPositions": ["Tous profils", "Voyage"],
+    "pros": [
+      "22 sons uniques synthétisés sans coupure ni boucle répétitive audible",
+      "Minuterie de sommeil intégrée pour programmer l'extinction",
+      "Modèle international livré avec prises EU, UK et US (pratique en déplacement)",
+      "Format compact disponible en coloris Blanc ou Noir"
+    ],
+    "cons": [
+      "Budget nettement plus élevé qu'une petite enceinte de bruit blanc d'entrée de gamme",
+      "Diffuse uniquement du masquage sonore (pas de veilleuse lumineuse)"
+    ],
+    "specs": [
+      { "label": "Référence", "value": "LectroFan Evo ASM1020-WW" },
+      { "label": "Sons intégrés", "value": "22 sons uniques non bouclés (ventilateurs & bruits blancs)" },
+      { "label": "Fonction arrêt", "value": "Minuterie de sommeil intégrée" },
+      { "label": "Alimentation", "value": "Secteur avec prises EU, UK et US incluses" }
+    ],
+    "targetAudience": "Personnes ne supportant pas les bouchons intra-auriculaires et cherchant un masquage sonore continu sans boucle perceptible.",
+    "technicalVerdict": "Une machine dédiée robuste et sans boucle audio répétitive, particulièrement pertinente pour couvrir les bruits soudains de la rue ou de couloir.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-dodo-niagara",
+    "slug": "dodo-couette-temperee-niagara-220x240",
+    "title": "DODO Couette Tempérée Niagara 220×240 cm (300 g/m²)",
+    "brand": "DODO",
+    "categorySlug": "confort-thermique",
+    "subCategory": "couettes-temperees",
+    "subCategoryLabel": "Couettes tempérées (300 g/m²)",
+    "badge": "Fabriquée en France",
+    "tagline": "Fibre creuse siliconée 300 g/m², enveloppe microfibre anti-acariens certifiée OEKO-TEX, lavable 40 °C",
+    "description": "Fabriquée en France et certifiée OEKO-TEX Standard 100, la couette tempérée DODO Niagara 220×240 cm associe un garnissage en fibre creuse siliconée de 300 g/m² à une enveloppe microfibre 83 traitée anti-acariens. Elle est conçue pour un lit 2 personnes et passe en machine à 40 °C.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 65 € et 100 € en 220×240",
+    "affiliateUrl": "https://link.amazon/B015WZpXm",
+    "amazonQuery": "DODO Couette Temperee Niagara 220x240",
+    "imageUrl": "/images/products/dodo-niagara.jpg",
+    "visualKey": "duvet-temperate",
+    "certifications": ["OEKO-TEX Standard 100", "Fabriquée en France"],
+    "sleepPositions": ["Chambre 18–21 °C", "Lit 2 personnes"],
+    "pros": [
+      "Grammage polyvalent de 300 g/m² en fibre creuse siliconée pour la majorité de l'année",
+      "Fabriquée en France et certifiée OEKO-TEX Standard 100",
+      "Enveloppe microfibre 83 traitée anti-acariens",
+      "Lavable en machine à 40 °C et déclinée en plusieurs dimensions (140×200 à 240×260 cm)"
+    ],
+    "cons": [
+      "Trop chaude en plein été au-delà de 23 °C (préférer une couette été 200 g/m²)",
+      "Enveloppe microfibre moins fraîche au contact qu'une percale 100 % coton"
+    ],
+    "specs": [
+      { "label": "Dimensions", "value": "220 × 240 cm (lit 2 personnes)" },
+      { "label": "Grammage", "value": "300 g/m² (tempérée)" },
+      { "label": "Garnissage", "value": "Fibre creuse siliconée" },
+      { "label": "Enveloppe", "value": "Microfibre 83 anti-acariens" },
+      { "label": "Origine & lavage", "value": "Fabriquée en France · Lavable à 40 °C" }
+    ],
+    "targetAudience": "Chambres tempérées (18–21 °C) recherchant une couette 2 personnes fabriquée en France, facile d'entretien et sans plumes.",
+    "technicalVerdict": "Un grand classique tempéré à 300 g/m² : gonflant durable de la fibre creuse siliconée, certification OEKO-TEX et fabrication française.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-dwr-ete-200",
+    "slug": "dwr-couette-duvet-ete-coton-bio-220x240",
+    "title": "DWR Couette en Duvet Été 220×240 cm (200 g/m², Coton Bio)",
+    "brand": "DWR",
+    "categorySlug": "confort-thermique",
+    "subCategory": "couettes-ete",
+    "subCategoryLabel": "Couettes légères d'été (200 g/m²)",
+    "badge": "200 g/m² · Coton Bio & RDS",
+    "tagline": "Couette légère d'été 200 g/m² en duvet et plumes certifiés RDS avec enveloppe 100 % coton biologique",
+    "description": "La couette d'été DWR 220×240 cm combine un grammage léger de 200 GSM (200 g/m²) en plumes et duvet certifiés RDS avec une enveloppe 100 % coton biologique certifiée OEKO-TEX. Piquée en carreaux, elle est annoncée lavable en machine tout en offrant la légèreté du duvet pour les nuits chaudes.",
+    "priceRange": "€€",
+    "priceIndication": "Entre 65 € et 95 €",
+    "affiliateUrl": "https://link.amazon/B0iiz9fRS",
+    "amazonQuery": "DWR Couette Duvet 220x240 Ete 200GSM Coton Biologique",
+    "imageUrl": "/images/products/dwr-ete-duvet.jpg",
+    "visualKey": "duvet-temperate",
+    "certifications": ["OEKO-TEX", "RDS (Responsible Down Standard)", "100 % Coton Biologique"],
+    "sleepPositions": ["Chambre chaude (> 21 °C)", "Lit 2 personnes"],
+    "pros": [
+      "Enveloppe 100 % coton biologique respirante qui limite l'effet moite la nuit",
+      "Grammage léger 200 g/m² pensé pour l'été et les chambres chauffées",
+      "Double certification vérifiable : OEKO-TEX et RDS sur le garnissage plumes/duvet",
+      "Lavable en machine avec piquage en carreaux maintenant le garnissage en place"
+    ],
+    "cons": [
+      "Insuffisante en plein hiver dans une chambre peu chauffée (< 17 °C)",
+      "Contient des plumes et du duvet (à écarter en cas d'allergie aux plumes)"
+    ],
+    "specs": [
+      { "label": "Dimensions", "value": "220 × 240 cm (2 personnes)" },
+      { "label": "Grammage", "value": "200 g/m² (200 GSM · Été)" },
+      { "label": "Enveloppe", "value": "100 % coton biologique" },
+      { "label": "Garnissage", "value": "Plumes et duvet certifiés RDS" },
+      { "label": "Certifications & entretien", "value": "OEKO-TEX · RDS · Lavable en machine" }
+    ],
+    "targetAudience": "Dormeurs ayant chaud la nuit recherchant une couette d'été respirante en coton biologique et duvet léger.",
+    "technicalVerdict": "L'alliance 200 g/m² + enveloppe 100 % coton bio certifiée OEKO-TEX/RDS répond exactement au besoin de légèreté et de respirabilité estivale.",
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "prod-bedstory-surmatelas-10cm",
+    "slug": "bedstory-surmatelas-memoire-gel-10cm-140x190",
+    "title": "BedStory Surmatelas 140×190 cm Épaisseur 10 cm Mémoire de Forme Gel",
+    "brand": "BedStory",
+    "categorySlug": "confort-thermique",
+    "subCategory": "surmatelas-ventiles",
+    "subCategoryLabel": "Surmatelas gel & ventilés",
+    "badge": "Épaisseur 10 cm",
+    "tagline": "Surmatelas épais de 10 cm en mousse à mémoire de forme infusée de gel ventilée avec housse lavable",
+    "description": "Avec ses 10 cm d'épaisseur, le surmatelas BedStory (140×190 cm) ajoute une couche d'accueil importante sur un matelas jugé trop ferme. Sa mousse haute densité infusée au gel vise à dissiper la chaleur en surface, le tout protégé par une housse hypoallergénique lavable avec sangles élastiques de maintien.",
+    "priceRange": "€€€",
+    "priceIndication": "Entre 110 € et 145 € en 140×190",
+    "affiliateUrl": "https://link.amazon/B05QTx5rL",
+    "amazonQuery": "BedStory Surmatelas 140x190 10cm Gel",
+    "imageUrl": "/images/products/bedstory-surmatelas.jpg",
+    "visualKey": "topper-gel",
+    "certifications": ["Housse hypoallergénique lavable"],
+    "sleepPositions": ["Côté", "Matelas trop ferme"],
+    "pros": [
+      "Épaisseur rare de 10 cm capable de transformer l'accueil d'un matelas très ferme",
+      "Mousse ventilée infusée de gel pour limiter la montée en température au coucher",
+      "Housse hypoallergénique lavable avec sangles élastiques de fixation aux coins",
+      "Existe en plusieurs tailles (90×190, 120×190, 140×190, 140×200 cm)"
+    ],
+    "cons": [
+      "Hauteur de 10 cm qui ajoute une épaisseur importante : vérifier la profondeur des draps-housses",
+      "Ne répare pas un matelas déjà creusé ou affaissé en son centre"
+    ],
+    "specs": [
+      { "label": "Dimensions", "value": "140 × 190 cm (autres tailles disponibles)" },
+      { "label": "Épaisseur", "value": "10 cm" },
+      { "label": "Matériau", "value": "Mousse à mémoire de forme haute densité infusée gel" },
+      { "label": "Housse", "value": "Hypoallergénique lavable avec sangles de maintien" },
+      { "label": "Densité exacte kg/m³", "value": "Non chiffrée sur le titre (UNKNOWN)" }
+    ],
+    "targetAudience": "Dormeurs sur le côté trouvant leur matelas actuel trop dur aux épaules et aux hanches et souhaitant un vrai surmatelas épais avec housse lavable.",
+    "technicalVerdict": "Ses 10 cm avec housse lavable et sangles le distinguent des surmatelas fins sans housse, tout en intégrant une mousse ventilée au gel.",
+    "updatedAt": "2026-12-03"
   }
 ]

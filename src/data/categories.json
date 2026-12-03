@@ -131,13 +131,18 @@
     "subCategories": [
       {
         "id": "couettes-temperees",
-        "label": "Couettes tempérées",
+        "label": "Couettes tempérées (300 g/m²)",
         "description": "Équilibre thermique pour chambres autour de 18 à 21 °C."
       },
       {
+        "id": "couettes-ete",
+        "label": "Couettes légères d'été (200 g/m²)",
+        "description": "Garnissage léger duvet/coton bio pour nuits chaudes."
+      },
+      {
         "id": "surmatelas-ventiles",
-        "label": "Surmatelas ventilés",
-        "description": "Couche d'accueil de 5 à 8 cm pour assouplir un matelas trop ferme."
+        "label": "Surmatelas gel & ventilés",
+        "description": "Couche d'accueil épaisse pour assouplir un matelas ferme."
       }
     ]
   }

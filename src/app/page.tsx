@@ -28,7 +28,9 @@ const CATEGORY_ICONS: Record<string, React.ReactNode> = {
 };
 
 export default function HomePage() {
-  const featuredProducts = products;
+  const featuredProducts = categories
+    .map((cat) => products.find((p) => p.categorySlug === cat.slug))
+    .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
   return (
     <div>

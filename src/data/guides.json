@@ -143,53 +143,63 @@
     "readingTime": "5 min",
     "publishedAt": "2026-12-03",
     "updatedAt": "2026-12-03",
-    "featuredProductSlugs": [],
+    "featuredProductSlugs": [
+      "loop-quiet-2-bouchons-sommeil",
+      "lectrofan-evo-machine-bruit-blanc",
+      "manta-sleep-mask-3d-occultant"
+    ],
+    "starProductSlug": "loop-quiet-2-bouchons-sommeil",
     "comparisonColumns": ["Mécanisme", "Bruits ciblés", "Confort latéral"],
-    "seoTitle": "Bouchons d'oreille dB ou machine bruit blanc pour dormir : lequel choisir ?",
-    "seoDescription": "Comparatif objectif entre atténuation passive (indice dB SNR) et masquage sonore continu non bouclé (bruit blanc, rose, brun) selon les bruits nocturnes.",
+    "seoTitle": "Loop Quiet 2 vs LectroFan Evo vs Manta Sleep : dormir malgré le bruit et la lumière",
+    "seoDescription": "Atténuation 24 dB SNR (Loop Quiet 2), 22 sons non bouclés (LectroFan Evo) ou masque 3D 100 % Blackout (Manta Sleep) : quel équipement choisir selon la nuisance ?",
     "faqs": [
       {
         "question": "Un bouchon de 24 dB empêche-t-il d'entendre le réveil du matin ?",
-        "answer": "En règle générale non : un réveil posé sur la table de nuit dépasse souvent 60 à 70 dB, et l'atténuation de 24 dB laisse passer suffisamment le signal, surtout si vous ajoutez un réveil lumineux ou vibrant."
+        "answer": "En règle générale non : un réveil posé sur la table de nuit dépasse souvent 60 à 70 dB, et l'atténuation de 24 dB des Loop Quiet 2 laisse passer suffisamment le signal, surtout si vous utilisez aussi un réveil lumineux."
       },
       {
         "question": "Quelle est la différence entre bruit blanc, bruit rose et bruit brun ?",
-        "answer": "Le bruit blanc répartit l'énergie sur toutes les fréquences (effet sifflement fin), le bruit rose adoucit les aigus (proche d'une pluie régulière), et le bruit brun renforce les graves (proche d'une cascade lourde), souvent plus agréable pour masquer les bruits de pas ou de circulation."
+        "answer": "Le bruit blanc répartit l'énergie sur toutes les fréquences (effet sifflement fin), le bruit rose adoucit les aigus (proche d'une pluie régulière), et le bruit brun renforce les graves, souvent plus agréable pour masquer les bruits de pas ou de circulation."
       },
       {
         "question": "Peut-on combiner bouchons d'oreille et machine à bruit blanc ?",
-        "answer": "Oui : placer une machine à bruit brun à volume modéré tout en portant des bouchons souples permet parfois de lisser les pics sonores soudains (claquement de porte, ascenseur) que les bouchons seuls laissent percevoir."
+        "answer": "Oui : placer une machine comme le LectroFan Evo à volume modéré tout en portant des bouchons souples permet parfois de lisser les pics sonores soudains (claquement de porte, ascenseur) que les bouchons seuls laissent percevoir."
       }
     ],
-    "content": "<h2>Deux stratégies acoustiques opposées : bloquer ou masquer</h2><p>Face aux réveils nocturnes causés par l'environnement, il faut distinguer l'<strong>isolation passive</strong> (bouchons) du <strong>masquage sonore</strong> (machine à bruit blanc/brun).</p><ul><li><strong>Les bouchons d'oreille</strong> abaissent le volume global entrant dans le conduit auditif (mesuré en <strong>dB SNR</strong>). Ils sont très efficaces contre un bruit continu ou le ronflement modéré à côté de soi, à condition d'avoir un profil plat en silicone souple pour dormir sur le côté.</li><li><strong>Le générateur de bruit blanc/rose/brun</strong> relève légèrement le plancher sonore ambiant avec un son neutre sans boucle audible : le cerveau est beaucoup moins surpris par un bruit soudain dans le couloir ou la rue.</li></ul>"
+    "content": "<h2>Deux stratégies acoustiques opposées : bloquer ou masquer</h2><p>Face aux réveils nocturnes causés par l'environnement, il faut distinguer l'<strong>isolation passive</strong> (bouchons) du <strong>masquage sonore</strong> (machine à bruit blanc).</p><ul><li><strong>Les bouchons Loop Quiet 2 (24 dB SNR) :</strong> leur silicone flexible et plat reste confortable sur le côté, et ils sont lavables et réutilisables pour abaisser le volume global entrant.</li><li><strong>La machine LectroFan Evo ASM1020-WW :</strong> elle diffuse 22 bruits de ventilateurs et bruits blancs uniques sans boucle audio, avec minuterie de sommeil et prises EU/UK/US — idéale si vous ne supportez rien dans les oreilles.</li></ul><div class=\"table-wrap\"><table><thead><tr><th>Équipement</th><th>Approche</th><th>Point technique clé</th><th>Limite principale</th></tr></thead><tbody><tr><td>Loop Quiet 2</td><td>Isolation passive</td><td>Silicone plat 24 dB SNR, lavable</td><td>Laisse passer les vibrations très graves proches</td></tr><tr><td>LectroFan Evo</td><td>Masquage continu</td><td>22 sons uniques non bouclés + minuterie</td><td>Ajoute un fond sonore dans la pièce (à deux)</td></tr><tr><td>Manta Sleep Mask</td><td>Occultation 3D</td><td>Coques ajustables 100 % Blackout sans appui</td><td>Plus épais qu'un masque plat en soie</td></tr></tbody></table></div><h2>Et quand la lumière s'ajoute au bruit ?</h2><p>Si la lumière matinale ou les éclairages de rue s'ajoutent au bruit, le <strong>masque de sommeil Manta Sleep</strong> apporte une occultation 3D complète grâce à ses coques modulables qui n'appuient jamais sur les cils.</p>"
   },
   {
     "id": "guide-chambre-chaude",
     "slug": "couette-ou-surmatelas-chambre-chaude",
-    "title": "Chambre chaude la nuit : quel équipement de lit respirant privilégier ?",
-    "excerpt": "Comment décrypter le grammage g/m² d'une couette, les fibres creuses et les couches mousse/gel d'un surmatelas quand on transpire facilement.",
+    "title": "Chambre chaude la nuit : couette 200 g/m², tempérée 300 g/m² ou surmatelas gel ?",
+    "excerpt": "Comparer le grammage g/m² (DWR Été 200 g/m² coton bio vs DODO Niagara 300 g/m²) et l'accueil ventilé du surmatelas BedStory 10 cm.",
     "categorySlug": "confort-thermique",
-    "readingTime": "4 min",
+    "readingTime": "5 min",
     "publishedAt": "2026-12-03",
     "updatedAt": "2026-12-03",
-    "featuredProductSlugs": [],
-    "comparisonColumns": ["Rôle", "Grammage / Épaisseur", "Respirabilité"],
-    "seoTitle": "Couette ou surmatelas quand on a chaud la nuit : critères de respirabilité",
-    "seoDescription": "Grammage g/m², fibre creuse siliconée, housse coton et mousse ventilée : comment éviter la surchauffe nocturne avec le bon équipement de literie.",
+    "featuredProductSlugs": [
+      "dwr-couette-duvet-ete-coton-bio-220x240",
+      "dodo-couette-temperee-niagara-220x240",
+      "bedstory-surmatelas-memoire-gel-10cm-140x190"
+    ],
+    "starProductSlug": "dwr-couette-duvet-ete-coton-bio-220x240",
+    "comparisonColumns": ["Rôle", "Grammage / Épaisseur", "Certifications"],
+    "seoTitle": "Couette été 200 g/m², tempérée 300 g/m² ou surmatelas gel 10 cm : comparatif",
+    "seoDescription": "DWR Couette Duvet Été 200 GSM Coton Bio, DODO Niagara 300 g/m² ou Surmatelas BedStory 10 cm gel : comment adapter votre literie à la chaleur nocturne.",
     "faqs": [
       {
         "question": "Une couette de 300 g/m² convient-elle toute l'année ?",
-        "answer": "Elle convient de l'automne au printemps dans une chambre maintenue entre 18 et 21 °C. Si la pièce dépasse 23–24 °C en été, un grammage léger de 150 à 200 g/m² ou un simple drap devient préférable."
+        "answer": "Une tempérée 300 g/m² comme la DODO Niagara convient de l'automne au printemps dans une chambre autour de 18 à 21 °C. Si la pièce dépasse 22–23 °C l'été, passer sur une couette 200 g/m² en coton bio comme la DWR limite nettement la transpiration."
       },
       {
         "question": "La mousse à mémoire de forme infusée au gel reste-t-elle froide toute la nuit ?",
-        "answer": "Le gel améliore la conduction thermique au moment du coucher et retarde la montée en chaleur, mais aucune mousse polyuréthane ne reste glacée pendant 8 heures : la présence d'un protège-matelas en coton respirant par-dessus reste déterminante."
+        "answer": "Le gel améliore la dissipation thermique en début de nuit et évite l'effet étuve d'une mousse pleine, mais l'usage d'un drap-housse 100 % coton respirant par-dessus la housse lavable du surmatelas reste indispensable."
       },
       {
-        "question": "Pourquoi éviter les protège-matelas 100 % synthétiques imperméables basiques ?",
-        "answer": "Un film PVC ou polyester non respirant sous le drap-housse bloque la circulation de l'air du matelas ou du surmatelas et crée immédiatement un effet sauna sous le dos."
+        "question": "Un surmatelas de 10 cm nécessite-t-il des draps-housses spéciaux ?",
+        "answer": "Oui : en ajoutant 10 cm (comme sur le BedStory 140×190) à un matelas standard de 20–25 cm, la hauteur totale atteint 30–35 cm. Vérifiez que vos draps-housses possèdent des bonnets d'au moins 35 cm."
       }
     ],
-    "content": "<h2>Distinguer ce qui chauffe par le dessus (couette) et par le dessous (matelas)</h2><p>Avoir trop chaud la nuit vient rarement d'un seul élément. Si la température de votre chambre oscille entre 19 et 22 °C, l'air humide reste piégé soit sous une couette trop épaisse (400 g/m² et plus), soit dans une mousse de couchage peu ventilée.</p><h2>Côté couette : lire le grammage avant le toucher</h2><ul><li><strong>Autour de 150–200 g/m² :</strong> couette légère d'été pour chambres au-dessus de 22 °C.</li><li><strong>Autour de 250–300 g/m² :</strong> couette tempérée polyvalente pour chambres autour de 18–21 °C.</li><li><strong>400 g/m² et plus :</strong> réservée aux chambres froides (15–17 °C).</li></ul><h2>Côté surmatelas : attention aux mousses pleines sans perforation</h2><p>Si vous devez assouplir un matelas trop ferme sans accumuler la chaleur, privilégiez des couches ventilées ou perforées recouvertes d'une housse ou d'un drap-housse 100 % coton ou percale plutôt que de la microfibre synthétique.</p>"
+    "content": "<h2>Distinguer ce qui chauffe par le dessus (couette) et par le dessous (matelas)</h2><p>Avoir trop chaud la nuit vient rarement d'un seul élément : l'humidité corporelle reste piégée soit sous une couette au grammage trop élevé, soit dans une couche de couchage insuffisamment respirante.</p><div class=\"table-wrap\"><table><thead><tr><th>Produit</th><th>Catégorie</th><th>Mesure thermique clé</th><th>Points forts vérifiés</th></tr></thead><tbody><tr><td>DWR Couette Duvet Été</td><td>Couette 220×240</td><td>200 g/m² (200 GSM)</td><td>100 % coton bio, duvet RDS &amp; OEKO-TEX</td></tr><tr><td>DODO Niagara Tempérée</td><td>Couette 220×240</td><td>300 g/m²</td><td>Fibre creuse siliconée, OEKO-TEX, France</td></tr><tr><td>BedStory Surmatelas Gel</td><td>Surmatelas 140×190</td><td>Épaisseur 10 cm</td><td>Mémoire de forme gel ventilée + housse lavable</td></tr></tbody></table></div><h2>Quel équipement choisir selon votre chambre ?</h2><ul><li><strong>Chambre chaude ou transpiration estivale :</strong> la <strong>DWR 200 g/m²</strong> marie un grammage léger à une enveloppe 100 % coton biologique respirante.</li><li><strong>Chambre tempérée 18–21 °C sans plumes :</strong> la <strong>DODO Niagara 300 g/m²</strong> offre un gonflant synthétique durable et un lavage simple à 40 °C.</li><li><strong>Matelas actuel trop dur aux épaules/hanches :</strong> le <strong>surmatelas BedStory 10 cm</strong> adoucit fortement l'accueil tout en intégrant une mousse ventilée au gel et une housse hypoallergénique lavable.</li></ul>"
   }
 ]
