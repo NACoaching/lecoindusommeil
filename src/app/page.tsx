@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   BedDouble,
@@ -75,47 +76,26 @@ export default function HomePage() {
             </div>
           </div>
 
-          <aside className="lg:col-span-5 bg-white rounded-3xl border border-[#dfe2d8] p-6 shadow-sm space-y-4">
-            <div className="flex items-center justify-between border-b border-[#eceee7] pb-3">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#2f5d50]">
-                Grille de lecture technique
-              </span>
-              <span className="text-xs px-2.5 py-0.5 rounded-full bg-[#efedf6] text-[#544f70] font-semibold">
-                6 rayons
-              </span>
+          <div className="lg:col-span-5">
+            <div className="bg-white rounded-3xl border border-[#dfe2d8] p-3 shadow-sm space-y-3">
+              <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden bg-[#f1efe6]">
+                <Image
+                  src="/images/products/emma-one.jpg"
+                  alt="Chambre apaisante équipée en linge de lin sauge et literie ergonomique"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="px-2 pb-1 flex flex-wrap items-center justify-between gap-2">
+                <AuthorBadge compact />
+                <span className="text-xs px-2.5 py-1 rounded-full bg-[#eef3ef] text-[#22463c] font-semibold">
+                  {products.length} fiches · {categories.length} rayons
+                </span>
+              </div>
             </div>
-
-            <dl className="space-y-3 text-sm">
-              <div className="flex items-start justify-between gap-3">
-                <dt className="text-[#5b665f]">Literie &amp; Surmatelas</dt>
-                <dd className="font-semibold text-[#1f2622] text-right">
-                  Épaisseur (cm), zones, OEKO-TEX / CertiPUR
-                </dd>
-              </div>
-              <div className="flex items-start justify-between gap-3">
-                <dt className="text-[#5b665f]">Oreillers latéraux</dt>
-                <dd className="font-semibold text-[#1f2622] text-right">
-                  Hauteur utile (8–12 cm) &amp; ventilation
-                </dd>
-              </div>
-              <div className="flex items-start justify-between gap-3">
-                <dt className="text-[#5b665f]">Couvertures lestées</dt>
-                <dd className="font-semibold text-[#1f2622] text-right">
-                  Ratio ~10 % poids &amp; microbilles de verre
-                </dd>
-              </div>
-              <div className="flex items-start justify-between gap-3">
-                <dt className="text-[#5b665f]">Aube &amp; Acoustique</dt>
-                <dd className="font-semibold text-[#1f2622] text-right">
-                  Flux en lux, spectre chaud, dB SNR
-                </dd>
-              </div>
-            </dl>
-
-            <div className="pt-3 border-t border-[#eceee7]">
-              <AuthorBadge compact />
-            </div>
-          </aside>
+          </div>
         </div>
       </section>
 
