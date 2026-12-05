@@ -77,18 +77,27 @@ export default async function ProductDetailPage({
     .filter((p) => p.categorySlug === product.categorySlug && p.slug !== product.slug)
     .slice(0, 3);
 
-  const productJsonLd = {
+  const articleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.title,
+    "@type": "Article",
+    headline: `${product.title} : analyse technique et avis`,
     ...(product.imageUrl ? { image: `${SITE_CONFIG.domain}${product.imageUrl}` } : {}),
     description: product.description,
-    brand: {
-      "@type": "Brand",
-      name: product.brand,
+    datePublished: product.updatedAt,
+    dateModified: product.updatedAt,
+    author: {
+      "@type": "Person",
+      name: SITE_CONFIG.author,
+      url: `${SITE_CONFIG.domain}/a-propos`,
     },
-    category: category?.name || product.subCategoryLabel,
-    url: `${SITE_CONFIG.domain}/${product.slug}`,
+    publisher: {
+      "@type": "Person",
+      name: SITE_CONFIG.author,
+    },
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${SITE_CONFIG.domain}/${product.slug}`,
+    },
   };
 
   const breadcrumbJsonLd = {
@@ -158,7 +167,7 @@ export default async function ProductDetailPage({
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-12 space-y-10">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
       <script
         type="application/ld+json"
