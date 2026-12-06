@@ -114,11 +114,16 @@ export default async function ProductDetailPage({
     .filter((p) => p.categorySlug === product.categorySlug && p.slug !== product.slug)
     .slice(0, 3);
 
+  const articleImageUrl =
+    product.imageUrl && !product.imageUrl.endsWith(".svg")
+      ? `${SITE_CONFIG.domain}${product.imageUrl}`
+      : `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: `${product.title} : analyse technique et avis`,
-    ...(product.imageUrl ? { image: `${SITE_CONFIG.domain}${product.imageUrl}` } : {}),
+    image: articleImageUrl,
     description: product.description,
     datePublished: product.updatedAt,
     dateModified: product.updatedAt,
@@ -434,7 +439,7 @@ export default async function ProductDetailPage({
               <BookOpen className="w-4 h-4" />
               Guide comparatif du rayon
             </span>
-            <h3 className="text-lg font-bold text-[#1f2622]">{relatedGuides[0].title}</h3>
+            <p className="text-lg font-bold text-[#1f2622]">{relatedGuides[0].title}</p>
             <p className="text-sm text-[#4c5650]">{relatedGuides[0].excerpt}</p>
           </div>
           <Link

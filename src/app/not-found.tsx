@@ -1,4 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_CONFIG } from "@/config/site";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: `Page introuvable (404) | ${SITE_CONFIG.name}`,
+  },
+  description:
+    "La page demandée est introuvable ou a été déplacée. Retrouvez nos comparatifs literie, oreillers ergonomiques et guides sommeil.",
+  alternates: {
+    canonical: null,
+  },
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function NotFound() {
   return (

@@ -26,9 +26,9 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-4 space-y-2.5">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#2f5d50]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#2f5d50]">
               Rayons Sommeil
-            </h3>
+            </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-sm text-[#4c5650]">
               {categories.map((cat) => (
                 <li key={cat.id}>
@@ -44,9 +44,9 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-4 space-y-2.5">
-            <h3 className="text-xs font-bold uppercase tracking-wider text-[#2f5d50]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#2f5d50]">
               Guides &amp; Informations
-            </h3>
+            </p>
             <ul className="space-y-1.5 text-sm text-[#4c5650]">
               {guides.slice(0, 3).map((g) => (
                 <li key={g.id}>
