@@ -27,11 +27,30 @@ export async function generateMetadata({
   const category = getCategoryBySlug(slug);
   if (!category) return { title: "Catégorie introuvable" };
 
+  const seoTitle = `${category.name} : comparatif`;
+  const fullTitle = `${seoTitle} | ${SITE_CONFIG.name}`;
+  const ogImageUrl = `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`;
+
   return {
-    title: `${category.name} : comparatif technique & sélection`,
+    title: seoTitle,
     description: category.description,
     alternates: {
       canonical: `${SITE_CONFIG.domain}/categorie/${category.slug}`,
+    },
+    openGraph: {
+      type: "website",
+      locale: "fr_FR",
+      url: `${SITE_CONFIG.domain}/categorie/${category.slug}`,
+      siteName: SITE_CONFIG.name,
+      title: fullTitle,
+      description: category.description,
+      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: category.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description: category.description,
+      images: [ogImageUrl],
     },
   };
 }
@@ -95,6 +114,9 @@ export default async function CategoryPage({
       </header>
 
       <section className="space-y-4">
+        <h2 className="text-2xl font-bold text-[#1f2622]">
+          Sélection comparée ({catProducts.length} modèles)
+        </h2>
         {catProducts.length > 0 ? (
           <CategoryFilterGrid
             products={catProducts}

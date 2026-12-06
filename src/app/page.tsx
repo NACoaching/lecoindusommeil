@@ -33,8 +33,42 @@ export default function HomePage() {
     .map((cat) => products.find((p) => p.categorySlug === cat.slug))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_CONFIG.name,
+    url: SITE_CONFIG.domain,
+    description: SITE_CONFIG.shortDescription,
+    inLanguage: "fr-FR",
+  };
+
+  const organizationJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE_CONFIG.name,
+    url: SITE_CONFIG.domain,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_CONFIG.domain}/icon.svg`,
+    },
+    email: SITE_CONFIG.contactEmail,
+    founder: {
+      "@type": "Person",
+      name: SITE_CONFIG.author,
+      url: `${SITE_CONFIG.domain}/a-propos`,
+    },
+  };
+
   return (
     <div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
       {/* Hero éditorial asymétrique Sauge & Sable */}
       <section className="sleep-grid-bg border-b border-[#dfe2d8]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
@@ -80,7 +114,7 @@ export default function HomePage() {
             <div className="bg-white rounded-3xl border border-[#dfe2d8] p-3 shadow-sm space-y-3">
               <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden bg-[#f1efe6]">
                 <Image
-                  src="/images/products/emma-one.jpg"
+                  src="/images/products/emma-one.webp"
                   alt="Chambre apaisante équipée en linge de lin sauge et literie ergonomique"
                   fill
                   priority
@@ -107,7 +141,7 @@ export default function HomePage() {
               Explorer par besoin
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#1f2622] mt-1">
-              Les 6 rayons de l&apos;environnement nocturne
+              Les {categories.length} rayons de l&apos;environnement nocturne
             </h2>
           </div>
           <Link

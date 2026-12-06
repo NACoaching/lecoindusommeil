@@ -5,11 +5,35 @@ import { SITE_CONFIG } from "@/config/site";
 import SleepDiagnosticQuiz from "@/components/SleepDiagnosticQuiz";
 
 export const metadata: Metadata = {
-  title: "Diagnostic équipement sommeil : trouver le matériel adapté",
+  title: "Diagnostic Équipement Sommeil",
   description:
     "Sélectionnez votre besoin prioritaire, votre position de sommeil dominante et votre budget indicatif pour identifier les équipements adaptés.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/trouver-mon-equipement`,
+  },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: `${SITE_CONFIG.domain}/trouver-mon-equipement`,
+    siteName: SITE_CONFIG.name,
+    title: `Diagnostic Équipement Sommeil | ${SITE_CONFIG.name}`,
+    description:
+      "Sélectionnez votre besoin prioritaire, votre position de sommeil dominante et votre budget indicatif pour identifier les équipements adaptés.",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: `Diagnostic Sommeil — ${SITE_CONFIG.name}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Diagnostic Équipement Sommeil | ${SITE_CONFIG.name}`,
+    description:
+      "Sélectionnez votre besoin prioritaire, votre position de sommeil dominante et votre budget indicatif pour identifier les équipements adaptés.",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 

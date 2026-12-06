@@ -31,6 +31,30 @@ export async function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
 }
 
+function clampText(text: string, maxLen: number): string {
+  if (text.length <= maxLen) return text;
+  const cut = text.slice(0, maxLen - 1);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > maxLen * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:\-—]+$/, "") + "…";
+}
+
+function buildProductSeoTitle(title: string): string {
+  const withBrand = `${title} | ${SITE_CONFIG.name}`;
+  if (withBrand.length <= 65) return withBrand;
+  const withSuffix = `${title} : fiche technique`;
+  if (withSuffix.length <= 65) return withSuffix;
+  if (title.length <= 65) return title;
+  return clampText(title, 65);
+}
+
+function buildProductSeoDescription(tagline: string, priceIndication: string): string {
+  const full = `${tagline}. ${priceIndication}. Fiche technique détaillée.`;
+  if (full.length <= 160) return full;
+  const medium = `${tagline}. ${priceIndication}.`;
+  if (medium.length <= 160) return medium;
+  return clampText(tagline, 158);
+}
+
 export async function generateMetadata({
   params,
 }: {
@@ -40,9 +64,16 @@ export async function generateMetadata({
   const product = getProductBySlug(slug);
   if (!product) return { title: "Produit introuvable" };
 
+  const seoTitle = buildProductSeoTitle(product.title);
+  const seoDesc = buildProductSeoDescription(product.tagline, product.priceIndication);
+  const isRasterImage = Boolean(product.imageUrl && !product.imageUrl.endsWith(".svg"));
+  const ogImageUrl = isRasterImage
+    ? `${SITE_CONFIG.domain}${product.imageUrl}`
+    : `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`;
+
   return {
-    title: `${product.title} : fiche technique & points clés`,
-    description: `${product.tagline}. ${product.priceIndication}. Analyse technique objective sans promesse médicale ni tarif figé.`,
+    title: { absolute: seoTitle },
+    description: seoDesc,
     alternates: {
       canonical: `${SITE_CONFIG.domain}/${product.slug}`,
     },
@@ -50,15 +81,21 @@ export async function generateMetadata({
       index: true,
       follow: true,
     },
-    ...(product.imageUrl
-      ? {
-          openGraph: {
-            title: `${product.title} | ${SITE_CONFIG.name}`,
-            description: product.tagline,
-            images: [{ url: `${SITE_CONFIG.domain}${product.imageUrl}`, alt: product.title }],
-          },
-        }
-      : {}),
+    openGraph: {
+      type: "article",
+      locale: "fr_FR",
+      url: `${SITE_CONFIG.domain}/${product.slug}`,
+      siteName: SITE_CONFIG.name,
+      title: seoTitle,
+      description: seoDesc,
+      images: [{ url: ogImageUrl, alt: product.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: seoTitle,
+      description: seoDesc,
+      images: [ogImageUrl],
+    },
   };
 }
 
@@ -91,8 +128,13 @@ export default async function ProductDetailPage({
       url: `${SITE_CONFIG.domain}/a-propos`,
     },
     publisher: {
-      "@type": "Person",
-      name: SITE_CONFIG.author,
+      "@type": "Organization",
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}/icon.svg`,
+      },
     },
     mainEntityOfPage: {
       "@type": "WebPage",

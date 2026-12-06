@@ -1,9 +1,9 @@
 export const SITE_CONFIG = {
   name: "Le Coin du Sommeil",
   domain: process.env.NEXT_PUBLIC_SITE_URL || "https://lecoindusommeil.com",
-  tagline: "Équipements du Couchage & Environnement Nocturne",
+  tagline: "Comparatifs Literie & Sommeil",
   shortDescription:
-    "Comparatifs techniques indépendants et guides pratiques pour choisir votre matelas hybride, oreiller ergonomique, couverture lestée, simulateur d'aube et équipement anti-bruit.",
+    "Comparatifs techniques indépendants : matelas hybrides, oreillers cervicaux, couvertures lestées, simulateurs d'aube et équipements anti-bruit.",
 
   // Identité E-E-A-T unique (Personne physique - jamais "Organization" ou "La rédaction")
   author: "Camille Delorme",
@@ -14,7 +14,8 @@ export const SITE_CONFIG = {
   foundingYear: 2026,
 
   // Contact & Support
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@lecoindusommeil.com",
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact.nacoaching@gmail.com",
+  ogImage: "/images/og-default.jpg",
 
   // Programme Partenaires Amazon
   amazonTag: process.env.NEXT_PUBLIC_AMAZON_TAG || "coindusommeil-21",

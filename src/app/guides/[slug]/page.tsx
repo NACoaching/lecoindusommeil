@@ -23,11 +23,33 @@ export async function generateMetadata({
   const guide = getGuideBySlug(slug);
   if (!guide) return { title: "Guide introuvable" };
 
+  const firstProduct = guide.featuredProductSlugs
+    .map((s) => getProductBySlug(s))
+    .find((p) => p?.imageUrl && !p.imageUrl.endsWith(".svg"));
+  const ogImageUrl = firstProduct?.imageUrl
+    ? `${SITE_CONFIG.domain}${firstProduct.imageUrl}`
+    : `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`;
+
   return {
-    title: guide.seoTitle,
+    title: { absolute: guide.seoTitle },
     description: guide.seoDescription,
     alternates: {
       canonical: `${SITE_CONFIG.domain}/guides/${guide.slug}`,
+    },
+    openGraph: {
+      type: "article",
+      locale: "fr_FR",
+      url: `${SITE_CONFIG.domain}/guides/${guide.slug}`,
+      siteName: SITE_CONFIG.name,
+      title: guide.seoTitle,
+      description: guide.seoDescription,
+      images: [{ url: ogImageUrl, alt: guide.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: guide.seoTitle,
+      description: guide.seoDescription,
+      images: [ogImageUrl],
     },
   };
 }
@@ -46,10 +68,15 @@ export default async function GuideDetailPage({
     .map((s) => getProductBySlug(s))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
+  const articleImageUrl =
+    featuredProducts.find((p) => p.imageUrl && !p.imageUrl.endsWith(".svg"))?.imageUrl ||
+    SITE_CONFIG.ogImage;
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: guide.title,
+    image: `${SITE_CONFIG.domain}${articleImageUrl}`,
     description: guide.seoDescription,
     datePublished: guide.publishedAt,
     dateModified: guide.updatedAt,
@@ -59,8 +86,13 @@ export default async function GuideDetailPage({
       url: `${SITE_CONFIG.domain}/a-propos`,
     },
     publisher: {
-      "@type": "Person",
-      name: SITE_CONFIG.author,
+      "@type": "Organization",
+      name: SITE_CONFIG.name,
+      url: SITE_CONFIG.domain,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}/icon.svg`,
+      },
     },
     mainEntityOfPage: {
       "@type": "WebPage",

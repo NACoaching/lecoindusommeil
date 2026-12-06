@@ -7,11 +7,35 @@ import { SITE_CONFIG } from "@/config/site";
 import AuthorBadge from "@/components/AuthorBadge";
 
 export const metadata: Metadata = {
-  title: "Guides comparatifs & dossiers techniques sommeil",
+  title: "Guides Comparatifs Sommeil",
   description:
-    "Tous nos dossiers pratiques et comparatifs techniques pour choisir votre matelas hybride, oreiller ergonomique, couverture lestée ou simulateur d'aube.",
+    "Dossiers pratiques et comparatifs techniques pour choisir matelas hybride, oreiller ergonomique, couverture lestée ou simulateur d'aube.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/guides`,
+  },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: `${SITE_CONFIG.domain}/guides`,
+    siteName: SITE_CONFIG.name,
+    title: `Guides Comparatifs Sommeil | ${SITE_CONFIG.name}`,
+    description:
+      "Dossiers pratiques et comparatifs techniques pour choisir matelas hybride, oreiller ergonomique, couverture lestée ou simulateur d'aube.",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: `Guides Comparatifs — ${SITE_CONFIG.name}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Guides Comparatifs Sommeil | ${SITE_CONFIG.name}`,
+    description:
+      "Dossiers pratiques et comparatifs techniques pour choisir matelas hybride, oreiller ergonomique, couverture lestée ou simulateur d'aube.",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 

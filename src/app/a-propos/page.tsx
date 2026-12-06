@@ -6,11 +6,35 @@ import AuthorBadge from "@/components/AuthorBadge";
 import AffiliateDisclaimer from "@/components/AffiliateDisclaimer";
 
 export const metadata: Metadata = {
-  title: `À propos & Méthodologie — ${SITE_CONFIG.author}`,
+  title: "À propos & Méthodologie",
   description:
     "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/a-propos`,
+  },
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: `${SITE_CONFIG.domain}/a-propos`,
+    siteName: SITE_CONFIG.name,
+    title: `À propos & Méthodologie | ${SITE_CONFIG.name}`,
+    description:
+      "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
+    images: [
+      {
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+        width: 1200,
+        height: 630,
+        alt: `À propos de ${SITE_CONFIG.name}`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `À propos & Méthodologie | ${SITE_CONFIG.name}`,
+    description:
+      "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
+    images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
 
