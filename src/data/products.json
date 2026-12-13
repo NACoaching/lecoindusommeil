@@ -2,16 +2,16 @@
   {
     "id": "prod-emma-one",
     "slug": "emma-matelas-one-140x190",
-    "title": "Emma Matelas One 140×190 cm (Hauteur 18 cm)",
+    "title": "Emma Matelas One (Hauteur 18 cm)",
     "brand": "Emma",
     "categorySlug": "matelas-hybrides",
     "subCategory": "mousse-ferme",
     "subCategoryLabel": "Mousse Multi-Couches Ferme",
     "badge": "Confort ferme médium",
     "tagline": "Matelas tout-mousse de 18 cm associant Airgocell respirante, mémoire de forme et housse UltraDry",
-    "description": "Le Emma Matelas One (140×190 cm) est un modèle multi-couches sans ressorts de 18 cm d'épaisseur totale. Il combine une mousse supérieure Airgocell à cellules ouvertes, une couche à mémoire de forme et une base de maintien sous une housse respirante UltraDry conçue en Allemagne.",
+    "description": "Le Emma Matelas One (disponible du 90×190 au 180×200 cm) est un modèle multi-couches sans ressorts de 18 cm d'épaisseur totale. Il combine une mousse supérieure Airgocell à cellules ouvertes, une couche à mémoire de forme et une base de maintien sous une housse respirante UltraDry conçue en Allemagne.",
     "priceRange": "€€€",
-    "priceIndication": "Entre 220 € et 300 € selon les formats",
+    "priceIndication": "Entre 200 € et 430 € selon les tailles",
     "affiliateUrl": "https://link.amazon/B01TlvhJF",
     "amazonQuery": "Emma Matelas One 140x190",
     "imageUrl": "/images/products/emma-one.webp",
@@ -29,7 +29,7 @@
       "Hauteur de 18 cm pouvant paraître juste pour les très forts gabarits dormant sur le côté"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "140 × 190 cm" },
+      { "label": "Dimensions", "value": "Plusieurs tailles (90×190 à 180×200 cm)" },
       { "label": "Épaisseur totale", "value": "18 cm" },
       { "label": "Structure", "value": "Mousse à mémoire de forme + Airgocell" },
       { "label": "Fermeté annoncée", "value": "Ferme médium" },
@@ -38,21 +38,21 @@
     ],
     "targetAudience": "Dormeurs sur le dos ou le ventre cherchant un soutien ferme médium accessible et facile à manipuler.",
     "technicalVerdict": "À la différence d'un hybride à ressorts, l'Emma One reste un tout-mousse compact de 18 cm : pertinent pour un soutien ferme médium maîtrisé, moins enveloppant qu'un hybride de 30 cm.",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "prod-morphea-victoria",
     "slug": "morphea-victoria-matelas-hybride-140x190",
-    "title": "Morphea Victoria Matelas Hybride 140×190 cm (30 cm)",
+    "title": "Morphea Victoria Matelas Hybride (30 cm)",
     "brand": "Morphea",
     "categorySlug": "matelas-hybrides",
     "subCategory": "ressorts-memoire",
     "subCategoryLabel": "Hybrides Ressorts & Mousse",
     "badge": "713 ressorts · 30 cm",
     "tagline": "713 ressorts ensachés, mémoire de forme Air Memory 55 kg/m³ et surmatelas intégré sur 30 cm",
-    "description": "Le matelas hybride Morphea Victoria (140×190 cm) superpose un bloc de 713 ressorts ensachés à une mousse à mémoire de forme Air Memory de haute densité (55 kg/m³) et un surmatelas intégré, pour une épaisseur totale de 30 cm combinant accueil moelleux et soutien ferme.",
+    "description": "Le matelas hybride Morphea Victoria (disponible du 90×190 au 200×200 cm) superpose un bloc de 713 ressorts ensachés à une mousse à mémoire de forme Air Memory de haute densité (55 kg/m³) et un surmatelas intégré, pour une épaisseur totale de 30 cm combinant accueil moelleux et soutien ferme.",
     "priceRange": "€€€€",
-    "priceIndication": "Entre 550 € et 650 €",
+    "priceIndication": "Entre 380 € et 790 € selon les tailles",
     "affiliateUrl": "https://link.amazon/B0efyC2hs",
     "amazonQuery": "Morphea Matelas 140x190 hybride Victoria",
     "imageUrl": "/images/products/morphea-victoria.webp",
@@ -70,7 +70,7 @@
       "Encombrement et poids importants lors de l'installation"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "140 × 190 cm" },
+      { "label": "Dimensions", "value": "Plusieurs tailles (90×190 à 200×200 cm)" },
       { "label": "Épaisseur totale", "value": "30 cm (surmatelas intégré)" },
       { "label": "Ressorts ensachés", "value": "713 ressorts ensachés" },
       { "label": "Densité mémoire de forme", "value": "55 kg/m³ (Air Memory)" },
@@ -78,23 +78,23 @@
     ],
     "targetAudience": "Couples et dormeurs sur le côté ou le dos recherchant un hybride épais de 30 cm avec une mousse haute densité documentée.",
     "technicalVerdict": "Sa fiche se distingue par des données chiffrées précises : 713 ressorts ensachés et 55 kg/m³ de mémoire de forme sur 30 cm, un combo rarement détaillé aussi clairement.",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "prod-novilla-graphene",
     "slug": "novilla-graphene-matelas-hybride-140x190",
-    "title": "Novilla Matelas Hybride Graphène Eurotop 140×190 cm (30 cm)",
+    "title": "Novilla Matelas Hybride Graphène Eurotop (30 cm)",
     "brand": "Novilla",
     "categorySlug": "matelas-hybrides",
     "subCategory": "ressorts-memoire",
     "subCategoryLabel": "Hybrides Ressorts & Mousse",
     "badge": "Eurotop 30 cm",
     "tagline": "Ressorts ensachés à bords renforcés, mousse AiryFlow au graphène et accueil Eurotop sur 30 cm",
-    "description": "Le Novilla Hybride 140×190 cm combine des ressorts ensachés indépendants avec renfort périphérique des bords, une mousse respirante AiryFlow intégrant du graphène et un plateau supérieur matelassé Eurotop pour une hauteur totale de 30 cm et un confort medium-ferme.",
+    "description": "Le Novilla Hybride (disponible en 140×190 et 160×200 cm) combine des ressorts ensachés indépendants avec renfort périphérique des bords, une mousse respirante AiryFlow intégrant du graphène et un plateau supérieur matelassé Eurotop pour une hauteur totale de 30 cm et un confort medium-ferme.",
     "priceRange": "€€€",
-    "priceIndication": "Entre 320 € et 400 €",
-    "affiliateUrl": "https://link.amazon/B0ek0LyHN",
-    "amazonQuery": "Novilla Matelas 140x190 Hybride Graphene",
+    "priceIndication": "Entre 320 € et 450 € selon les tailles",
+    "affiliateUrl": "https://link.amazon/B0ag1jBFC",
+    "amazonQuery": "Novilla Matelas Hybride Graphene Eurotop 30cm",
     "imageUrl": "/images/products/novilla-graphene.webp",
     "visualKey": "mattress-hybrid",
     "certifications": ["Mousse AiryFlow & bords renforcés"],
@@ -110,7 +110,7 @@
       "Épaisseur de 30 cm nécessitant des draps-housses profonds"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "140 × 190 cm" },
+      { "label": "Dimensions", "value": "Plusieurs tailles (140×190 et 160×200 cm)" },
       { "label": "Épaisseur totale", "value": "30 cm" },
       { "label": "Structure", "value": "Ressorts ensachés + mousse AiryFlow graphène" },
       { "label": "Plateau", "value": "Accueil Eurotop" },
@@ -119,7 +119,7 @@
     ],
     "targetAudience": "Couples et dormeurs cherchant un grand matelas hybride de 30 cm à bords renforcés dans un budget intermédiaire.",
     "technicalVerdict": "Un hybride généreux de 30 cm bien positionné sur le rapport hauteur/budget, avec maintien renforcé des bordures.",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-13"
   },
   {
     "id": "prod-tempur-aspera",
