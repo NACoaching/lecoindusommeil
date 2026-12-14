@@ -113,7 +113,7 @@ export default function RootLayout({
                   }
                   var s = document.createElement('script');
                   s.defer = true;
-                  s.src = "${process.env.NEXT_PUBLIC_TRACKER_URL || "https://affiliate-tracker-nacoachings-projects.vercel.app"}/p.js";
+                  s.src = "/p";
                   s.setAttribute('data-site', 'lecoindusommeil.com');
                   document.head.appendChild(s);
                 } catch (e) {}
