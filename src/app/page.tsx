@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -18,6 +19,12 @@ import { SITE_CONFIG } from "@/config/site";
 import ProductCard from "@/components/ProductCard";
 import AuthorBadge from "@/components/AuthorBadge";
 import AffiliateDisclaimer from "@/components/AffiliateDisclaimer";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: null,
+  },
+};
 
 const CATEGORY_ICONS: Record<string, React.ReactNode> = {
   BedDouble: <BedDouble className="w-5 h-5" />,
@@ -61,6 +68,7 @@ export default function HomePage() {
 
   return (
     <div>
+      <link rel="canonical" href={`${SITE_CONFIG.domain}/`} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
