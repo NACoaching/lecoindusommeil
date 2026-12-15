@@ -40,8 +40,21 @@ export const metadata: Metadata = {
 };
 
 export default function GuidesIndexPage() {
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Accueil", item: `${SITE_CONFIG.domain}/` },
+      { "@type": "ListItem", position: 2, name: "Guides", item: `${SITE_CONFIG.domain}/guides` },
+    ],
+  };
+
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-10">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <header className="space-y-4 max-w-3xl">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#efedf6] text-[#544f70] border border-[#d5d0e6]">
           <BookOpen className="w-3.5 h-3.5" />

@@ -38,8 +38,26 @@ export const metadata: Metadata = {
 };
 
 export default function DiagnosticPage() {
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Accueil", item: `${SITE_CONFIG.domain}/` },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Diagnostic Sommeil",
+        item: `${SITE_CONFIG.domain}/trouver-mon-equipement`,
+      },
+    ],
+  };
+
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-12 space-y-8">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <header className="space-y-3 max-w-3xl">
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#eef3ef] text-[#22463c] border border-[#c4d6cb]">
           <Compass className="w-3.5 h-3.5" />
