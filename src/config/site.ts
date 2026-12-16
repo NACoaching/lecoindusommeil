@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
   foundingYear: 2026,
 
   // Contact & Support
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact.nacoaching@gmail.com",
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "contact@lecoindusommeil.com",
   ogImage: "/images/og-default.jpg",
 
   // Programme Partenaires Amazon
