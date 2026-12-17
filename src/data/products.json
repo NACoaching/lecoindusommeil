@@ -16,8 +16,14 @@
     "amazonQuery": "Emma Matelas One 140x190",
     "imageUrl": "/images/products/emma-one.webp",
     "visualKey": "mattress-hybrid",
-    "certifications": ["Conçu en Allemagne"],
-    "sleepPositions": ["Dos", "Ventre", "Soutien ferme médium"],
+    "certifications": [
+      "Conçu en Allemagne"
+    ],
+    "sleepPositions": [
+      "Dos",
+      "Ventre",
+      "Soutien ferme médium"
+    ],
     "pros": [
       "Housse respirante UltraDry facilitant l'évacuation de l'humidité en surface",
       "Maintien ferme médium adapté à ceux qui n'aiment pas s'enfoncer",
@@ -29,12 +35,30 @@
       "Hauteur de 18 cm pouvant paraître juste pour les très forts gabarits dormant sur le côté"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "Plusieurs tailles (90×190 à 180×200 cm)" },
-      { "label": "Épaisseur totale", "value": "18 cm" },
-      { "label": "Structure", "value": "Mousse à mémoire de forme + Airgocell" },
-      { "label": "Fermeté annoncée", "value": "Ferme médium" },
-      { "label": "Housse", "value": "Respirante UltraDry" },
-      { "label": "Densité détaillée kg/m³", "value": "Non communiquée sur la fiche (UNKNOWN)" }
+      {
+        "label": "Dimensions",
+        "value": "Plusieurs tailles (90×190 à 180×200 cm)"
+      },
+      {
+        "label": "Épaisseur totale",
+        "value": "18 cm"
+      },
+      {
+        "label": "Structure",
+        "value": "Mousse à mémoire de forme + Airgocell"
+      },
+      {
+        "label": "Fermeté annoncée",
+        "value": "Ferme médium"
+      },
+      {
+        "label": "Housse",
+        "value": "Respirante UltraDry"
+      },
+      {
+        "label": "Densité détaillée kg/m³",
+        "value": "Non communiquée sur la fiche (UNKNOWN)"
+      }
     ],
     "targetAudience": "Dormeurs sur le dos ou le ventre cherchant un soutien ferme médium accessible et facile à manipuler.",
     "technicalVerdict": "À la différence d'un hybride à ressorts, l'Emma One reste un tout-mousse compact de 18 cm : pertinent pour un soutien ferme médium maîtrisé, moins enveloppant qu'un hybride de 30 cm.",
@@ -57,8 +81,14 @@
     "amazonQuery": "Morphea Matelas 140x190 hybride Victoria",
     "imageUrl": "/images/products/morphea-victoria.webp",
     "visualKey": "mattress-latex",
-    "certifications": ["Thermorégulation ErgoFeel"],
-    "sleepPositions": ["Côté", "Dos", "Couple"],
+    "certifications": [
+      "Thermorégulation ErgoFeel"
+    ],
+    "sleepPositions": [
+      "Côté",
+      "Dos",
+      "Couple"
+    ],
     "pros": [
       "Densité documentée de la mousse mémoire de forme à 55 kg/m³ (Air Memory)",
       "713 ressorts ensachés offrant une vraie indépendance de couchage à deux",
@@ -70,11 +100,26 @@
       "Encombrement et poids importants lors de l'installation"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "Plusieurs tailles (90×190 à 200×200 cm)" },
-      { "label": "Épaisseur totale", "value": "30 cm (surmatelas intégré)" },
-      { "label": "Ressorts ensachés", "value": "713 ressorts ensachés" },
-      { "label": "Densité mémoire de forme", "value": "55 kg/m³ (Air Memory)" },
-      { "label": "Confort annoncé", "value": "Accueil moelleux · soutien ferme" }
+      {
+        "label": "Dimensions",
+        "value": "Plusieurs tailles (90×190 à 200×200 cm)"
+      },
+      {
+        "label": "Épaisseur totale",
+        "value": "30 cm (surmatelas intégré)"
+      },
+      {
+        "label": "Ressorts ensachés",
+        "value": "713 ressorts ensachés"
+      },
+      {
+        "label": "Densité mémoire de forme",
+        "value": "55 kg/m³ (Air Memory)"
+      },
+      {
+        "label": "Confort annoncé",
+        "value": "Accueil moelleux · soutien ferme"
+      }
     ],
     "targetAudience": "Couples et dormeurs sur le côté ou le dos recherchant un hybride épais de 30 cm avec une mousse haute densité documentée.",
     "technicalVerdict": "Sa fiche se distingue par des données chiffrées précises : 713 ressorts ensachés et 55 kg/m³ de mémoire de forme sur 30 cm, un combo rarement détaillé aussi clairement.",
@@ -97,8 +142,14 @@
     "amazonQuery": "Novilla Matelas Hybride Graphene Eurotop 30cm",
     "imageUrl": "/images/products/novilla-graphene.webp",
     "visualKey": "mattress-hybrid",
-    "certifications": ["Mousse AiryFlow & bords renforcés"],
-    "sleepPositions": ["Dos", "Côté", "Couple"],
+    "certifications": [
+      "Mousse AiryFlow & bords renforcés"
+    ],
+    "sleepPositions": [
+      "Dos",
+      "Côté",
+      "Couple"
+    ],
     "pros": [
       "Hauteur de 30 cm avec plateau d'accueil Eurotop cousu en surface",
       "Ressorts ensachés à bords renforcés limitant l'affaissement quand on s'assoit au bord",
@@ -110,12 +161,30 @@
       "Épaisseur de 30 cm nécessitant des draps-housses profonds"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "Plusieurs tailles (140×190 et 160×200 cm)" },
-      { "label": "Épaisseur totale", "value": "30 cm" },
-      { "label": "Structure", "value": "Ressorts ensachés + mousse AiryFlow graphène" },
-      { "label": "Plateau", "value": "Accueil Eurotop" },
-      { "label": "Fermeté annoncée", "value": "Medium-Ferme" },
-      { "label": "Densité kg/m³ / nb ressorts", "value": "Non communiqués (UNKNOWN)" }
+      {
+        "label": "Dimensions",
+        "value": "Plusieurs tailles (140×190 et 160×200 cm)"
+      },
+      {
+        "label": "Épaisseur totale",
+        "value": "30 cm"
+      },
+      {
+        "label": "Structure",
+        "value": "Ressorts ensachés + mousse AiryFlow graphène"
+      },
+      {
+        "label": "Plateau",
+        "value": "Accueil Eurotop"
+      },
+      {
+        "label": "Fermeté annoncée",
+        "value": "Medium-Ferme"
+      },
+      {
+        "label": "Densité kg/m³ / nb ressorts",
+        "value": "Non communiqués (UNKNOWN)"
+      }
     ],
     "targetAudience": "Couples et dormeurs cherchant un grand matelas hybride de 30 cm à bords renforcés dans un budget intermédiaire.",
     "technicalVerdict": "Un hybride généreux de 30 cm bien positionné sur le rapport hauteur/budget, avec maintien renforcé des bordures.",
@@ -138,8 +207,13 @@
     "amazonQuery": "TEMPUR Oreiller Aspera M",
     "imageUrl": "/images/products/tempur-aspera.webp",
     "visualKey": "pillow-wave",
-    "certifications": ["Qualité mousse TEMPUR"],
-    "sleepPositions": ["Côté", "Dos"],
+    "certifications": [
+      "Qualité mousse TEMPUR"
+    ],
+    "sleepPositions": [
+      "Côté",
+      "Dos"
+    ],
     "pros": [
       "Double hauteur intégrée (10 cm et 7 cm) permettant d'ajuster le maintien sous la nuque",
       "Mousse à mémoire de forme ferme qui conserve sa portance toute la nuit",
@@ -150,11 +224,26 @@
       "Peu adapté au sommeil sur le ventre"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "50 × 31 × 10 / 7 cm (Taille M)" },
-      { "label": "Matériau", "value": "Mousse à mémoire de forme" },
-      { "label": "Fermeté annoncée", "value": "Confort ferme" },
-      { "label": "Positions visées", "value": "Dos et côté" },
-      { "label": "Densité exacte kg/m³", "value": "Propriétaire non publiée (UNKNOWN)" }
+      {
+        "label": "Dimensions",
+        "value": "50 × 31 × 10 / 7 cm (Taille M)"
+      },
+      {
+        "label": "Matériau",
+        "value": "Mousse à mémoire de forme"
+      },
+      {
+        "label": "Fermeté annoncée",
+        "value": "Confort ferme"
+      },
+      {
+        "label": "Positions visées",
+        "value": "Dos et côté"
+      },
+      {
+        "label": "Densité exacte kg/m³",
+        "value": "Propriétaire non publiée (UNKNOWN)"
+      }
     ],
     "targetAudience": "Dormeurs sur le dos ou le côté de carrure moyenne souhaitant un soutien cervical ferme à deux hauteurs.",
     "technicalVerdict": "La double hauteur 10/7 cm sur un bloc viscoélastique ferme permet de caler précisément la nuque sans tassement au fil des heures.",
@@ -177,8 +266,14 @@
     "amazonQuery": "BLACKROLL Recovery Pillow 50x30",
     "imageUrl": "/images/products/blackroll-pillow.webp",
     "visualKey": "pillow-perforated",
-    "certifications": ["Fabriqué en Allemagne"],
-    "sleepPositions": ["Dos", "Côté", "Déplacements"],
+    "certifications": [
+      "Fabriqué en Allemagne"
+    ],
+    "sleepPositions": [
+      "Dos",
+      "Côté",
+      "Déplacements"
+    ],
     "pros": [
       "Format compact 50 × 30 cm facile à rouler dans son sac de voyage fourni",
       "Mousse à mémoire de forme respirante limitant l'échauffement nocturne",
@@ -190,11 +285,26 @@
       "Hauteur pouvant être juste pour les très larges épaules dormant exclusivement sur le côté"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "50 × 30 cm" },
-      { "label": "Matériau cœur", "value": "Mousse à mémoire de forme en viscose" },
-      { "label": "Accessoire inclus", "value": "Sac de voyage" },
-      { "label": "Origine", "value": "Fabriqué en Allemagne" },
-      { "label": "Hauteur exacte en cm", "value": "Non précisée sur le titre (environ 11 cm selon fiche)" }
+      {
+        "label": "Dimensions",
+        "value": "50 × 30 cm"
+      },
+      {
+        "label": "Matériau cœur",
+        "value": "Mousse à mémoire de forme en viscose"
+      },
+      {
+        "label": "Accessoire inclus",
+        "value": "Sac de voyage"
+      },
+      {
+        "label": "Origine",
+        "value": "Fabriqué en Allemagne"
+      },
+      {
+        "label": "Hauteur exacte en cm",
+        "value": "Non précisée sur le titre (environ 11 cm selon fiche)"
+      }
     ],
     "targetAudience": "Dormeurs polyvalents (dos/côté) et voyageurs cherchant un oreiller cervical compact facile à transporter.",
     "technicalVerdict": "Un format ergonomique nomade particulièrement cohérent pour garder un maintien cervical constant chez soi comme à l'hôtel.",
@@ -217,8 +327,14 @@
     "amazonQuery": "BedStory Oreiller 60x60 Lot de 2 Bambou",
     "imageUrl": "/images/products/bedstory-bambou.webp",
     "visualKey": "pillow-perforated",
-    "certifications": ["Housse amovible fibres de bambou"],
-    "sleepPositions": ["Dos", "Côté", "Ventre (selon tassement)"],
+    "certifications": [
+      "Housse amovible fibres de bambou"
+    ],
+    "sleepPositions": [
+      "Dos",
+      "Côté",
+      "Ventre (selon tassement)"
+    ],
     "pros": [
       "Lot de 2 oreillers permettant d'équiper directement un lit double",
       "Enveloppe amovible en fibres de bambou facilitant le lavage régulier",
@@ -230,10 +346,22 @@
       "Le format carré 60×60 cm peut pousser les épaules si on ne le cale pas correctement"
     ],
     "specs": [
-      { "label": "Conditionnement", "value": "Lot de 2 oreillers" },
-      { "label": "Dimensions", "value": "60 × 60 cm (autres tailles disponibles)" },
-      { "label": "Enveloppe", "value": "Fibres de bambou respirantes, housse amovible" },
-      { "label": "Type d'accueil", "value": "Souple type hôtelier" }
+      {
+        "label": "Conditionnement",
+        "value": "Lot de 2 oreillers"
+      },
+      {
+        "label": "Dimensions",
+        "value": "60 × 60 cm (autres tailles disponibles)"
+      },
+      {
+        "label": "Enveloppe",
+        "value": "Fibres de bambou respirantes, housse amovible"
+      },
+      {
+        "label": "Type d'accueil",
+        "value": "Souple type hôtelier"
+      }
     ],
     "targetAudience": "Couples ou personnes préférant un oreiller carré souple et lavable plutôt qu'un bloc mousse cervical ferme.",
     "technicalVerdict": "Une option accessible en lot de 2 avec housse amovible au bambou pour qui privilégie le confort souple traditionnel plutôt qu'un moulage cervical ferme.",
@@ -256,8 +384,14 @@
     "amazonQuery": "Wolkenfeld Couverture Lestee 6kg 135x200",
     "imageUrl": "/images/products/wolkenfeld-6kg.webp",
     "visualKey": "blanket-bamboo",
-    "certifications": ["OEKO-TEX"],
-    "sleepPositions": ["Gabarit 55–75 kg", "Dos", "Côté"],
+    "certifications": [
+      "OEKO-TEX"
+    ],
+    "sleepPositions": [
+      "Gabarit 55–75 kg",
+      "Dos",
+      "Côté"
+    ],
     "pros": [
       "Poids polyvalent de 6 kg recommandé par le fabricant pour les gabarits de 55 à 75 kg",
       "Double face 2 saisons permettant d'adapter le contact textile selon la température",
@@ -269,11 +403,26 @@
       "Format individuel 135 × 200 cm destiné à une seule personne"
     ],
     "specs": [
-      { "label": "Poids", "value": "6 kg (recommandé 55–75 kg)" },
-      { "label": "Dimensions", "value": "135 × 200 cm" },
-      { "label": "Matière", "value": "Microfibre certifiée OEKO-TEX (2 côtés, 2 saisons)" },
-      { "label": "Lest interne", "value": "Microbilles de verre" },
-      { "label": "Accessoire", "value": "Sac de rangement inclus" }
+      {
+        "label": "Poids",
+        "value": "6 kg (recommandé 55–75 kg)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "135 × 200 cm"
+      },
+      {
+        "label": "Matière",
+        "value": "Microfibre certifiée OEKO-TEX (2 côtés, 2 saisons)"
+      },
+      {
+        "label": "Lest interne",
+        "value": "Microbilles de verre"
+      },
+      {
+        "label": "Accessoire",
+        "value": "Sac de rangement inclus"
+      }
     ],
     "targetAudience": "Dormeurs de 55 à 75 kg recherchant une première couverture lestée individuelle polyvalente toute l'année.",
     "technicalVerdict": "Un modèle de 6 kg bien proportionné pour le gabarit moyen adulte (55–75 kg), avec un vrai plus pratique sur sa conception réversible 2 saisons.",
@@ -296,8 +445,15 @@
     "amazonQuery": "ELONEO Couverture Lestee 135x200 7kg Coton",
     "imageUrl": "/images/products/eloneo-7kg.webp",
     "visualKey": "blanket-cotton",
-    "certifications": ["OEKO-TEX Standard 100", "Certifiée TÜV SÜD"],
-    "sleepPositions": ["Gabarit ~65–80 kg", "Dos", "Côté"],
+    "certifications": [
+      "OEKO-TEX Standard 100",
+      "Certifiée TÜV SÜD"
+    ],
+    "sleepPositions": [
+      "Gabarit ~65–80 kg",
+      "Dos",
+      "Côté"
+    ],
     "pros": [
       "Enveloppe 100 % coton naturel respirante au contact sec et agréable",
       "Double certification vérifiable : OEKO-TEX Standard 100 et TÜV SÜD",
@@ -309,10 +465,22 @@
       "Modèle blanc sensible aux taches sans housse de protection"
     ],
     "specs": [
-      { "label": "Poids de référence", "value": "7 kg (existe en 9 kg et 11 kg)" },
-      { "label": "Dimensions", "value": "135 × 200 cm (autres formats disponibles)" },
-      { "label": "Enveloppe", "value": "100 % coton" },
-      { "label": "Certifications", "value": "OEKO-TEX Standard 100 · TÜV SÜD" }
+      {
+        "label": "Poids de référence",
+        "value": "7 kg (existe en 9 kg et 11 kg)"
+      },
+      {
+        "label": "Dimensions",
+        "value": "135 × 200 cm (autres formats disponibles)"
+      },
+      {
+        "label": "Enveloppe",
+        "value": "100 % coton"
+      },
+      {
+        "label": "Certifications",
+        "value": "OEKO-TEX Standard 100 · TÜV SÜD"
+      }
     ],
     "targetAudience": "Personnes sensibles aux matières synthétiques souhaitant une couverture lestée 100 % coton certifiée.",
     "technicalVerdict": "La référence naturelle de la sélection : du 100 % coton doublement certifié (TÜV + OEKO-TEX) avec un choix complet de poids et de formats.",
@@ -335,8 +503,13 @@
     "amazonQuery": "Philips Eveil Lumiere HF3531/01",
     "imageUrl": "/images/products/philips-hf3531.webp",
     "visualKey": "alarm-philips",
-    "certifications": ["Classe énergétique E", "Marquage CE"],
-    "sleepPositions": ["Tous profils"],
+    "certifications": [
+      "Classe énergétique E",
+      "Marquage CE"
+    ],
+    "sleepPositions": [
+      "Tous profils"
+    ],
     "pros": [
       "Simulation d'aube progressive reconnue pour son démarrage doux en teinte chaude",
       "Fonction veilleuse et guide de nuit à très faible luminosité pour se lever sans éblouissement",
@@ -348,11 +521,26 @@
       "Classe énergétique E et fonctionnement uniquement sur secteur"
     ],
     "specs": [
-      { "label": "Référence", "value": "Philips HF3531/01" },
-      { "label": "Fonctions lumineuses", "value": "Aube progressive, crépuscule, veilleuse / guide de nuit" },
-      { "label": "Audio", "value": "Radio FM + sons naturels" },
-      { "label": "Connectique", "value": "Port USB intégré" },
-      { "label": "Classe énergétique", "value": "E" }
+      {
+        "label": "Référence",
+        "value": "Philips HF3531/01"
+      },
+      {
+        "label": "Fonctions lumineuses",
+        "value": "Aube progressive, crépuscule, veilleuse / guide de nuit"
+      },
+      {
+        "label": "Audio",
+        "value": "Radio FM + sons naturels"
+      },
+      {
+        "label": "Connectique",
+        "value": "Port USB intégré"
+      },
+      {
+        "label": "Classe énergétique",
+        "value": "E"
+      }
     ],
     "targetAudience": "Personnes cherchant un grand dôme lumineux progressif complet avec veilleuse nocturne et port USB intégré.",
     "technicalVerdict": "Le modèle le plus abouti pour un réveil progressif sans flash brutal, enrichi d'un port USB et d'un mode guide de nuit très bien pensé.",
@@ -375,8 +563,12 @@
     "amazonQuery": "Beurer WL 50 radio reveil aube",
     "imageUrl": "/images/products/beurer-wl50.webp",
     "visualKey": "alarm-beurer",
-    "certifications": ["Marquage CE"],
-    "sleepPositions": ["Tous profils"],
+    "certifications": [
+      "Marquage CE"
+    ],
+    "sleepPositions": [
+      "Tous profils"
+    ],
     "pros": [
       "Format cylindrique compact facile à placer sur une petite table de nuit",
       "Connexion Bluetooth et câble auxiliaire inclus pour diffuser ses propres playlists ou bruits blancs",
@@ -388,10 +580,22 @@
       "Afficheur numérique vert pouvant nécessiter d'ajuster son orientation selon la sensibilité lumineuse"
     ],
     "specs": [
-      { "label": "Référence", "value": "Beurer WL 50" },
-      { "label": "Modes lumineux", "value": "Lever/coucher de soleil LED + ambiance multicolore" },
-      { "label": "Audio & connectivité", "value": "Bluetooth + câble AUX inclus + radio FM" },
-      { "label": "Flux lumineux exact (lux)", "value": "Non communiqué sur la fiche (UNKNOWN)" }
+      {
+        "label": "Référence",
+        "value": "Beurer WL 50"
+      },
+      {
+        "label": "Modes lumineux",
+        "value": "Lever/coucher de soleil LED + ambiance multicolore"
+      },
+      {
+        "label": "Audio & connectivité",
+        "value": "Bluetooth + câble AUX inclus + radio FM"
+      },
+      {
+        "label": "Flux lumineux exact (lux)",
+        "value": "Non communiqué sur la fiche (UNKNOWN)"
+      }
     ],
     "targetAudience": "Petites tables de chevet et utilisateurs souhaitant un réveil lumineux compact avec haut-parleur Bluetooth intégré.",
     "technicalVerdict": "Un appareil deux-en-un malin grâce au Bluetooth et au câble AUX, plus compact qu'un dôme mais sans chiffre de lux publié.",
@@ -414,8 +618,12 @@
     "amazonQuery": "Lumie Bodyclock Spark 100",
     "imageUrl": "/images/products/lumie-spark100.webp",
     "visualKey": "alarm-philips",
-    "certifications": ["Marquage CE"],
-    "sleepPositions": ["Tous profils"],
+    "certifications": [
+      "Marquage CE"
+    ],
+    "sleepPositions": [
+      "Tous profils"
+    ],
     "pros": [
       "Savoir-faire dédié Lumie sur la progressivité lumineuse aube et crépuscule",
       "Design sobre mat et diffuseur homogène sans point lumineux agressif",
@@ -427,10 +635,22 @@
       "Puissance exacte en lux non indiquée dans le titre de la fiche (UNKNOWN)"
     ],
     "specs": [
-      { "label": "Référence", "value": "Lumie Bodyclock Spark 100" },
-      { "label": "Fonctions", "value": "Simulation d'aube et de crépuscule" },
-      { "label": "Matériau boîtier", "value": "Plastique finition mate" },
-      { "label": "Connectivité sans fil", "value": "Aucune (fonctionnement autonome)" }
+      {
+        "label": "Référence",
+        "value": "Lumie Bodyclock Spark 100"
+      },
+      {
+        "label": "Fonctions",
+        "value": "Simulation d'aube et de crépuscule"
+      },
+      {
+        "label": "Matériau boîtier",
+        "value": "Plastique finition mate"
+      },
+      {
+        "label": "Connectivité sans fil",
+        "value": "Aucune (fonctionnement autonome)"
+      }
     ],
     "targetAudience": "Dormeurs voulant un simulateur d'aube sobre, sans Bluetooth ni gadget superflu, centré sur la transition lumineuse.",
     "technicalVerdict": "Une alternative épurée et sans fioritures signée Lumie, idéale pour ceux qui ne veulent ni radio complexe ni enceinte Bluetooth sur leur table de nuit.",
@@ -453,8 +673,14 @@
     "amazonQuery": "Loop Quiet 2 bouchons oreille sommeil",
     "imageUrl": "/images/products/loop-quiet-2.webp",
     "visualKey": "earplugs-loop",
-    "certifications": ["Atténuation 24 dB SNR"],
-    "sleepPositions": ["Côté", "Dos", "Voyage"],
+    "certifications": [
+      "Atténuation 24 dB SNR"
+    ],
+    "sleepPositions": [
+      "Côté",
+      "Dos",
+      "Voyage"
+    ],
     "pros": [
       "Atténuation calibrée de 24 dB (SNR) réduisant nettement le bruit ambiant",
       "Silicone flexible au profil plat pensé pour dormir sur le côté sans appui douloureux",
@@ -466,10 +692,22 @@
       "Nécessitent de bien choisir la taille d'embout adaptée à son conduit auditif"
     ],
     "specs": [
-      { "label": "Réduction de bruit", "value": "24 dB (SNR)" },
-      { "label": "Matériau", "value": "Silicone souple flexible" },
-      { "label": "Entretien", "value": "Lavables et réutilisables" },
-      { "label": "Usages", "value": "Sommeil, concentration, voyage" }
+      {
+        "label": "Réduction de bruit",
+        "value": "24 dB (SNR)"
+      },
+      {
+        "label": "Matériau",
+        "value": "Silicone souple flexible"
+      },
+      {
+        "label": "Entretien",
+        "value": "Lavables et réutilisables"
+      },
+      {
+        "label": "Usages",
+        "value": "Sommeil, concentration, voyage"
+      }
     ],
     "targetAudience": "Dormeurs sur le côté ou voyageurs cherchant une protection auditive souple et lavable au quotidien.",
     "technicalVerdict": "L'ergonomie plate en silicone supprime l'effet tige rigide contre l'oreiller tout en assurant une atténuation chiffrée à 24 dB SNR.",
@@ -487,13 +725,19 @@
     "tagline": "Coques oculaires 3D réglables individuellement pour une obscurité annoncée à 100 % sans appuyer sur les cils",
     "description": "Le masque de sommeil Manta Sleep utilise deux coques oculaires profondes repositionnables sur sa sangle afin de s'adapter exactement à l'écartement du visage. Il bloque les filets de lumière tout en laissant les paupières et les cils bouger librement sans contact.",
     "priceRange": "€€",
-    "priceIndication": "Entre 40 € et 55 €",
+    "priceIndication": "Entre 35 € et 50 €",
     "affiliateUrl": "https://link.amazon/B06ADYlrp",
     "amazonQuery": "Manta Sleep Masque de Sommeil",
     "imageUrl": "/images/products/manta-mask.webp",
     "visualKey": "mask-3d",
-    "certifications": ["Coques 3D sans pression oculaire"],
-    "sleepPositions": ["Dos", "Côté", "Voyage"],
+    "certifications": [
+      "Coques 3D sans pression oculaire"
+    ],
+    "sleepPositions": [
+      "Dos",
+      "Côté",
+      "Voyage"
+    ],
     "pros": [
       "Aucune pression directe sur les globes oculaires ni frottement sur les cils",
       "Coques ajustables individuellement à la morphologie du nez et des yeux",
@@ -505,14 +749,26 @@
       "Budget supérieur aux masques basiques d'avion"
     ],
     "specs": [
-      { "label": "Architecture", "value": "Coques 3D ajustables (zéro pression oculaire)" },
-      { "label": "Occultation", "value": "100 % Blackout annoncée" },
-      { "label": "Réglage", "value": "Coupe et écartement des coques modulables" },
-      { "label": "Format", "value": "Vendu à l'unité (ou lot de 2)" }
+      {
+        "label": "Architecture",
+        "value": "Coques 3D ajustables (zéro pression oculaire)"
+      },
+      {
+        "label": "Occultation",
+        "value": "100 % Blackout annoncée"
+      },
+      {
+        "label": "Réglage",
+        "value": "Coupe et écartement des coques modulables"
+      },
+      {
+        "label": "Format",
+        "value": "Vendu à l'unité (ou lot de 2)"
+      }
     ],
     "targetAudience": "Dormeurs légers, travailleurs de nuit et voyageurs sensibles au moindre rai de lumière.",
     "technicalVerdict": "La modularité des coques 3D élimine les deux défauts des masques plats : la fuite de lumière sur l'arête du nez et la pression sur les paupières.",
-    "updatedAt": "2026-12-03"
+    "updatedAt": "2026-12-17"
   },
   {
     "id": "prod-lectrofan-evo",
@@ -531,8 +787,13 @@
     "amazonQuery": "LectroFan Evo ASM1020-WW",
     "imageUrl": "/images/products/lectrofan-evo.webp",
     "visualKey": "sound-machine",
-    "certifications": ["Prises EU, UK & US incluses"],
-    "sleepPositions": ["Tous profils", "Voyage"],
+    "certifications": [
+      "Prises EU, UK & US incluses"
+    ],
+    "sleepPositions": [
+      "Tous profils",
+      "Voyage"
+    ],
     "pros": [
       "22 sons uniques synthétisés sans coupure ni boucle répétitive audible",
       "Minuterie de sommeil intégrée pour programmer l'extinction",
@@ -544,10 +805,22 @@
       "Diffuse uniquement du masquage sonore (pas de veilleuse lumineuse)"
     ],
     "specs": [
-      { "label": "Référence", "value": "LectroFan Evo ASM1020-WW" },
-      { "label": "Sons intégrés", "value": "22 sons uniques non bouclés (ventilateurs & bruits blancs)" },
-      { "label": "Fonction arrêt", "value": "Minuterie de sommeil intégrée" },
-      { "label": "Alimentation", "value": "Secteur avec prises EU, UK et US incluses" }
+      {
+        "label": "Référence",
+        "value": "LectroFan Evo ASM1020-WW"
+      },
+      {
+        "label": "Sons intégrés",
+        "value": "22 sons uniques non bouclés (ventilateurs & bruits blancs)"
+      },
+      {
+        "label": "Fonction arrêt",
+        "value": "Minuterie de sommeil intégrée"
+      },
+      {
+        "label": "Alimentation",
+        "value": "Secteur avec prises EU, UK et US incluses"
+      }
     ],
     "targetAudience": "Personnes ne supportant pas les bouchons intra-auriculaires et cherchant un masquage sonore continu sans boucle perceptible.",
     "technicalVerdict": "Une machine dédiée robuste et sans boucle audio répétitive, particulièrement pertinente pour couvrir les bruits soudains de la rue ou de couloir.",
@@ -570,8 +843,14 @@
     "amazonQuery": "DODO Couette Temperee Niagara 220x240",
     "imageUrl": "/images/products/dodo-niagara.webp",
     "visualKey": "duvet-temperate",
-    "certifications": ["OEKO-TEX Standard 100", "Fabriquée en France"],
-    "sleepPositions": ["Chambre 18–21 °C", "Lit 2 personnes"],
+    "certifications": [
+      "OEKO-TEX Standard 100",
+      "Fabriquée en France"
+    ],
+    "sleepPositions": [
+      "Chambre 18–21 °C",
+      "Lit 2 personnes"
+    ],
     "pros": [
       "Grammage polyvalent de 300 g/m² en fibre creuse siliconée pour la majorité de l'année",
       "Fabriquée en France et certifiée OEKO-TEX Standard 100",
@@ -583,11 +862,26 @@
       "Enveloppe microfibre moins fraîche au contact qu'une percale 100 % coton"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "220 × 240 cm (lit 2 personnes)" },
-      { "label": "Grammage", "value": "300 g/m² (tempérée)" },
-      { "label": "Garnissage", "value": "Fibre creuse siliconée" },
-      { "label": "Enveloppe", "value": "Microfibre 83 anti-acariens" },
-      { "label": "Origine & lavage", "value": "Fabriquée en France · Lavable à 40 °C" }
+      {
+        "label": "Dimensions",
+        "value": "220 × 240 cm (lit 2 personnes)"
+      },
+      {
+        "label": "Grammage",
+        "value": "300 g/m² (tempérée)"
+      },
+      {
+        "label": "Garnissage",
+        "value": "Fibre creuse siliconée"
+      },
+      {
+        "label": "Enveloppe",
+        "value": "Microfibre 83 anti-acariens"
+      },
+      {
+        "label": "Origine & lavage",
+        "value": "Fabriquée en France · Lavable à 40 °C"
+      }
     ],
     "targetAudience": "Chambres tempérées (18–21 °C) recherchant une couette 2 personnes fabriquée en France, facile d'entretien et sans plumes.",
     "technicalVerdict": "Un grand classique tempéré à 300 g/m² : gonflant durable de la fibre creuse siliconée, certification OEKO-TEX et fabrication française.",
@@ -610,8 +904,15 @@
     "amazonQuery": "DWR Couette Duvet 220x240 Ete 200GSM Coton Biologique",
     "imageUrl": "/images/products/dwr-ete-duvet.webp",
     "visualKey": "duvet-temperate",
-    "certifications": ["OEKO-TEX", "RDS (Responsible Down Standard)", "100 % Coton Biologique"],
-    "sleepPositions": ["Chambre chaude (> 21 °C)", "Lit 2 personnes"],
+    "certifications": [
+      "OEKO-TEX",
+      "RDS (Responsible Down Standard)",
+      "100 % Coton Biologique"
+    ],
+    "sleepPositions": [
+      "Chambre chaude (> 21 °C)",
+      "Lit 2 personnes"
+    ],
     "pros": [
       "Enveloppe 100 % coton biologique respirante qui limite l'effet moite la nuit",
       "Grammage léger 200 g/m² pensé pour l'été et les chambres chauffées",
@@ -623,11 +924,26 @@
       "Contient des plumes et du duvet (à écarter en cas d'allergie aux plumes)"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "220 × 240 cm (2 personnes)" },
-      { "label": "Grammage", "value": "200 g/m² (200 GSM · Été)" },
-      { "label": "Enveloppe", "value": "100 % coton biologique" },
-      { "label": "Garnissage", "value": "Plumes et duvet certifiés RDS" },
-      { "label": "Certifications & entretien", "value": "OEKO-TEX · RDS · Lavable en machine" }
+      {
+        "label": "Dimensions",
+        "value": "220 × 240 cm (2 personnes)"
+      },
+      {
+        "label": "Grammage",
+        "value": "200 g/m² (200 GSM · Été)"
+      },
+      {
+        "label": "Enveloppe",
+        "value": "100 % coton biologique"
+      },
+      {
+        "label": "Garnissage",
+        "value": "Plumes et duvet certifiés RDS"
+      },
+      {
+        "label": "Certifications & entretien",
+        "value": "OEKO-TEX · RDS · Lavable en machine"
+      }
     ],
     "targetAudience": "Dormeurs ayant chaud la nuit recherchant une couette d'été respirante en coton biologique et duvet léger.",
     "technicalVerdict": "L'alliance 200 g/m² + enveloppe 100 % coton bio certifiée OEKO-TEX/RDS répond exactement au besoin de légèreté et de respirabilité estivale.",
@@ -650,8 +966,13 @@
     "amazonQuery": "BedStory Surmatelas 140x190 10cm Gel",
     "imageUrl": "/images/products/bedstory-surmatelas.webp",
     "visualKey": "topper-gel",
-    "certifications": ["Housse hypoallergénique lavable"],
-    "sleepPositions": ["Côté", "Matelas trop ferme"],
+    "certifications": [
+      "Housse hypoallergénique lavable"
+    ],
+    "sleepPositions": [
+      "Côté",
+      "Matelas trop ferme"
+    ],
     "pros": [
       "Épaisseur rare de 10 cm capable de transformer l'accueil d'un matelas très ferme",
       "Mousse ventilée infusée de gel pour limiter la montée en température au coucher",
@@ -663,11 +984,26 @@
       "Ne répare pas un matelas déjà creusé ou affaissé en son centre"
     ],
     "specs": [
-      { "label": "Dimensions", "value": "140 × 190 cm (autres tailles disponibles)" },
-      { "label": "Épaisseur", "value": "10 cm" },
-      { "label": "Matériau", "value": "Mousse à mémoire de forme haute densité infusée gel" },
-      { "label": "Housse", "value": "Hypoallergénique lavable avec sangles de maintien" },
-      { "label": "Densité exacte kg/m³", "value": "Non chiffrée sur le titre (UNKNOWN)" }
+      {
+        "label": "Dimensions",
+        "value": "140 × 190 cm (autres tailles disponibles)"
+      },
+      {
+        "label": "Épaisseur",
+        "value": "10 cm"
+      },
+      {
+        "label": "Matériau",
+        "value": "Mousse à mémoire de forme haute densité infusée gel"
+      },
+      {
+        "label": "Housse",
+        "value": "Hypoallergénique lavable avec sangles de maintien"
+      },
+      {
+        "label": "Densité exacte kg/m³",
+        "value": "Non chiffrée sur le titre (UNKNOWN)"
+      }
     ],
     "targetAudience": "Dormeurs sur le côté trouvant leur matelas actuel trop dur aux épaules et aux hanches et souhaitant un vrai surmatelas épais avec housse lavable.",
     "technicalVerdict": "Ses 10 cm avec housse lavable et sangles le distinguent des surmatelas fins sans housse, tout en intégrant une mousse ventilée au gel.",
