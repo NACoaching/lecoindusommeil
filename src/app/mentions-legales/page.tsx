@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Metadata } from "next";
 import { SITE_CONFIG } from "@/config/site";
 
@@ -6,6 +7,10 @@ export const metadata: Metadata = {
   title: "Mentions légales & Confidentialité",
   description:
     "Informations éditeur, participation au Programme Partenaires Amazon EU, politique de confidentialité RGPD et avertissement santé.",
+  robots: {
+    index: false,
+    follow: true,
+  },
   alternates: {
     canonical: `${SITE_CONFIG.domain}/mentions-legales`,
   },
@@ -43,18 +48,37 @@ export default function LegalPage() {
       <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
         <h2 className="text-lg font-bold text-[#1f2622]">1. Éditeur du site</h2>
         <p>
-          Le site <strong>{SITE_CONFIG.name}</strong> est un média éditorial indépendant consacré à
-          l&apos;équipement de literie et à l&apos;environnement du sommeil, rédigé sous le nom de plume{" "}
-          <strong>{SITE_CONFIG.author}</strong>.
+          Le site <strong>{SITE_CONFIG.name}</strong> ({SITE_CONFIG.domain}) est un média éditorial
+          indépendant consacré à l&apos;équipement de literie et à l&apos;environnement du sommeil,
+          édité par <strong>Nolwen Albanesi – Entrepreneur Individuel (EI)</strong>.
         </p>
         <p>
-          Contact : <strong>{SITE_CONFIG.contactEmail}</strong>
+          Directeur de publication : Nolwen Albanesi<br />
+          SIRET : 991 351 032 00024 (SIREN : 991 351 032)<br />
+          Domiciliation : 63500 Orbeil, France<br />
+          Contact :{" "}
+          <a href={`mailto:${SITE_CONFIG.contactEmail}`} className="font-semibold text-[#2f5d50] underline">
+            {SITE_CONFIG.contactEmail}
+          </a>{" "}
+          — ou via la{" "}
+          <Link href="/contact" className="font-semibold text-[#2f5d50] underline">
+            page Contact
+          </Link>
+          .
+        </p>
+      </section>
+
+      <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
+        <h2 className="text-lg font-bold text-[#1f2622]">2. Hébergement</h2>
+        <p>
+          Le site est hébergé sur l&apos;infrastructure <strong>Cloudflare Pages</strong> (Cloudflare,
+          Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis — https://www.cloudflare.com).
         </p>
       </section>
 
       <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
         <h2 className="text-lg font-bold text-[#1f2622]">
-          2. Participation au Programme Partenaires d&apos;Amazon EU
+          3. Participation au Programme Partenaires d&apos;Amazon EU
         </h2>
         <p>{SITE_CONFIG.affiliateDisclaimer}</p>
         <p>
@@ -65,7 +89,7 @@ export default function LegalPage() {
       </section>
 
       <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
-        <h2 className="text-lg font-bold text-[#1f2622]">3. Avertissement santé</h2>
+        <h2 className="text-lg font-bold text-[#1f2622]">4. Avertissement santé</h2>
         <p>
           Les informations techniques publiées sur {SITE_CONFIG.name} ont une vocation purement
           informative sur le confort matériel et l&apos;ergonomie domestique. En cas de troubles
@@ -74,9 +98,9 @@ export default function LegalPage() {
         </p>
       </section>
 
-      <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
+      <section id="confidentialite" className="bg-white rounded-2xl border border-[#dfe2d8] p-6 space-y-3 text-sm text-[#3e4943] leading-relaxed">
         <h2 className="text-lg font-bold text-[#1f2622]">
-          4. Politique de confidentialité &amp; Données personnelles (RGPD)
+          5. Politique de confidentialité &amp; Données personnelles (RGPD)
         </h2>
         <p>
           Conformément au Règlement Général sur la Protection des Données (RGPD — UE 2016/679) et à

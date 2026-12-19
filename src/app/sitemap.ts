@@ -46,12 +46,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
-    {
-      url: `${baseUrl}/mentions-legales`,
-      lastModified: staticEditDate,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
   ];
 
   const categoryPages: MetadataRoute.Sitemap = categories.map((c) => {

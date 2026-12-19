@@ -73,6 +73,11 @@ export default function Footer() {
                   Mentions légales &amp; Affiliation
                 </Link>
               </li>
+              <li>
+                <Link href="/contact" className="hover:text-[#2f5d50]">
+                  Contact &amp; Éditeur
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

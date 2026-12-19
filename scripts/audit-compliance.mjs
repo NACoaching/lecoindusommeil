@@ -90,7 +90,10 @@ for (const file of files) {
     }
 
     const isErrorPage = rel === "404.html" || rel === "_not-found.html";
-    if (!isErrorPage && /<meta name="robots" content="noindex/i.test(content)) {
+    const isVoluntaryLegalNoindex =
+      (rel === "mentions-legales.html" || rel === "mentions-legales/index.html") &&
+      /<meta name="robots" content="noindex,\s*follow"/i.test(content);
+    if (!isErrorPage && !isVoluntaryLegalNoindex && /<meta name="robots" content="noindex/i.test(content)) {
       console.error(`[FAIL Rule 8] noindex détecté sur une page indexable dans ${rel}`);
       errors++;
     }
