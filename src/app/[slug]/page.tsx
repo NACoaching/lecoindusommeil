@@ -78,7 +78,7 @@ export async function generateMetadata({
       canonical: `${SITE_CONFIG.domain}/${product.slug}`,
     },
     robots: {
-      index: true,
+      index: false,
       follow: true,
     },
     openGraph: {

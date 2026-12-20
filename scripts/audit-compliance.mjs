@@ -52,6 +52,11 @@ if (!fs.existsSync(outDir)) {
   process.exit(1);
 }
 
+const productsPath = path.join(__dirname, "../src/data/products.json");
+const productSlugs = new Set(
+  JSON.parse(fs.readFileSync(productsPath, "utf8")).map((p) => p.slug)
+);
+
 const files = walkFiles(outDir);
 let errors = 0;
 
@@ -89,12 +94,25 @@ for (const file of files) {
       }
     }
 
-    const isErrorPage = rel === "404.html" || rel === "_not-found.html";
+    const isErrorPage = rel === "404.html" || rel === "_not-found.html" || rel.startsWith("_not-found/");
+    const pageSlug = rel.replace(/\/index\.html$/, "").replace(/\.html$/, "");
+    const isProductPage = productSlugs.has(pageSlug);
     const isVoluntaryLegalNoindex =
       (rel === "mentions-legales.html" || rel === "mentions-legales/index.html") &&
       /<meta name="robots" content="noindex,\s*follow"/i.test(content);
-    if (!isErrorPage && !isVoluntaryLegalNoindex && /<meta name="robots" content="noindex/i.test(content)) {
+
+    if (isProductPage) {
+      if (!/<meta name="robots" content="noindex,\s*follow"/i.test(content)) {
+        console.error(`[FAIL Rule 4] Fiche produit ${rel} n'est pas en noindex,follow`);
+        errors++;
+      }
+    } else if (!isErrorPage && !isVoluntaryLegalNoindex && /<meta name="robots" content="noindex/i.test(content)) {
       console.error(`[FAIL Rule 8] noindex détecté sur une page indexable dans ${rel}`);
+      errors++;
+    }
+
+    if (/Camille Delorme/i.test(content)) {
+      console.error(`[FAIL E-E-A-T] Ancien auteur fantôme "Camille Delorme" détecté dans ${rel}`);
       errors++;
     }
 

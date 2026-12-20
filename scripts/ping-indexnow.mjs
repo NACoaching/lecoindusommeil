@@ -24,9 +24,6 @@ async function pingIndexNow() {
   const cleanBase = siteUrl.replace(/\/$/, "");
   const host = new URL(cleanBase).hostname;
 
-  const products = JSON.parse(
-    fs.readFileSync(path.join(__dirname, "../src/data/products.json"), "utf8")
-  );
   const categories = JSON.parse(
     fs.readFileSync(path.join(__dirname, "../src/data/categories.json"), "utf8")
   );
@@ -34,15 +31,15 @@ async function pingIndexNow() {
     fs.readFileSync(path.join(__dirname, "../src/data/guides.json"), "utf8")
   );
 
+  // Soumission uniquement des URLs indexables présentes dans sitemap.xml
   const urls = [
-    cleanBase,
+    `${cleanBase}/`,
     `${cleanBase}/guides`,
     `${cleanBase}/trouver-mon-equipement`,
     `${cleanBase}/a-propos`,
-    `${cleanBase}/mentions-legales`,
+    `${cleanBase}/contact`,
     ...categories.map((c) => `${cleanBase}/categorie/${c.slug}`),
     ...guides.map((g) => `${cleanBase}/guides/${g.slug}`),
-    ...products.map((p) => `${cleanBase}/${p.slug}`),
   ];
 
   const payload = {

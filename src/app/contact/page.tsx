@@ -5,7 +5,7 @@ import { Moon, Mail } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "Contact — Le Coin du Sommeil",
+  title: "Contact",
   description: `Écrivez à Nolwen Albanesi, éditeur de ${SITE_CONFIG.name}, pour toute question sur nos dossiers literie, oreillers ergonomiques ou fiches techniques.`,
   alternates: {
     canonical: `${SITE_CONFIG.domain}/contact`,

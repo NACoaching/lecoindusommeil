@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Metadata } from "next";
 import { ShieldCheck, FileText, Ban } from "lucide-react";
 import { SITE_CONFIG } from "@/config/site";
@@ -8,7 +9,7 @@ import AffiliateDisclaimer from "@/components/AffiliateDisclaimer";
 export const metadata: Metadata = {
   title: "À propos & Méthodologie",
   description:
-    "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
+    "Découvrez la démarche éditoriale indépendante de Nolwen Albanesi (EI) sur Le Coin du Sommeil : critères techniques vérifiables, transparence IA et zéro promesse médicale.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/a-propos`,
   },
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     siteName: SITE_CONFIG.name,
     title: `À propos & Méthodologie | ${SITE_CONFIG.name}`,
     description:
-      "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
+      "Découvrez la démarche éditoriale indépendante de Nolwen Albanesi (EI) sur Le Coin du Sommeil : critères techniques vérifiables, transparence IA et zéro promesse médicale.",
     images: [
       {
         url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `À propos & Méthodologie | ${SITE_CONFIG.name}`,
     description:
-      "Découvrez la démarche éditoriale de Camille Delorme pour comparer matelas hybrides, oreillers ergonomiques, couvertures lestées et simulateurs d'aube.",
+      "Découvrez la démarche éditoriale indépendante de Nolwen Albanesi (EI) sur Le Coin du Sommeil : critères techniques vérifiables, transparence IA et zéro promesse médicale.",
     images: [`${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`],
   },
 };
@@ -97,6 +98,38 @@ export default function AboutPage() {
             Ils ne remplacent jamais un diagnostic ou un avis médical.
           </p>
         </div>
+      </section>
+
+      <section className="bg-white rounded-2xl border border-[#dfe2d8] p-6 sm:p-7 space-y-3 text-sm text-[#4c5650] leading-relaxed">
+        <h2 className="text-xl font-bold text-[#1f2622]">
+          Méthode éditoriale, transparence IA &amp; identité de l&apos;éditeur
+        </h2>
+        <p>
+          <strong>{SITE_CONFIG.name}</strong> ne prétend pas disposer d&apos;un laboratoire de
+          sommeil ni réaliser des essais cliniques sur chaque matelas ou oreiller. Nos dossiers
+          reposent sur une <strong>analyse technique documentaire</strong> : vérification des
+          fiches constructeurs (épaisseurs, densités de mousses lorsqu&apos;elles sont publiées,
+          zones de ressorts, certifications textiles OEKO-TEX, lux et indices SNR en dB) et
+          croisement des retours d&apos;usage long terme.
+        </p>
+        <p>
+          Pour structurer nos comparatifs, vérifier la cohérence des tableaux et maintenir nos
+          guides à jour, l&apos;éditeur utilise ponctuellement des <strong>outils d&apos;assistance
+          éditoriale et d&apos;IA</strong>. Chaque dossier est relu, vérifié et assumé sous la
+          responsabilité de l&apos;éditeur : aucune note inventée, aucun faux avis client, aucun
+          prix Amazon figé et aucune allégation médicale.
+        </p>
+        <p className="text-xs text-[#5b665f] pt-1">
+          Édité par <strong>Nolwen Albanesi – Entrepreneur Individuel (EI)</strong> · SIRET{" "}
+          <strong>991 351 032 00024</strong> · 63500 Orbeil, France ·{" "}
+          <Link href="/contact" className="font-semibold text-[#2f5d50] underline">
+            Contacter l&apos;éditeur
+          </Link>{" "}
+          ·{" "}
+          <Link href="/mentions-legales" className="font-semibold text-[#2f5d50] underline">
+            Mentions légales &amp; RGPD
+          </Link>
+        </p>
       </section>
 
       <AffiliateDisclaimer />

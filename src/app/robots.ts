@@ -13,6 +13,8 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: [
+          "Googlebot",
+          "Bingbot",
           "GPTBot",
           "OAI-SearchBot",
           "ChatGPT-User",
@@ -20,7 +22,6 @@ export default function robots(): MetadataRoute.Robots {
           "ClaudeBot",
           "Applebot-Extended",
           "Google-Extended",
-          "Bingbot",
         ],
         allow: ["/", "/llms.txt", "/llms-full.txt"],
         disallow: ["/api/"],

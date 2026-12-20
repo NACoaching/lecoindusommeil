@@ -42,9 +42,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/a-propos`,
-      lastModified: staticEditDate,
+      lastModified: new Date("2026-12-20"),
       changeFrequency: "monthly",
       priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: new Date("2026-12-19"),
+      changeFrequency: "monthly",
+      priority: 0.5,
     },
   ];
 
@@ -68,12 +74,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  const productPages: MetadataRoute.Sitemap = products.map((p) => ({
-    url: `${baseUrl}/${p.slug}`,
-    lastModified: new Date(p.updatedAt),
-    changeFrequency: "weekly",
-    priority: 0.8,
-  }));
-
-  return [...staticPages, ...categoryPages, ...guidePages, ...productPages];
+  // Les 17 fiches produits unitaires restent accessibles pour l'UX (noindex, follow)
+  // mais sont volontairement exclues du sitemap.xml pour concentrer le budget de crawl
+  // sur les guides, les rayons et l'outil interactif.
+  return [...staticPages, ...categoryPages, ...guidePages];
 }

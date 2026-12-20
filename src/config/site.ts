@@ -5,12 +5,12 @@ export const SITE_CONFIG = {
   shortDescription:
     "Comparatifs techniques indépendants : matelas hybrides, oreillers cervicaux, couvertures lestées, simulateurs d'aube et équipements anti-bruit.",
 
-  // Identité E-E-A-T unique (Personne physique - jamais "Organization" ou "La rédaction")
-  author: "Camille Delorme",
-  authorInitials: "CD",
-  authorRole: "Rédactrice spécialisée en ergonomie du couchage & hygiène du sommeil",
+  // Identité éditoriale réelle & vérifiable (E-E-A-T)
+  author: "Nolwen Albanesi",
+  authorInitials: "NA",
+  authorRole: "Éditeur indépendant (EI) — Le Coin du Sommeil",
   authorBio:
-    "Passionnée par l'ergonomie domestique et l'environnement de la chambre, Camille Delorme décrypte les fiches techniques des fabricants (densités de mousses, normes textiles, intensité lumineuse en lux et atténuation acoustique) pour aider chaque dormeur à choisir un équipement adapté sans jargon commercial.",
+    "Éditeur indépendant du Coin du Sommeil (EI, SIRET 991 351 032 00024). Je décrypte les fiches techniques des fabricants (densités de mousses, zones de ressorts, normes textiles, intensité lumineuse en lux et atténuation acoustique SNR) pour aider chacun à choisir un équipement adapté sans promesse médicale ni jargon marketing.",
   foundingYear: 2026,
 
   // Contact & Support
