@@ -9,7 +9,7 @@ import AffiliateDisclaimer from "@/components/AffiliateDisclaimer";
 export const metadata: Metadata = {
   title: "À propos & Méthodologie",
   description:
-    "Découvrez la démarche éditoriale indépendante de Nolwen Albanesi (EI) sur Le Coin du Sommeil : critères techniques vérifiables, transparence IA et zéro promesse médicale.",
+    "Démarche éditoriale indépendante de Nolwen Albanesi (EI) sur Le Coin du Sommeil : critères techniques vérifiables, transparence IA et zéro promesse médicale.",
   alternates: {
     canonical: `${SITE_CONFIG.domain}/a-propos`,
   },
